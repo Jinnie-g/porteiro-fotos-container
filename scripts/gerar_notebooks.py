@@ -61,23 +61,24 @@ O que este notebook faz (Fase 1 = ETL):
 2. **Extract (dados)**: baixa a **primeira versão limpa** (sem augmentation, sem tons de cinza, sem tile) de cada
    fonte ativa em `configs/fontes.yaml` e guarda um `.tar` por fonte no Drive (`MyDrive/IC_porteiro/raw/`).
    Depois disso o Roboflow não é mais necessário: não se gasta exportação de novo."""),
-    md(SETUP_MD), code(SETUP), code(PREPARAR),
-    md("""### 1. Metadados de referência de todas as fontes
+    md(SETUP_MD), code(SETUP),
+    code("""from porteiro import colab
+info = colab.preparar()   # monta o Drive e lê os Secrets (aqui NÃO precisa restaurar nada)"""),
+    md("""### 1. (Opcional) Metadados de referência de todas as fontes
 Gera `metadados/` (CSV, XLSX, `FONTES.md` e a resposta bruta da API por fonte) e copia para o Drive.
-Esses arquivos também estão versionados no Git."""),
+Já estão versionados no Git; rode só se quiser uma cópia atualizada no Drive (leva alguns minutos)."""),
     code("""!python scripts/metadados_fontes.py
 import shutil
 shutil.copytree("metadados", f"{info['drive']}/metadados", dirs_exist_ok=True)"""),
-    md("### 2. Versões disponíveis no Roboflow (conferência)"),
-    code("!python scripts/inventario_roboflow.py configs/fontes.yaml"),
-    md("""### 3. Baixar as fontes ativas
-Fontes já baixadas (presentes no Drive) são puladas: dá para interromper e continuar outro dia."""),
-    code("""!python -m porteiro.cli coletar
-colab.salvar()   # cada fonte vira raw/<id>.tar no Drive"""),
-    md("""### 4. O que já pode ser excluído do Roboflow
+    md("""### 2. Baixar as fontes ativas direto para o Drive
+3 fontes ao mesmo tempo; cada uma vira `MyDrive/IC_porteiro/raw/<id>.tar` assim que termina (se a sessão
+cair, nada se perde). Quem já está no Drive é pulado sem ser extraído. Forks novos na sua conta são
+achados sozinhos e ganham a versão limpa pela API; forks que ainda não existem aparecem como PENDENTE."""),
+    code("""resultado = colab.coletar_para_drive(paralelo=3)"""),
+    md("""### 3. O que já pode ser excluído do Roboflow
 Abre cada `.tar` do Drive e confere se todas as imagens estão lá. **Só exclua do Roboflow os projetos com
-status OK.** Linhas `PENDENTE` na célula anterior = forks que ainda não existem na sua conta: faça o fork
-(botão *Fork Project* no link) e rode as células 3 e 4 de novo; o que já foi baixado é pulado."""),
+status "OK: pode excluir do Roboflow".** Linhas `PENDENTE` na célula anterior = forks que ainda não existem
+na sua conta: faça o fork (botão *Fork Project* no link) e rode as células 2 e 3 de novo."""),
     code("conferencia = colab.conferir()"),
     code("colab.desligar()  # libera a VM e para de contar tempo"),
 ])

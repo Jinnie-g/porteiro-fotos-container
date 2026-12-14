@@ -82,6 +82,62 @@ def salvar(pasta_drive: str | Path = DRIVE, local: str | Path = LOCAL, final: bo
             t.add(local / "final", arcname="final")
 
 
+def coletar_para_drive(fontes_yaml: str | Path | None = None, ids: list[str] | None = None,
+                       paralelo: int = 3, pasta_drive: str | Path = DRIVE,
+                       local: str | Path = LOCAL) -> list[str]:
+    """Baixa as fontes ativas direto para o Drive, uma de cada vez por *worker*.
+
+    Mais seguro e mais rápido que `coletar` + `salvar` para o rodízio de forks:
+      * pula quem já tem raw/<id>.tar no Drive SEM extrair nada (não precisa de restaurar());
+      * baixa `paralelo` fontes ao mesmo tempo (o tempo é dominado pela espera do export
+        no Roboflow e pela rede, não pela CPU);
+      * grava cada .tar no Drive assim que a fonte termina (nome temporário + renomeia, para
+        nunca deixar .tar pela metade) e apaga a cópia local, para o disco da VM não encher.
+    Fork que ainda não existe na conta vira 'PENDENTE' e é pulado.
+    """
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
+    import yaml
+
+    from . import coleta
+    from .config import CONFIGS
+
+    pasta_drive, local = Path(pasta_drive), Path(local)
+    (pasta_drive / "raw").mkdir(parents=True, exist_ok=True)
+    fontes = yaml.safe_load(open(fontes_yaml or CONFIGS / "fontes.yaml", encoding="utf-8"))["fontes"]
+    fontes = [f for f in fontes if f.get("ativo", True) and f["tipo"] != "local"
+              and (ids is None or f["id"] in ids)]
+    falta = [f for f in fontes if not (pasta_drive / "raw" / f"{f['id']}.tar").exists()]
+    print(f"[drive] {len(fontes) - len(falta)} já no Drive, {len(falta)} para baixar")
+
+    def uma(f: dict) -> str:
+        tmp = local / "raw_tmp"
+        destino = tmp / f["id"]
+        if destino.exists():
+            shutil.rmtree(destino)
+        feito = coleta.coletar([f], tmp, refazer=True)
+        if not feito:
+            return f"PENDENTE {f['id']}: faça o fork de {f.get('url_pagina')}"
+        parcial = pasta_drive / "raw" / f"{f['id']}.tar.parcial"
+        with tarfile.open(parcial, "w") as t:
+            t.add(destino, arcname=f["id"])
+        os.replace(parcial, pasta_drive / "raw" / f"{f['id']}.tar")
+        shutil.rmtree(destino, ignore_errors=True)
+        return f"OK {f['id']}"
+
+    resultados = []
+    with ThreadPoolExecutor(max_workers=paralelo) as ex:
+        futuros = {ex.submit(uma, f): f["id"] for f in falta}
+        for fut in as_completed(futuros):
+            try:
+                r = fut.result()
+            except Exception as e:  # uma fonte com erro não derruba as outras
+                r = f"ERRO {futuros[fut]}: {type(e).__name__}: {str(e)[:200]}"
+            print("[drive]", r)
+            resultados.append(r)
+    return resultados
+
+
 EXT_IMG = (".jpg", ".jpeg", ".png", ".bmp", ".webp", ".tif", ".tiff")
 
 
@@ -108,7 +164,13 @@ def conferir(pasta_drive: str | Path = DRIVE) -> "pd.DataFrame":
             lin["imagens_versao"] = info.get("imagens_versao")
             esperado = lin["imagens_versao"]
             ok = origem and (esperado is None or lin["imagens_no_tar"] >= esperado)
-            lin["status"] = "OK: pode excluir do Roboflow" if ok else "CONFERIR: incompleto"
+            da_conta = str(f.get("workspace")) == os.environ.get("ROBOFLOW_WORKSPACE", "giovanna-alcantara")
+            if not ok:
+                lin["status"] = "CONFERIR: incompleto"
+            elif da_conta:
+                lin["status"] = "OK: pode excluir do Roboflow"
+            else:
+                lin["status"] = "OK (projeto público de outro autor: nada a excluir)"
         except Exception as e:  # tar truncado/corrompido
             lin["status"] = f"ERRO: {type(e).__name__} (baixe de novo)"
         linhas.append(lin)
