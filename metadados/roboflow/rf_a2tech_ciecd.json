@@ -1,0 +1,110 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_a2tech_ciecd",
+    "tipo": "roboflow",
+    "workspace": "a2tech-h4wxc",
+    "projeto": "container-damage-ciecd",
+    "fork": true,
+    "ativo": true,
+    "licenca": "CC BY 4.0",
+    "autor": "a2tech",
+    "url_pagina": "https://universe.roboflow.com/a2tech-h4wxc/container-damage-ciecd",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "a2tech",
+      "url": "a2tech-h4wxc"
+    },
+    "project": {
+      "id": "a2tech-h4wxc/container-damage-ciecd",
+      "type": "instance-segmentation",
+      "name": "container damage",
+      "created": 1704167488.52,
+      "updated": 1704186255.47,
+      "images": 61,
+      "unannotated": -1,
+      "annotation": "damage",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 16,
+        "test": 10,
+        "export": 0,
+        "train": 35
+      },
+      "colors": {
+        "damage": "#C7FC00",
+        "dent": "#8622FF",
+        "bowed": "#FE0056",
+        "\\": "#00FFCE",
+        "broken": "#FF8000",
+        "bent": "#00B7EB",
+        "hole": "#FFFF00",
+        "deny": "#FF00FF",
+        "holr": "#0E7AFE",
+        "ole": "#FFABAB"
+      },
+      "classes": {
+        "bowed": 0,
+        "broken": 0,
+        "hole": 71,
+        "damage": 0,
+        "deny": 0,
+        "bent": 19,
+        "ole": 0,
+        "dent": 108,
+        "\\": 0,
+        "holr": 0
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/EONTWHvERZdUoRdJ30Ml6j2KkeX2/pjMNWYIRbiizGVC0UViM/original.jpg",
+        "thumb": "https://source.roboflow.com/EONTWHvERZdUoRdJ30Ml6j2KkeX2/pjMNWYIRbiizGVC0UViM/thumb.jpg",
+        "annotation": "https://source.roboflow.com/EONTWHvERZdUoRdJ30Ml6j2KkeX2/pjMNWYIRbiizGVC0UViM/annotation-damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "a2tech-h4wxc/container-damage-ciecd/1",
+        "name": "2024-01-02 5:04pm",
+        "created": 1704186255.511,
+        "images": 61,
+        "splits": {
+          "valid": 16,
+          "test": 10,
+          "train": 35
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "coco-segmentation",
+          "florence2-od",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

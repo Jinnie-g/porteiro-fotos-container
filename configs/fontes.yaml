@@ -30,8 +30,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/nothing-yzatr/container-damage-kczfp
     prioridade: 10
-    ativo: false
-    pendencia: fork para o seu workspace + Generate version sem aug e sem grayscale
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_giovanna_container_defection
     tipo: roboflow
@@ -107,8 +108,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/project-ha37k/container-damage-detection-3
     prioridade: 20
-    ativo: false
-    pendencia: fork + versão sem aug
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_5hrxk_latest_dent
     tipo: roboflow
@@ -128,8 +130,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/containerdetect-jq144/container-damage-xvxov
     prioridade: 20
-    ativo: false
-    pendencia: projeto sem versão -> fork + versão sem aug
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_dissertation_compiled
     tipo: roboflow
@@ -139,8 +142,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/dissertation-hgsyw/compiled-mixed-container-damage
     prioridade: 40
-    ativo: false
-    pendencia: fork + versão sem aug
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_amar_aug2
     tipo: roboflow
@@ -161,8 +165,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/gustavo-ljpis/container-damage-multiclass-segmentation
     prioridade: 20
-    ativo: false
-    pendencia: fork + versão; confirmar nomes das classes 0/1/2
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   # ------------------------------------------------ seus projetos (forks/compilações)
   - id: rf_giovanna_my_dataset
@@ -225,8 +230,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/ly-b65yp/container-damage-detection-f4wcq
     prioridade: 50
-    ativo: false
-    pendencia: fork + versão sem aug
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_fianna_container
     tipo: roboflow
@@ -246,8 +252,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/ctnr/damage-yx0ch
     prioridade: 50
-    ativo: false
-    pendencia: fork + versão sem tile e sem aug
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_ai_damage
     tipo: roboflow
@@ -257,8 +264,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/ai-lhbpv/damage-2laqu
     prioridade: 50
-    ativo: false
-    pendencia: fork + versão sem aug
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_gvpak_full
     tipo: roboflow
@@ -268,8 +276,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/project-gvpak/container-damage-detection-full
     prioridade: 50
-    ativo: false
-    pendencia: fork + versão sem aug
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_amar_aug
     tipo: roboflow
@@ -292,8 +301,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/thanh-fscay/container-damage-hmvl7
     prioridade: 50
-    ativo: false
-    pendencia: fork + versão sem aug; relabel das fissuras
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_latech2_damages
     tipo: roboflow
@@ -313,8 +323,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/containerdamage-hmenv/container-damage-ithvn
     prioridade: 40
-    ativo: false
-    pendencia: ativar só depois de medir sobreposição com as fontes acima
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   # ------------------------------------------------ exemplos de outros tipos
   - id: kaggle_exemplo
@@ -350,8 +361,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/mytrux-qiv3s/container-damage-detection-evwxq
     prioridade: 50
-    ativo: false
-    pendencia: "fork + versão sem aug (provável subconjunto do port-of-kiel: 3266 = treino dele)"
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_7p9vx_balanced_automl
     tipo: roboflow
@@ -405,8 +417,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/serein12/container-damage-3idpd
     prioridade: 40
-    ativo: false
-    pendencia: fork + versão sem aug
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_achmad_damage_container
     tipo: roboflow
@@ -416,8 +429,9 @@ fontes:
     licenca: CC BY 4.0
     url_pagina: https://universe.roboflow.com/011-achmad-arfandi-asnawis-j2xnz/damage-container
     prioridade: 40
-    ativo: false
-    pendencia: fork + versão sem aug
+    ativo: true
+    fork: true                    # baixado do SEU fork; a coleta gera a versão limpa sozinha
+    pendencia: "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
 
   - id: rf_capstone_container
     tipo: roboflow
@@ -462,3 +476,143 @@ fontes:
     prioridade: 60
     ativo: false
     pendencia: duplicata do ly-b65yp; só atribuição
+
+  # ------------------------------------------------ JÁ ESTAVAM NO SEU WORKSPACE (achados em 14/12/2026)
+  # Forks antigos seus de projetos do Universe que não estavam no catálogo. A coleta acha o
+  # fork, gera a versão limpa e baixa. Origem identificada pela busca do Universe.
+
+  - id: rf_zhengmou_bump
+    tipo: roboflow
+    workspace: zhengmou
+    projeto: container-damage-bump
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0
+    autor: "zhengmou"
+    url_pagina: https://universe.roboflow.com/zhengmou/container-damage-bump
+    prioridade: 40
+    # object-detection, 102 img no seu fork; classes: 0, 1
+
+  - id: rf_a2tech_ciecd
+    tipo: roboflow
+    workspace: a2tech-h4wxc
+    projeto: container-damage-ciecd
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0
+    autor: "a2tech"
+    url_pagina: https://universe.roboflow.com/a2tech-h4wxc/container-damage-ciecd
+    prioridade: 40
+    # instance-segmentation, 61 img no seu fork; classes: hole, dent, bent
+
+  - id: rf_cdd_00abu
+    tipo: roboflow
+    workspace: container-damage-detection
+    projeto: container-damage-detection-00abu
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0
+    autor: "container damage detection"
+    url_pagina: https://universe.roboflow.com/container-damage-detection/container-damage-detection-00abu
+    prioridade: 40
+    # object-detection, 447 img no seu fork; classes: major-damage, minor-damage
+
+  - id: rf_cardamage_qq5h6
+    tipo: roboflow
+    workspace: cardamage-fvhwg
+    projeto: container-damage-detection-qq5h6
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0
+    autor: "cardamage"
+    url_pagina: https://universe.roboflow.com/cardamage-fvhwg/container-damage-detection-qq5h6
+    prioridade: 40
+    # instance-segmentation, 389 img no seu fork; classes: major_damage, minor_damage
+
+  - id: rf_masterwork_fach7
+    tipo: roboflow
+    workspace: 25099823-siswa-um-edu-my
+    projeto: container-damage-fach7
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0
+    autor: "Master Work"
+    url_pagina: https://universe.roboflow.com/25099823-siswa-um-edu-my/container-damage-fach7
+    prioridade: 40
+    # object-detection, 260 img no seu fork; classes: Rust, Dent
+
+  - id: rf_ha37k_o25wv
+    tipo: roboflow
+    workspace: project-ha37k
+    projeto: container-damage-o25wv
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0
+    autor: "project"
+    url_pagina: https://universe.roboflow.com/project-ha37k/container-damage-o25wv
+    prioridade: 40
+    # object-detection, 469 img no seu fork; classes: Dent, rust, Minor-Dent, Deframe, hole
+
+  - id: rf_timsspace_types
+    tipo: roboflow
+    workspace: timsspace
+    projeto: container-damage-types
+    fork: true
+    ativo: true
+    licenca: MIT
+    autor: "TimsSpace"
+    url_pagina: https://universe.roboflow.com/timsspace/container-damage-types
+    prioridade: 40
+    # object-detection, 100 img no seu fork; classes: WT, DY, HO, CH, BR, CL, CO, BW
+
+  - id: rf_labeler_wyyqa
+    tipo: roboflow
+    workspace: labeler-projects
+    projeto: container-damage-wyyqa
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0
+    autor: "Labeler Projects"
+    url_pagina: https://universe.roboflow.com/labeler-projects/container-damage-wyyqa
+    prioridade: 40
+    # object-detection, 77 img no seu fork; classes: Damage
+
+  - id: rf_ctnr_ycxon
+    tipo: roboflow
+    workspace: ctnr
+    projeto: container-damage-ycxon
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0
+    autor: "CTNR"
+    url_pagina: https://universe.roboflow.com/ctnr/container-damage-ycxon
+    prioridade: 40
+    # object-detection, 95 img no seu fork; classes: Damage
+
+  - id: rf_ai_ynq9p
+    tipo: roboflow
+    workspace: ai-lhbpv
+    projeto: container-damage-ynq9p
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0
+    autor: "AI"
+    url_pagina: https://universe.roboflow.com/ai-lhbpv/container-damage-ynq9p
+    prioridade: 40
+    # object-detection, 1906 img no seu fork; classes: 0
+
+  - id: rf_giovanna_rdi
+    tipo: roboflow
+    workspace: giovanna-alcantara
+    projeto: rdi-2midl
+    fork: true
+    ativo: true
+    licenca: CC BY 4.0 (conferir)
+    autor: "desconhecida (não achado no Universe)"
+    url_pagina: https://app.roboflow.com/giovanna-alcantara/rdi-2midl
+    prioridade: 40
+    # object-detection, 239 img no seu fork; classes: Damage, Scratch, Patch, Hole, Dent, Major Scratch, Big Hole, Rust
+
+  # Também no seu workspace, mas de OUTRO domínio (fica fora, só registro):
+  #  innovation-hangar-v2-cfewc (aviões, 4288 img; seu projeto de anotação anterior)
+  #  rust-detection-38s6e-ajwgs (corrosão genérica com carros etc., 10072 img)

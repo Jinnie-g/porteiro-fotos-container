@@ -1,0 +1,127 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_ctnr_ycxon",
+    "tipo": "roboflow",
+    "workspace": "ctnr",
+    "projeto": "container-damage-ycxon",
+    "fork": true,
+    "ativo": true,
+    "licenca": "CC BY 4.0",
+    "autor": "CTNR",
+    "url_pagina": "https://universe.roboflow.com/ctnr/container-damage-ycxon",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "CTNR",
+      "url": "ctnr"
+    },
+    "project": {
+      "id": "ctnr/container-damage-ycxon",
+      "type": "object-detection",
+      "name": "Container Damage ",
+      "created": 1714185512.776,
+      "updated": 1714186136.421,
+      "images": 95,
+      "unannotated": 0,
+      "annotation": "Damage",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 19,
+        "test": 9,
+        "export": 0,
+        "train": 67
+      },
+      "colors": {
+        "Damage": "#C7FC00"
+      },
+      "classes": {
+        "Damage": 124
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/XaAFihbEG5P0D2TvMDszr1NRYeq2/k65h165Eev4cMaMxQzcU/original.jpg",
+        "thumb": "https://source.roboflow.com/XaAFihbEG5P0D2TvMDszr1NRYeq2/k65h165Eev4cMaMxQzcU/thumb.jpg",
+        "annotation": "https://source.roboflow.com/XaAFihbEG5P0D2TvMDszr1NRYeq2/k65h165Eev4cMaMxQzcU/annotation-Damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "bbshear": {
+          "horizontal": 10,
+          "vertical": 10
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "ctnr/container-damage-ycxon/1",
+        "name": "2024-04-27 11:49am",
+        "created": 1714186136.713,
+        "images": 229,
+        "splits": {
+          "valid": 19,
+          "test": 9,
+          "train": 201
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-ycxon/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-ycxon/1",
+          "start": 1714186204.469,
+          "end": 1714188243.122,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "57.89",
+          "recall": "56.52",
+          "precision": "85.44"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "bbshear": {
+            "horizontal": 10,
+            "vertical": 10
+          }
+        },
+        "exports": [
+          "coco",
+          "coco-mmdetection",
+          "createml",
+          "darknet",
+          "openai",
+          "tfrecord",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov8-obb",
+          "yolov9"
+        ]
+      }
+    ]
+  }
+}

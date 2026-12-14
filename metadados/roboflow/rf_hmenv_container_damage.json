@@ -9,8 +9,9 @@
     "licenca": "CC BY 4.0",
     "url_pagina": "https://universe.roboflow.com/containerdamage-hmenv/container-damage-ithvn",
     "prioridade": 40,
-    "ativo": false,
-    "pendencia": "ativar só depois de medir sobreposição com as fontes acima"
+    "ativo": true,
+    "fork": true,
+    "pendencia": "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
   },
   "api": {
     "workspace": {

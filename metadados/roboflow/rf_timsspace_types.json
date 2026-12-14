@@ -1,0 +1,80 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_timsspace_types",
+    "tipo": "roboflow",
+    "workspace": "timsspace",
+    "projeto": "container-damage-types",
+    "fork": true,
+    "ativo": true,
+    "licenca": "MIT",
+    "autor": "TimsSpace",
+    "url_pagina": "https://universe.roboflow.com/timsspace/container-damage-types",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "TimsSpace",
+      "url": "timsspace"
+    },
+    "project": {
+      "id": "timsspace/container-damage-types",
+      "type": "object-detection",
+      "name": "container-damage-types",
+      "created": 1773063700.234,
+      "updated": 1773163552.876,
+      "images": 100,
+      "unannotated": 179,
+      "annotation": "container-damage-types",
+      "versions": 0,
+      "public": true,
+      "license": "MIT",
+      "splits": {
+        "valid": 0,
+        "test": 0,
+        "train": 100
+      },
+      "colors": {
+        "DT": "#C7FC00",
+        "BR": "#8622FF",
+        "CO": "#FE0056",
+        "BT": "#00FFCE",
+        "DY": "#FF8000",
+        "WT": "#00B7EB",
+        "DH": "#FFFF00",
+        "CH": "#FF00FF",
+        "CL": "#0E7AFE",
+        "HO": "#FFABAB",
+        "BW": "#0000FF"
+      },
+      "classes": {
+        "WT": 1,
+        "DY": 5,
+        "HO": 1,
+        "CH": 2,
+        "BR": 3,
+        "CL": 3,
+        "CO": 24,
+        "BW": 6,
+        "BT": 12,
+        "DH": 8,
+        "DT": 59
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/Q4Vv4MTro6UVj7G4BSHpEmy7Kaq2/PUl6cxeBBjaDzbDiw3CB/original.jpg",
+        "thumb": "https://source.roboflow.com/Q4Vv4MTro6UVj7G4BSHpEmy7Kaq2/PUl6cxeBBjaDzbDiw3CB/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": []
+  }
+}

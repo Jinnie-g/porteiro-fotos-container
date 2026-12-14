@@ -29,8 +29,11 @@ científico possível.** Isso vale para toda sessão, sem precisar ser pedido de
   ângulo fica; vira metadado (`grupo_quase_identica`).
 - Classes são **só metadado**: nenhuma decisão do ETL depende delas.
 - Roboflow: usar a **primeira versão limpa** (sem augmentation, sem tons de cinza, sem tile).
-  Fork só quando o projeto não tem versão limpa baixável.
-- Imagens em tons de cinza ficam fora (critério `croma_p99 <= 4`).
+  Fork só quando o projeto não tem versão limpa baixável; a coleta acha o fork no workspace
+  `giovanna-alcantara` e gera a versão limpa pela API. Só excluir projeto do Roboflow depois
+  que `colab.conferir()` marcar o `.tar` dele no Drive como OK.
+- Imagens em tons de cinza **ficam**, só com aviso `tons_de_cinza` (critério `croma_p99 <= 4`).
+  Versões do Roboflow com pré-processamento grayscale continuam evitadas na coleta.
 - Qualidade (borrada, escura, resolução) só gera aviso.
 - Tudo roda no Google Colab (CPU por padrão); dados brutos em `MyDrive/IC_porteiro/raw/<fonte>.tar`.
 - Chaves de API só em Colab Secrets / variáveis de ambiente, nunca no código.

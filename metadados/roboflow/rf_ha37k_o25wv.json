@@ -1,0 +1,414 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_ha37k_o25wv",
+    "tipo": "roboflow",
+    "workspace": "project-ha37k",
+    "projeto": "container-damage-o25wv",
+    "fork": true,
+    "ativo": true,
+    "licenca": "CC BY 4.0",
+    "autor": "project",
+    "url_pagina": "https://universe.roboflow.com/project-ha37k/container-damage-o25wv",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "project",
+      "url": "project-ha37k"
+    },
+    "project": {
+      "id": "project-ha37k/container-damage-o25wv",
+      "type": "object-detection",
+      "name": "container damage",
+      "created": 1685712182.193,
+      "updated": 1688830878.936,
+      "images": 469,
+      "unannotated": -21,
+      "annotation": "container",
+      "versions": 5,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 50,
+        "test": 10,
+        "train": 409
+      },
+      "colors": {
+        "1": "#FFABAB",
+        "2": "#0000FF",
+        "3": "#a0522d",
+        "4": "#808000",
+        "5": "#483d8b",
+        "hole": "#C7FC00",
+        "rust": "#00FFCE",
+        "Dent": "#FE0056",
+        "raft": "#FF8000",
+        "dent": "#00B7EB",
+        "Minor-Dent": "#8622FF",
+        "Deframe": "#FFFF00",
+        "Hole": "#FF00FF",
+        "Rust": "#0E7AFE",
+        "Damage": "#8b008b"
+      },
+      "classes": {
+        "hole": 96,
+        "Dent": 316,
+        "Deframe": 35,
+        "rust": 599,
+        "Minor-Dent": 258
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/mJw79DIZHrOcTadQSl4IBFLzmFg1/9hUP6An4rzKe0kpmeSk3/original.jpg",
+        "thumb": "https://source.roboflow.com/mJw79DIZHrOcTadQSl4IBFLzmFg1/9hUP6An4rzKe0kpmeSk3/thumb.jpg",
+        "annotation": "https://source.roboflow.com/mJw79DIZHrOcTadQSl4IBFLzmFg1/9hUP6An4rzKe0kpmeSk3/annotation-container.png"
+      },
+      "preprocessing": {
+        "resize": {
+          "format": "Stretch to",
+          "width": "640",
+          "height": "640"
+        },
+        "auto-orient": true,
+        "remap": {
+          "labels": {
+            "hole": {
+              "override": "Damage"
+            },
+            "rust": {
+              "override": "Damage"
+            },
+            "Dent": {
+              "override": "Damage"
+            },
+            "dent": {
+              "omit": true
+            },
+            "Deframe": {
+              "override": "Damage"
+            },
+            "Minor-Dent": {
+              "override": "Damage"
+            }
+          }
+        },
+        "grayscale": true,
+        "filter-null": {
+          "percent": 100
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "project-ha37k/container-damage-o25wv/5",
+        "name": "2023-07-08 9:11pm",
+        "created": 1688830879.204,
+        "images": 469,
+        "splits": {
+          "valid": 50,
+          "test": 10,
+          "train": 409
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": "640",
+            "format": "Stretch to",
+            "height": "640"
+          },
+          "filter-null": {
+            "percent": 100
+          },
+          "remap": {
+            "labels": {
+              "hole": {
+                "override": "Damage"
+              },
+              "rust": {
+                "override": "Damage"
+              },
+              "Dent": {
+                "override": "Damage"
+              },
+              "dent": {
+                "omit": true
+              },
+              "Deframe": {
+                "override": "Damage"
+              },
+              "Minor-Dent": {
+                "override": "Damage"
+              }
+            }
+          },
+          "grayscale": true
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "paligemma",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov7pytorch",
+          "yolov8",
+          "yolov9"
+        ]
+      },
+      {
+        "id": "project-ha37k/container-damage-o25wv/4",
+        "name": "2023-06-13 1:42pm",
+        "created": 1686643926.75,
+        "images": 1278,
+        "splits": {
+          "valid": 50,
+          "test": 10,
+          "train": 1218
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          },
+          "filter-null": {
+            "percent": 100
+          },
+          "remap": {
+            "labels": {
+              "hole": {
+                "override": "Hole"
+              },
+              "rust": {
+                "override": "Rust"
+              },
+              "dent": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 12
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 69,
+            "darken": true
+          },
+          "bbnoise": {
+            "percent": 5
+          },
+          "noise": {
+            "percent": 2
+          },
+          "blur": {
+            "pixels": 3.5
+          },
+          "bbblur": {
+            "pixels": 2.5
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "bbbrightness": {
+            "brighten": true,
+            "percent": 43,
+            "darken": true
+          }
+        },
+        "exports": [
+          "coco",
+          "paligemma",
+          "tensorflow",
+          "yolov11",
+          "yolov8",
+          "yolov9"
+        ]
+      },
+      {
+        "id": "project-ha37k/container-damage-o25wv/3",
+        "name": "2023-06-13 1:30pm",
+        "created": 1686643250.532,
+        "images": 1290,
+        "splits": {
+          "valid": 50,
+          "test": 10,
+          "train": 1230
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "remap": {
+            "labels": {
+              "hole": {
+                "override": "4"
+              },
+              "rust": {
+                "override": "5"
+              },
+              "Dent": {
+                "override": "2"
+              },
+              "Minor-Dent": {
+                "override": "3"
+              },
+              "Deframe": {
+                "override": "1"
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 12
+          },
+          "image": {
+            "versions": 3
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 69,
+            "darken": true
+          },
+          "bbnoise": {
+            "percent": 5
+          },
+          "noise": {
+            "percent": 2
+          },
+          "bbblur": {
+            "pixels": 2.5
+          },
+          "blur": {
+            "pixels": 3.5
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "bbbrightness": {
+            "brighten": true,
+            "percent": 43,
+            "darken": true
+          }
+        },
+        "exports": [
+          "tensorflow",
+          "yolov11",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "project-ha37k/container-damage-o25wv/2",
+        "name": "2023-06-13 12:43pm",
+        "created": 1686640419.756,
+        "images": 1290,
+        "splits": {
+          "valid": 50,
+          "test": 10,
+          "train": 1230
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "remap": {
+            "labels": {
+              "hole": {
+                "override": "Hole"
+              },
+              "rust": {
+                "override": "Rust"
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 12
+          },
+          "image": {
+            "versions": 3
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 69,
+            "darken": true
+          },
+          "bbnoise": {
+            "percent": 5
+          },
+          "noise": {
+            "percent": 2
+          },
+          "bbblur": {
+            "pixels": 2.5
+          },
+          "blur": {
+            "pixels": 3.5
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "bbbrightness": {
+            "brighten": true,
+            "percent": 43,
+            "darken": true
+          }
+        },
+        "exports": [
+          "tensorflow",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "project-ha37k/container-damage-o25wv/1",
+        "name": "2023-06-03 3:12pm",
+        "created": 1685785325.965,
+        "images": 470,
+        "splits": {
+          "valid": 55,
+          "test": 47,
+          "train": 368
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "filter-null": {
+            "percent": 100
+          },
+          "remap": {
+            "labels": {
+              "hole": {
+                "override": "Hole"
+              },
+              "rust": {
+                "override": "Rust"
+              }
+            }
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "tensorflow",
+          "voc",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

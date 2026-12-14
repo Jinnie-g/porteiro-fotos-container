@@ -1,0 +1,250 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_cardamage_qq5h6",
+    "tipo": "roboflow",
+    "workspace": "cardamage-fvhwg",
+    "projeto": "container-damage-detection-qq5h6",
+    "fork": true,
+    "ativo": true,
+    "licenca": "CC BY 4.0",
+    "autor": "cardamage",
+    "url_pagina": "https://universe.roboflow.com/cardamage-fvhwg/container-damage-detection-qq5h6",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "cardamage",
+      "url": "cardamage-fvhwg"
+    },
+    "project": {
+      "id": "cardamage-fvhwg/container-damage-detection-qq5h6",
+      "type": "instance-segmentation",
+      "name": "Container damage detection",
+      "created": 1725011937.49,
+      "updated": 1725277095.121,
+      "images": 389,
+      "unannotated": 0,
+      "annotation": "damage-part",
+      "versions": 5,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 79,
+        "test": 39,
+        "train": 271
+      },
+      "colors": {
+        "major_damage": "#FF8000",
+        "minor_damage": "#00FFCE"
+      },
+      "classes": {
+        "major_damage": 371,
+        "minor_damage": 177
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/Oed8eB77Dte9YJptetXnrdIHTWR2/lp3jOABKRN2zb6w84AdZ/original.jpg",
+        "thumb": "https://source.roboflow.com/Oed8eB77Dte9YJptetXnrdIHTWR2/lp3jOABKRN2zb6w84AdZ/thumb.jpg",
+        "annotation": "https://source.roboflow.com/Oed8eB77Dte9YJptetXnrdIHTWR2/lp3jOABKRN2zb6w84AdZ/annotation-damage-part.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": "640",
+          "height": "640"
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "cardamage-fvhwg/container-damage-detection-qq5h6/5",
+        "name": "2024-09-02 11:38am",
+        "created": 1725277095.121,
+        "images": 389,
+        "splits": {
+          "valid": 79,
+          "test": 39,
+          "train": 271
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "coco-mmdetection",
+          "coco-segmentation",
+          "createml",
+          "yolokeras",
+          "yolov11",
+          "yolov8",
+          "yolov8-obb"
+        ]
+      },
+      {
+        "id": "cardamage-fvhwg/container-damage-detection-qq5h6/4",
+        "name": "2024-09-02 4:57am",
+        "created": 1725253029.976,
+        "images": 981,
+        "splits": {
+          "valid": 90,
+          "train": 891
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 7
+          },
+          "rgrayscale": {
+            "percent": 20
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        "exports": [
+          "coco-segmentation",
+          "createml",
+          "yolov11"
+        ]
+      },
+      {
+        "id": "cardamage-fvhwg/container-damage-detection-qq5h6/3",
+        "name": "2024-09-02 4:03am",
+        "created": 1725249800.783,
+        "images": 619,
+        "splits": {
+          "valid": 90,
+          "train": 529
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          },
+          "grayscale": true
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rgrayscale": {
+            "percent": 20
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        "exports": [
+          "coco-segmentation",
+          "createml"
+        ]
+      },
+      {
+        "id": "cardamage-fvhwg/container-damage-detection-qq5h6/2",
+        "name": "2024-09-02 3:47am",
+        "created": 1725248849.223,
+        "images": 588,
+        "splits": {
+          "valid": 76,
+          "test": 35,
+          "train": 477
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          },
+          "grayscale": true
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rgrayscale": {
+            "percent": 20
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        "exports": [
+          "coco-segmentation",
+          "createml"
+        ]
+      },
+      {
+        "id": "cardamage-fvhwg/container-damage-detection-qq5h6/1",
+        "name": "2024-08-30 11:39am",
+        "created": 1725017946.768,
+        "images": 674,
+        "splits": {
+          "valid": 76,
+          "test": 35,
+          "train": 563
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rgrayscale": {
+            "percent": 20
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        "exports": [
+          "coco",
+          "createml",
+          "yolov11",
+          "yolov8",
+          "yolov9"
+        ]
+      }
+    ]
+  }
+}

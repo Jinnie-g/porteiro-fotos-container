@@ -1,0 +1,91 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_giovanna_rdi",
+    "tipo": "roboflow",
+    "workspace": "giovanna-alcantara",
+    "projeto": "rdi-2midl",
+    "fork": true,
+    "ativo": true,
+    "licenca": "CC BY 4.0 (conferir)",
+    "autor": "desconhecida (não achado no Universe)",
+    "url_pagina": "https://app.roboflow.com/giovanna-alcantara/rdi-2midl",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "Giovannas Workspace",
+      "url": "giovanna-alcantara",
+      "members": 1
+    },
+    "project": {
+      "id": "giovanna-alcantara/rdi-2midl",
+      "type": "object-detection",
+      "name": "RDI ",
+      "created": 1739249275.494,
+      "updated": 1794016999.848,
+      "images": 239,
+      "unannotated": 0,
+      "annotation": "Damage",
+      "versions": 0,
+      "public": false,
+      "multilabel": false,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 167,
+        "valid": 48,
+        "test": 24,
+        "unassigned": 0
+      },
+      "colors": {
+        "Damage": "#C7FC00",
+        "Dent": "#8622FF",
+        "Rust": "#FE0056",
+        "Major Dent": "#00FFCE",
+        "Hole": "#FF8000",
+        "Big Hole": "#00B7EB",
+        "Scratch": "#FFFF00",
+        "Major Scratch": "#FF00FF",
+        "Patch": "#0E7AFE"
+      },
+      "classes": {
+        "Damage": 2,
+        "Scratch": 58,
+        "Patch": 13,
+        "Hole": 39,
+        "Dent": 167,
+        "Major Scratch": 35,
+        "Big Hole": 58,
+        "Rust": 130,
+        "Major Dent": 147
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/F8mFvuZk9HIGkd6diDIv/original.jpg",
+        "thumb": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/F8mFvuZk9HIGkd6diDIv/thumb.jpg",
+        "annotation": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/F8mFvuZk9HIGkd6diDIv/annotation-Damage.png"
+      },
+      "preprocessing": {},
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "giovanna-alcantara/rdi-2midl/1",
+        "name": "2026-12-14 11:34am",
+        "created": 1797248090.359,
+        "images": 239,
+        "splits": {
+          "valid": 48,
+          "test": 24,
+          "train": 167
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true
+        },
+        "augmentation": {},
+        "exports": []
+      }
+    ]
+  }
+}

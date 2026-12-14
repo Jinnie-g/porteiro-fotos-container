@@ -9,8 +9,9 @@
     "licenca": "CC BY 4.0",
     "url_pagina": "https://universe.roboflow.com/mytrux-qiv3s/container-damage-detection-evwxq",
     "prioridade": 50,
-    "ativo": false,
-    "pendencia": "fork + versão sem aug (provável subconjunto do port-of-kiel: 3266 = treino dele)"
+    "ativo": true,
+    "fork": true,
+    "pendencia": "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
   },
   "api": {
     "workspace": {

@@ -82,6 +82,41 @@ def salvar(pasta_drive: str | Path = DRIVE, local: str | Path = LOCAL, final: bo
             t.add(local / "final", arcname="final")
 
 
+EXT_IMG = (".jpg", ".jpeg", ".png", ".bmp", ".webp", ".tif", ".tiff")
+
+
+def conferir(pasta_drive: str | Path = DRIVE) -> "pd.DataFrame":
+    """Confere cada raw/<fonte>.tar do Drive: abre, conta as imagens e compara com o
+    número de imagens da versão exportada (_origem.json). Só quando o status é OK o
+    projeto pode ser excluído do Roboflow com segurança."""
+    import json
+
+    import pandas as pd
+
+    linhas = []
+    for tar in sorted((Path(pasta_drive) / "raw").glob("*.tar")):
+        lin = {"fonte": tar.stem, "tar_MB": round(tar.stat().st_size / 2**20, 1)}
+        try:
+            with tarfile.open(tar) as t:
+                nomes = t.getnames()
+                lin["imagens_no_tar"] = sum(n.lower().endswith(EXT_IMG) for n in nomes)
+                origem = next((n for n in nomes if n.endswith("_origem.json")), None)
+                info = json.load(t.extractfile(origem)) if origem else {}
+            f = info.get("fonte", {})
+            lin["projeto_roboflow"] = (f"{f.get('workspace')}/{f.get('projeto')}"
+                                       if f.get("tipo") == "roboflow" else "-")
+            lin["imagens_versao"] = info.get("imagens_versao")
+            esperado = lin["imagens_versao"]
+            ok = origem and (esperado is None or lin["imagens_no_tar"] >= esperado)
+            lin["status"] = "OK: pode excluir do Roboflow" if ok else "CONFERIR: incompleto"
+        except Exception as e:  # tar truncado/corrompido
+            lin["status"] = f"ERRO: {type(e).__name__} (baixe de novo)"
+        linhas.append(lin)
+    df = pd.DataFrame(linhas)
+    print(df.to_string(index=False))
+    return df
+
+
 def desligar() -> None:
     """Libera a VM na hora (para de gastar unidades de computação)."""
     from google.colab import runtime  # type: ignore

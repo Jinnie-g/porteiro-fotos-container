@@ -11,9 +11,12 @@ etl:
   # true: borrada/escura/baixa resolução/fora do domínio só viram AVISO no manifesto;
   #       a única exclusão é arquivo corrompido.
   qualidade_so_sinaliza: true
-  # Imagens em tons de cinza (ex.: versões do Roboflow com pré-processamento
-  # 'grayscale') ficam FORA do dataset. Detecção: croma_p99 <= cinza_croma_p99_max.
-  excluir_tons_de_cinza: true
+  # Imagens em tons de cinza: FICAM no dataset, só com o aviso 'tons_de_cinza' no manifesto
+  # (decisão da aluna, 14/12/2026). Elas vêm de datasets coloridos, então são capturas reais
+  # (câmera P&B, modo noturno/IR), não conversão do Roboflow; decidir sobre elas é da Fase 2.
+  # Versões do Roboflow com pré-processamento 'grayscale' continuam evitadas na COLETA
+  # (aí o dataset inteiro foi convertido e a cor original se perde).
+  excluir_tons_de_cinza: false
 
 classes:
   # metadado  (padrão da Fase 1): classes de origem são só guardadas no manifesto;

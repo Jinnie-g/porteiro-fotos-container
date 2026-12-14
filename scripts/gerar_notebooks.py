@@ -74,6 +74,11 @@ shutil.copytree("metadados", f"{info['drive']}/metadados", dirs_exist_ok=True)""
 Fontes já baixadas (presentes no Drive) são puladas: dá para interromper e continuar outro dia."""),
     code("""!python -m porteiro.cli coletar
 colab.salvar()   # cada fonte vira raw/<id>.tar no Drive"""),
+    md("""### 4. O que já pode ser excluído do Roboflow
+Abre cada `.tar` do Drive e confere se todas as imagens estão lá. **Só exclua do Roboflow os projetos com
+status OK.** Linhas `PENDENTE` na célula anterior = forks que ainda não existem na sua conta: faça o fork
+(botão *Fork Project* no link) e rode as células 3 e 4 de novo; o que já foi baixado é pulado."""),
+    code("conferencia = colab.conferir()"),
     code("colab.desligar()  # libera a VM e para de contar tempo"),
 ])
 

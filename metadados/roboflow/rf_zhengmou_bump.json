@@ -1,0 +1,111 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_zhengmou_bump",
+    "tipo": "roboflow",
+    "workspace": "zhengmou",
+    "projeto": "container-damage-bump",
+    "fork": true,
+    "ativo": true,
+    "licenca": "CC BY 4.0",
+    "autor": "zhengmou",
+    "url_pagina": "https://universe.roboflow.com/zhengmou/container-damage-bump",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "zhengmou",
+      "url": "zhengmou"
+    },
+    "project": {
+      "id": "zhengmou/container-damage-bump",
+      "type": "object-detection",
+      "name": "container damage bump",
+      "created": 1742040037.835,
+      "updated": 1742040664.326,
+      "images": 102,
+      "unannotated": 0,
+      "annotation": "bump",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "test": 0,
+        "valid": 6,
+        "train": 96
+      },
+      "colors": {},
+      "classes": {
+        "0": 228,
+        "1": 78
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/xp7Mk0JiZEMQ3LGoXCaXskxN5q13/YlCVQwVrgqBVPg9bY8w9/original.jpg",
+        "thumb": "https://source.roboflow.com/xp7Mk0JiZEMQ3LGoXCaXskxN5q13/YlCVQwVrgqBVPg9bY8w9/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {},
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "blur": {
+          "pixels": 2.5
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "zhengmou/container-damage-bump/2",
+        "name": "2025-03-15 8:11pm",
+        "created": 1742040664.328,
+        "images": 287,
+        "splits": {
+          "valid": 6,
+          "train": 281
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "blur": {
+            "pixels": 2.5
+          }
+        },
+        "exports": [
+          "coco",
+          "yolov11",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "zhengmou/container-damage-bump/1",
+        "name": "2025-03-15 8:02pm",
+        "created": 1742040165.166,
+        "images": 81,
+        "splits": {
+          "valid": 6,
+          "train": 75
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "noise": {
+            "percent": 3.03
+          }
+        },
+        "exports": [
+          "yolov11",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

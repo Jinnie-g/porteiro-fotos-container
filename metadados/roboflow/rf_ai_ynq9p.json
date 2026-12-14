@@ -1,0 +1,155 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_ai_ynq9p",
+    "tipo": "roboflow",
+    "workspace": "ai-lhbpv",
+    "projeto": "container-damage-ynq9p",
+    "fork": true,
+    "ativo": true,
+    "licenca": "CC BY 4.0",
+    "autor": "AI",
+    "url_pagina": "https://universe.roboflow.com/ai-lhbpv/container-damage-ynq9p",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "AI",
+      "url": "ai-lhbpv"
+    },
+    "project": {
+      "id": "ai-lhbpv/container-damage-ynq9p",
+      "type": "object-detection",
+      "name": "Container damage",
+      "created": 1721792267.681,
+      "updated": 1721806544.176,
+      "images": 1906,
+      "unannotated": 0,
+      "annotation": "Damage",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 384,
+        "test": 200,
+        "export": 0,
+        "train": 1322
+      },
+      "colors": {
+        "0": "#C7FC00"
+      },
+      "classes": {
+        "0": 16141
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/ZshXvMeq97Unl8Sppsmkxpw7cBw2/LUREkZ6A0eDMg0XUGJgF/original.jpg",
+        "thumb": "https://source.roboflow.com/ZshXvMeq97Unl8Sppsmkxpw7cBw2/LUREkZ6A0eDMg0XUGJgF/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        },
+        "static-crop": {
+          "y_min": 25,
+          "x_max": 75,
+          "y_max": 75,
+          "x_min": 25
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "flip": {
+          "horizontal": true,
+          "vertical": true
+        },
+        "crop": {
+          "min": 0,
+          "percent": 20
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": true
+        },
+        "rotate": {
+          "degrees": 15
+        },
+        "shear": {
+          "horizontal": 10,
+          "vertical": 10
+        },
+        "saturation": {
+          "percent": 20
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "ai-lhbpv/container-damage-ynq9p/1",
+        "name": "2024-07-24 7:35am",
+        "created": 1721806544.176,
+        "images": 4550,
+        "splits": {
+          "valid": 384,
+          "test": 200,
+          "train": 3966
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "static-crop": {
+            "y_min": 25,
+            "x_max": 75,
+            "y_max": 75,
+            "x_min": 25
+          }
+        },
+        "augmentation": {
+          "saturation": {
+            "percent": 20
+          },
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "shear": {
+            "horizontal": 10,
+            "vertical": 10
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          }
+        },
+        "exports": [
+          "yolo26",
+          "yolov11",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

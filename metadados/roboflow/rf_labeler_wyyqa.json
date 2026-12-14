@@ -1,0 +1,203 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_labeler_wyyqa",
+    "tipo": "roboflow",
+    "workspace": "labeler-projects",
+    "projeto": "container-damage-wyyqa",
+    "fork": true,
+    "ativo": true,
+    "licenca": "CC BY 4.0",
+    "autor": "Labeler Projects",
+    "url_pagina": "https://universe.roboflow.com/labeler-projects/container-damage-wyyqa",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "Labeler Projects",
+      "url": "labeler-projects"
+    },
+    "project": {
+      "id": "labeler-projects/container-damage-wyyqa",
+      "type": "object-detection",
+      "name": "Container Damage",
+      "created": 1676407536.16,
+      "updated": 1676408132.179,
+      "images": 77,
+      "unannotated": 0,
+      "annotation": "Container-Damage",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 15,
+        "test": 9,
+        "export": 0,
+        "train": 53
+      },
+      "colors": {
+        "Damage": "#C7FC00"
+      },
+      "classes": {
+        "Damage": 1782
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/ACxDDH5KzCgXpusRirJ9wVJ6bAw2/89u5TW9pAdRZpCIUHF7R/original.jpg",
+        "thumb": "https://source.roboflow.com/ACxDDH5KzCgXpusRirJ9wVJ6bAw2/89u5TW9pAdRZpCIUHF7R/thumb.jpg",
+        "annotation": "https://source.roboflow.com/ACxDDH5KzCgXpusRirJ9wVJ6bAw2/89u5TW9pAdRZpCIUHF7R/annotation-Container-Damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        }
+      },
+      "augmentation": {
+        "flip": {
+          "horizontal": true,
+          "vertical": true
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": true
+        },
+        "noise": {
+          "percent": 5
+        },
+        "cutout": {
+          "count": 3,
+          "percent": 8
+        },
+        "crop": {
+          "min": 0,
+          "percent": 20
+        },
+        "rotate": {
+          "degrees": 15
+        },
+        "shear": {
+          "horizontal": 15,
+          "vertical": 15
+        },
+        "image": {
+          "versions": 6
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "labeler-projects/container-damage-wyyqa/2",
+        "name": "2023-02-14 3:55pm",
+        "created": 1676408132.266,
+        "images": 342,
+        "splits": {
+          "valid": 15,
+          "test": 9,
+          "train": 318
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-wyyqa/2",
+          "endpoint": "https://serverless.roboflow.com/container-damage-wyyqa/2",
+          "start": 1676408178.505,
+          "end": 1676410740.87,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "43.10",
+          "recall": "42.62",
+          "precision": "60.16"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 6
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "shear": {
+            "horizontal": 15,
+            "vertical": 15
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": true,
+            "counter-clockwise": true
+          },
+          "noise": {
+            "percent": 5
+          },
+          "cutout": {
+            "count": 3,
+            "percent": 8
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          }
+        },
+        "exports": [
+          "coco",
+          "darknet",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "labeler-projects/container-damage-wyyqa/1",
+        "name": "2023-02-14 3:46pm",
+        "created": 1676407606.653,
+        "images": 77,
+        "splits": {
+          "valid": 15,
+          "test": 9,
+          "train": 53
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-wyyqa/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-wyyqa/1",
+          "start": 1676408156.156,
+          "end": 1676411761.449,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "28.15",
+          "recall": "27.33",
+          "precision": "52.59"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "yolov5pytorch"
+        ]
+      }
+    ]
+  }
+}

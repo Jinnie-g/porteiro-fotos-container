@@ -45,6 +45,64 @@ def _rf_api(caminho: str) -> dict:
         return json.load(r)
 
 
+def _rf_post(caminho: str, corpo: dict) -> dict:
+    chave = os.environ.get("ROBOFLOW_API_KEY")
+    if not chave:
+        raise RuntimeError("Defina ROBOFLOW_API_KEY (no Colab: Secrets -> ROBOFLOW_API_KEY).")
+    req = urllib.request.Request(f"https://api.roboflow.com/{caminho}", method="POST",
+                                 data=json.dumps(corpo).encode(),
+                                 headers={"Authorization": f"Bearer {chave}",
+                                          "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return json.load(r)
+
+
+# Versão "limpa" gerada nos forks: só corrige a orientação EXIF. Sem resize, sem
+# augmentation, sem tons de cinza, sem tile (regra da 1ª versão limpa da Fase 1).
+VERSAO_LIMPA = {"preprocessing": {"auto-orient": True}, "augmentation": {}}
+WORKSPACE_PADRAO = "giovanna-alcantara"
+
+
+def resolver_fork(fonte: dict, workspace: str | None = None) -> dict | None:
+    """Acha o fork de `fonte` no workspace da aluna e garante uma versão limpa.
+
+    O Roboflow cria o fork com o slug original + sufixo aleatório (ex.:
+    container-damage-3idpd -> container-damage-3idpd-6ab99). A API não faz fork, mas
+    gera versão: se o fork não tiver versão limpa, gera uma com VERSAO_LIMPA.
+    Retorna a fonte apontando para o fork, ou None se o fork ainda não existe.
+    """
+    ws = workspace or os.environ.get("ROBOFLOW_WORKSPACE", WORKSPACE_PADRAO)
+    alvo = fonte["projeto"]
+    projetos = _rf_api(ws)["workspace"]["projects"]
+    achados = [p["id"].split("/", 1)[1] for p in projetos
+               if p["id"].split("/", 1)[1] == alvo or p["id"].split("/", 1)[1].startswith(alvo + "-")]
+    if not achados:
+        return None
+    slug = sorted(achados)[0]
+    info = _rf_api(f"{ws}/{slug}")
+    limpas = [v for v in info.get("versions", []) if not avisos_bloqueantes(v)]
+    if not limpas:
+        print(f"[coleta] {fonte['id']}: gerando versão limpa no fork {ws}/{slug} ...")
+        _rf_post(f"{ws}/{slug}/generate", VERSAO_LIMPA)
+        for _ in range(180):  # geração é assíncrona: espera até ~15 min
+            time.sleep(5)
+            info = _rf_api(f"{ws}/{slug}")
+            limpas = [v for v in info.get("versions", [])
+                      if v.get("images") and not avisos_bloqueantes(v)]
+            if limpas:
+                break
+        else:
+            raise TimeoutError(f"{fonte['id']}: versão do fork não ficou pronta")
+    versao = min(int(str(v["id"]).rsplit("/", 1)[1]) for v in limpas)
+    return {**fonte, "workspace": ws, "projeto": slug, "versao": versao,
+            "fork_de": f"{fonte['workspace']}/{fonte['projeto']}"}
+
+
+def avisos_bloqueantes(v: dict) -> list[str]:
+    """Avisos que impedem usar a versão (augmentation, tons de cinza, tile)."""
+    return [a for a in avisos_versao(v) if a.split(":")[0] in ("AUG", "CINZA", "TILE")]
+
+
 def avisos_versao(v: dict) -> list[str]:
     """Problemas de uma versão do Roboflow para a Fase 1 (dados brutos e rótulos completos)."""
     avisos = []
@@ -173,6 +231,13 @@ def coletar(fontes: list[dict], pasta_raw: Path, refazer: bool = False) -> list[
             print(f"[coleta] {f['id']}: já baixado, pulando")
             feitos.append(destino)
             continue
+        if f.get("fork"):
+            resolvida = resolver_fork(f)
+            if resolvida is None:
+                print(f"[coleta] PENDENTE {f['id']}: faça o fork de {f.get('url_pagina')} "
+                      "para o seu workspace e rode a coleta de novo")
+                continue
+            f = resolvida
         destino.mkdir(parents=True, exist_ok=True)
         print(f"[coleta] {f['id']} ({f['tipo']}) ...")
         feitos.append(BAIXADORES[f["tipo"]](f, destino))

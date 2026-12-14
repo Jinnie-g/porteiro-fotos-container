@@ -9,8 +9,9 @@
     "licenca": "CC BY 4.0",
     "url_pagina": "https://universe.roboflow.com/ai-lhbpv/damage-2laqu",
     "prioridade": 50,
-    "ativo": false,
-    "pendencia": "fork + versão sem aug"
+    "ativo": true,
+    "fork": true,
+    "pendencia": "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
   },
   "api": {
     "workspace": {

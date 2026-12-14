@@ -1,0 +1,112 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_masterwork_fach7",
+    "tipo": "roboflow",
+    "workspace": "25099823-siswa-um-edu-my",
+    "projeto": "container-damage-fach7",
+    "fork": true,
+    "ativo": true,
+    "licenca": "CC BY 4.0",
+    "autor": "Master Work",
+    "url_pagina": "https://universe.roboflow.com/25099823-siswa-um-edu-my/container-damage-fach7",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "Master Work",
+      "url": "25099823-siswa-um-edu-my"
+    },
+    "project": {
+      "id": "25099823-siswa-um-edu-my/container-damage-fach7",
+      "type": "object-detection",
+      "name": "Container Damage",
+      "created": 1787053423.273,
+      "updated": 1795595910.199,
+      "images": 165,
+      "unannotated": 0,
+      "annotation": "Container-Damage",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 129,
+        "valid": 27,
+        "test": 9
+      },
+      "colors": {
+        "Rust": "#8622FF",
+        "Dent": "#FE0056"
+      },
+      "classes": {
+        "Dent": 271,
+        "Rust": 556,
+        "DAMAGE - MINOR DENT": 14,
+        "DAMAGE - RUST": 9,
+        "DENT": 26,
+        "dent": 47,
+        "Deformation": 302,
+        "Container Code": 38,
+        "Floor Delamination": 27,
+        "Floor Dust": 15,
+        "Dent and Rust": 13,
+        "Dust": 47,
+        "Floor Powder": 8,
+        "Floor Oil Stain": 11,
+        "Floor Crack": 7,
+        "Floor Fungal": 5,
+        "Hole": 12,
+        "Rust and Crack": 4,
+        "Oil Stain": 53,
+        "Floor Hole": 28,
+        "Crack": 11,
+        "Rust and Oil Stain": 2,
+        "Powder and Rust": 40,
+        "Floor Swelling": 4,
+        "powder": 1,
+        "nails on panel": 1,
+        "Nails": 3,
+        "Tear": 14,
+        "Good Floor": 1
+      },
+      "icon": null,
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "25099823-siswa-um-edu-my/container-damage-fach7/1",
+        "name": "2026-10-24 6:28pm",
+        "created": 1792837710.134,
+        "images": 260,
+        "splits": {
+          "valid": 52,
+          "test": 26,
+          "train": 182
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 512,
+            "height": 512,
+            "format": "Stretch to"
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

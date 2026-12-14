@@ -9,8 +9,9 @@
     "licenca": "CC BY 4.0",
     "url_pagina": "https://universe.roboflow.com/gustavo-ljpis/container-damage-multiclass-segmentation",
     "prioridade": 20,
-    "ativo": false,
-    "pendencia": "fork + versão; confirmar nomes das classes 0/1/2"
+    "ativo": true,
+    "fork": true,
+    "pendencia": "se ainda não existir na sua conta: Fork Project no link acima (a coleta avisa)"
   },
   "api": {
     "workspace": {
