@@ -1,0 +1,117 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_serein12_damage",
+    "tipo": "roboflow",
+    "workspace": "serein12",
+    "projeto": "container-damage-3idpd",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/serein12/container-damage-3idpd",
+    "prioridade": 40,
+    "ativo": false,
+    "pendencia": "fork + versão sem aug"
+  },
+  "api": {
+    "workspace": {
+      "name": "Serein12",
+      "url": "serein12"
+    },
+    "project": {
+      "id": "serein12/container-damage-3idpd",
+      "type": "object-detection",
+      "name": "container damage",
+      "created": 1734270790.06,
+      "updated": 1734274017.546,
+      "images": 4251,
+      "unannotated": 0,
+      "annotation": "container",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 0,
+        "test": 0,
+        "train": 4251
+      },
+      "colors": {},
+      "classes": {
+        "0": 3500,
+        "1": 1096,
+        "2": 5816
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/XB7D6rzRBATbzAlXoxBbLXrilSB2/49KwBPKE3d3EN8Di5ssT/original.jpg",
+        "thumb": "https://source.roboflow.com/XB7D6rzRBATbzAlXoxBbLXrilSB2/49KwBPKE3d3EN8Di5ssT/thumb.jpg",
+        "annotation": "https://source.roboflow.com/XB7D6rzRBATbzAlXoxBbLXrilSB2/49KwBPKE3d3EN8Di5ssT/annotation-container.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "height": 640,
+          "width": 640
+        }
+      },
+      "augmentation": {
+        "flip": {
+          "horizontal": true,
+          "vertical": false
+        },
+        "crop": {
+          "min": 0,
+          "percent": 20
+        },
+        "noise": {
+          "percent": 5.01
+        },
+        "image": {
+          "versions": 2
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "serein12/container-damage-3idpd/1",
+        "name": "2024-12-15 10:46pm",
+        "created": 1734274017.546,
+        "images": 8502,
+        "splits": {
+          "train": 8502
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "height": 640,
+            "width": 640
+          }
+        },
+        "augmentation": {
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          },
+          "noise": {
+            "percent": 5.01
+          },
+          "image": {
+            "versions": 2
+          }
+        },
+        "exports": [
+          "coco",
+          "voc",
+          "yolov11",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

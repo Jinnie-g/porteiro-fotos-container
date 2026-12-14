@@ -1,0 +1,77 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_giovanna_final_container",
+    "tipo": "roboflow",
+    "workspace": "giovanna-alcantara",
+    "projeto": "final-container-dataset-prasz",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://app.roboflow.com/giovanna-alcantara/final-container-dataset-prasz",
+    "prioridade": 30
+  },
+  "api": {
+    "workspace": {
+      "name": "Giovannas Workspace",
+      "url": "giovanna-alcantara",
+      "members": 1
+    },
+    "project": {
+      "id": "giovanna-alcantara/final-container-dataset-prasz",
+      "type": "object-detection",
+      "name": "FINAL CONTAINER DATASET",
+      "created": 1721368825.587,
+      "updated": 1797245515.682,
+      "images": 2739,
+      "unannotated": 0,
+      "annotation": "Dent",
+      "versions": 1,
+      "public": false,
+      "multilabel": false,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 1889,
+        "valid": 277,
+        "test": 573,
+        "unassigned": 0
+      },
+      "colors": {
+        "Rust": "#FF8000"
+      },
+      "classes": {
+        "Rust": 3432
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/D9sqphAWv8hSiCDA5REr/original.jpg",
+        "thumb": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/D9sqphAWv8hSiCDA5REr/thumb.jpg",
+        "annotation": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/D9sqphAWv8hSiCDA5REr/annotation-Dent.png"
+      },
+      "preprocessing": {
+        "auto-orient": true
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "giovanna-alcantara/final-container-dataset-prasz/1",
+        "name": "2026-12-14 10:51am",
+        "created": 1797245515.682,
+        "images": 2739,
+        "splits": {
+          "valid": 277,
+          "test": 573,
+          "train": 1889
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true
+        },
+        "augmentation": {},
+        "exports": [
+          "coco"
+        ]
+      }
+    ]
+  }
+}

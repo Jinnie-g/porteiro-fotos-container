@@ -1,0 +1,165 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_vmu_damege_cont1",
+    "tipo": "roboflow",
+    "workspace": "vietnam-meritime-university",
+    "projeto": "damege-cont_1",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/vietnam-meritime-university/damege-cont_1",
+    "prioridade": 40,
+    "ativo": true
+  },
+  "api": {
+    "workspace": {
+      "name": "VietNam Meritime University",
+      "url": "vietnam-meritime-university"
+    },
+    "project": {
+      "id": "vietnam-meritime-university/damege-cont_1",
+      "type": "instance-segmentation",
+      "name": "Damege Cont_1",
+      "created": 1718355312.884,
+      "updated": 1721716166.603,
+      "images": 737,
+      "unannotated": -53,
+      "annotation": "dame",
+      "versions": 4,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 148,
+        "test": 74,
+        "export": 0,
+        "train": 515
+      },
+      "colors": {
+        "dame": "#C7FC00",
+        "xxx": "#8622FF",
+        "fix": "#FE0056",
+        "good": "#00FFCE"
+      },
+      "classes": {
+        "fix": 92,
+        "good": 93,
+        "dame": 327,
+        "xxx": 1932
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/GDGyZscIbaUnu8LP4YbpaVQGOL22/DToVmSWqXfFlcZFUwN2A/original.jpg",
+        "thumb": "https://source.roboflow.com/GDGyZscIbaUnu8LP4YbpaVQGOL22/DToVmSWqXfFlcZFUwN2A/thumb.jpg",
+        "annotation": "https://source.roboflow.com/GDGyZscIbaUnu8LP4YbpaVQGOL22/DToVmSWqXfFlcZFUwN2A/annotation-dame.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Fit (white edges) in",
+          "width": "640",
+          "height": "640"
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "vietnam-meritime-university/damege-cont_1/4",
+        "name": "2024-07-23 6:29am",
+        "created": 1721716166.604,
+        "images": 737,
+        "splits": {
+          "valid": 148,
+          "test": 74,
+          "train": 515
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Fit (white edges) in",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco-segmentation",
+          "tensorflow",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "vietnam-meritime-university/damege-cont_1/3",
+        "name": "2024-07-09 8:06am",
+        "created": 1720512373.415,
+        "images": 409,
+        "splits": {
+          "valid": 82,
+          "test": 41,
+          "train": 286
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Fit (white edges) in",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "vietnam-meritime-university/damege-cont_1/2",
+        "name": "2024-07-03 6:59am",
+        "created": 1719989980.245,
+        "images": 291,
+        "splits": {
+          "valid": 58,
+          "test": 29,
+          "train": 204
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Fit (white edges) in",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco-segmentation",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "vietnam-meritime-university/damege-cont_1/1",
+        "name": "2024-07-01 1:57am",
+        "created": 1719799027.131,
+        "images": 291,
+        "splits": {
+          "valid": 58,
+          "test": 29,
+          "train": 204
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

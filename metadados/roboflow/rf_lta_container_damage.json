@@ -1,0 +1,93 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_lta_container_damage",
+    "tipo": "roboflow",
+    "workspace": "lta-hutke",
+    "projeto": "container-damage-aeiq9",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/lta-hutke/container-damage-aeiq9",
+    "prioridade": 10
+  },
+  "api": {
+    "workspace": {
+      "name": "LTA",
+      "url": "lta-hutke"
+    },
+    "project": {
+      "id": "lta-hutke/container-damage-aeiq9",
+      "type": "object-detection",
+      "name": "Container Damage",
+      "created": 1764143299.429,
+      "updated": 1764144100.736,
+      "images": 955,
+      "unannotated": 0,
+      "annotation": "objects",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 770,
+        "valid": 185,
+        "test": 0,
+        "export": 0
+      },
+      "colors": {
+        "broken": "#C7FC00",
+        "rust": "#8622FF",
+        "bent": "#FE0056",
+        "scratch": "#00FFCE",
+        "dent": "#FF8000",
+        "crack": "#00B7EB",
+        "hole": "#FFFF00",
+        "weld_damage": "#FF00FF"
+      },
+      "classes": {
+        "scratch": 30,
+        "bent": 57,
+        "weld_damage": 1,
+        "crack": 132,
+        "rust": 53,
+        "dent": 62,
+        "broken": 543,
+        "hole": 237
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/WjT5qy7ZlyaxoHXk1LI4IPkarHx1/jZyHJ9d1ARspVnn3QX0y/original.jpg",
+        "thumb": "https://source.roboflow.com/WjT5qy7ZlyaxoHXk1LI4IPkarHx1/jZyHJ9d1ARspVnn3QX0y/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "lta-hutke/container-damage-aeiq9/1",
+        "name": "Roboflow Instant 1 [Eval]",
+        "created": 1764144100.735,
+        "images": 955,
+        "splits": {
+          "valid": 185,
+          "train": 770
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "darknet",
+          "yolo26",
+          "yolov11",
+          "yolov8",
+          "yolov9"
+        ]
+      }
+    ]
+  }
+}

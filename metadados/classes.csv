@@ -1,0 +1,142 @@
+id,classe_origem,caixas
+rf_lta_container_damage,broken,543
+rf_lta_container_damage,hole,237
+rf_lta_container_damage,crack,132
+rf_lta_container_damage,dent,62
+rf_lta_container_damage,bent,57
+rf_lta_container_damage,rust,53
+rf_lta_container_damage,scratch,30
+rf_lta_container_damage,weld_damage,1
+rf_nothing_container_damage,crack,311
+rf_nothing_container_damage,Bend,78
+rf_nothing_container_damage,Rust,27
+rf_nothing_container_damage,Scratch,4
+rf_giovanna_container_defection,dent,544
+rf_giovanna_container_defection,bent,288
+rf_giovanna_container_defection,scratch,255
+rf_giovanna_container_defection,cut,243
+rf_giovanna_container_defection,holed,86
+rf_giovanna_container_defection,bulged,80
+rf_giovanna_container_defection,caved_in,55
+rf_giovanna_container_defection,cracked,10
+rf_giovanna_container_defection,broken,5
+rf_giovanna_container_defection,missing,4
+rf_segzf5mp_container_damage_2,Small Dent,67
+rf_segzf5mp_container_damage_2,Rust,10
+rf_segzf5mp_container_damage_2,Back door side rust,10
+rf_segzf5mp_container_damage_2,Small Rust,9
+rf_segzf5mp_container_damage_2,Upper Side Rust,8
+rf_segzf5mp_container_damage_2,Slightly Rust,8
+rf_segzf5mp_container_damage_2,Dent & Rust,6
+rf_segzf5mp_container_damage_2,Push In,6
+rf_segzf5mp_container_damage_2,Dent,5
+rf_segzf5mp_container_damage_2,Crack,5
+rf_segzf5mp_container_damage_2,Front Side Rust,4
+rf_segzf5mp_container_damage_2,Push Out,3
+rf_konkuk_container,DAMAGE - MINOR DENT,225
+rf_konkuk_container,DAMAGE - RUST,200
+rf_konkuk_container,DAMAGE - HOLE,159
+rf_konkuk_container,DAMAGE - DEFRAME,155
+rf_konkuk_container,DAMAGE - MAJOR DENT,138
+rf_hi_container_damage_v2,Rusty,2933
+rf_hi_container_damage_v2,Scratch,1657
+rf_hi_container_damage_v2,Dent,1029
+rf_hi_container_damage_v2,Deframe,186
+rf_hi_container_damage_v2,Hole,184
+rf_gvpak_uekkr,Rust,1547
+rf_gvpak_uekkr,Dent,893
+rf_gvpak_uekkr,Minor-Dent,694
+rf_gvpak_uekkr,Hole,280
+rf_gvpak_uekkr,Deframe,100
+rf_ha37k_new,Rust,631
+rf_ha37k_new,Dent,307
+rf_ha37k_new,Minor-Dent,277
+rf_ha37k_new,Hole,98
+rf_ha37k_new,Deframe,37
+rf_ha37k_new,Major-Dent,13
+rf_ha37k_new,minor dent,2
+rf_ha37k_3,Rust,631
+rf_ha37k_3,Not Damage,474
+rf_ha37k_3,Dent,308
+rf_ha37k_3,Minor-Dent,266
+rf_ha37k_3,Hole,98
+rf_ha37k_3,Deframe,37
+rf_ha37k_3,Major-Dent,6
+rf_5hrxk_latest_dent,Rust,4011
+rf_5hrxk_latest_dent,Dent,3940
+rf_5hrxk_latest_dent,Hole,650
+rf_containerdetect,Rusty,90
+rf_containerdetect,Dent,87
+rf_containerdetect,Scratch,75
+rf_containerdetect,Cat,1
+rf_dissertation_compiled,DAMAGE - MINOR DENT,614
+rf_dissertation_compiled,DAMAGE - RUST,537
+rf_dissertation_compiled,DAMAGE - MAJOR DENT,243
+rf_dissertation_compiled,DAMAGE - DEFRAME,243
+rf_dissertation_compiled,DAMAGE - HOLE,229
+rf_amar_aug2,2,15159
+rf_amar_aug2,0,8929
+rf_amar_aug2,1,6002
+rf_gustavo_multiclass_seg,0,1411
+rf_gustavo_multiclass_seg,2,994
+rf_gustavo_multiclass_seg,1,401
+rf_giovanna_my_dataset,Dent,3539
+rf_giovanna_my_dataset,Rust,3428
+rf_giovanna_my_dataset,Hole,3008
+rf_giovanna_final_container,Rust,3432
+rf_giovanna_lt,rust,8053
+rf_giovanna_lt,dent,4728
+rf_giovanna_lt,hole,1190
+rf_port_of_kiel,Damage,16278
+rf_rapport_damage_2,damage,15132
+rf_ly_damage_seg,Damage,29376
+rf_fianna_container,Damage,1322
+rf_ctnr_damage,damage,805
+rf_ai_damage,Damage_detection - v1 2024-06-28 7:16am,248
+rf_gvpak_full,Damage,466
+rf_gvpak_full,Not Damage,310
+rf_amar_aug,2,1304
+rf_amar_aug,0,476
+rf_amar_aug,1,174
+rf_thanh_yolonas,0,27807
+rf_latech2_damages,Rust,793
+rf_latech2_damages,Scratch,622
+rf_latech2_damages,Dent,399
+rf_latech2_damages,Hole,40
+rf_latech2_damages,Deframe,2
+rf_hmenv_container_damage,rust,14550
+rf_hmenv_container_damage,dent,7570
+rf_hmenv_container_damage,hole,2012
+rf_mytrux_container_damage,Container-Damage,9554
+rf_7p9vx_balanced_automl,DAMAGE - MINOR DENT,225
+rf_7p9vx_balanced_automl,DAMAGE - RUST,200
+rf_7p9vx_balanced_automl,DAMAGE - HOLE,159
+rf_7p9vx_balanced_automl,DAMAGE - DEFRAME,155
+rf_7p9vx_balanced_automl,DAMAGE - MAJOR DENT,138
+rf_gvpak_balanced_classes,DAMAGE - MINOR DENT,225
+rf_gvpak_balanced_classes,DAMAGE - RUST,200
+rf_gvpak_balanced_classes,DAMAGE - HOLE,159
+rf_gvpak_balanced_classes,DAMAGE - DEFRAME,155
+rf_gvpak_balanced_classes,DAMAGE - MAJOR DENT,138
+rf_vmu_damege_cont1,xxx,1932
+rf_vmu_damege_cont1,dame,327
+rf_vmu_damege_cont1,good,93
+rf_vmu_damege_cont1,fix,92
+rf_giovanna_gyvkh_full,Damage,466
+rf_giovanna_gyvkh_full,Not Damage,310
+rf_serein12_damage,2,5816
+rf_serein12_damage,0,3500
+rf_serein12_damage,1,1096
+rf_achmad_damage_container,Penyok,173
+rf_achmad_damage_container,Karat,90
+rf_achmad_damage_container,Lubang,36
+rf_capstone_container,container,1205
+rf_capstone_container,lorry,373
+rf_capstone_container,van,168
+rf_leon22_damage,CT,1428
+rf_leon22_damage,BT,157
+rf_leon22_damage,OBT,45
+rf_duyanh_lt,rust,8331
+rf_duyanh_lt,dent,4805
+rf_duyanh_lt,hole,2863
+rf_publicfree_inspection,damage,29376

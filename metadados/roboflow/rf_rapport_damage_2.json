@@ -1,0 +1,195 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_rapport_damage_2",
+    "tipo": "roboflow",
+    "workspace": "rapport-4eukc",
+    "projeto": "container-damage-2",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/rapport-4eukc/container-damage-2",
+    "prioridade": 50
+  },
+  "api": {
+    "workspace": {
+      "name": "Rapport",
+      "url": "rapport-4eukc"
+    },
+    "project": {
+      "id": "rapport-4eukc/container-damage-2",
+      "type": "object-detection",
+      "name": "container damage 2",
+      "created": 1767789570.601,
+      "updated": 1768993255.962,
+      "images": 3842,
+      "unannotated": 0,
+      "annotation": "Damage-mUKN",
+      "versions": 6,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 3068,
+        "valid": 774,
+        "test": 0,
+        "export": 0
+      },
+      "colors": {
+        "damage": "#C7FC00"
+      },
+      "classes": {
+        "damage": 15132
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/qU5C2Ct9uNP7Bb8oVjlFD4TF3Vg1/2rGXitI5rpi8ByB7727C/original.jpg",
+        "thumb": "https://source.roboflow.com/qU5C2Ct9uNP7Bb8oVjlFD4TF3Vg1/2rGXitI5rpi8ByB7727C/thumb.jpg",
+        "annotation": "https://source.roboflow.com/qU5C2Ct9uNP7Bb8oVjlFD4TF3Vg1/2rGXitI5rpi8ByB7727C/annotation-Damage-mUKN.png"
+      },
+      "preprocessing": {},
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "rapport-4eukc/container-damage-2/6",
+        "name": "2026-01-21 10:37am",
+        "created": 1768972068.258,
+        "images": 3842,
+        "splits": {
+          "valid": 774,
+          "train": 3068
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "yolo26",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "rapport-4eukc/container-damage-2/5",
+        "name": "2026-01-14 5:26pm",
+        "created": 1768391768.929,
+        "images": 31454,
+        "splits": {
+          "valid": 774,
+          "train": 30680
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Fit (reflect edges) in",
+            "width": "1024",
+            "height": "1024"
+          }
+        },
+        "augmentation": {
+          "noise": {
+            "percent": 0.14
+          },
+          "brightness": {
+            "percent": 10,
+            "brighten": true,
+            "darken": true
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          },
+          "blur": {
+            "pixels": 1
+          },
+          "image": {
+            "versions": 10
+          }
+        },
+        "exports": [
+          "yolov11"
+        ]
+      },
+      {
+        "id": "rapport-4eukc/container-damage-2/4",
+        "name": "2026-01-13 1:03pm",
+        "created": 1768289635.954,
+        "images": 2234,
+        "splits": {
+          "valid": 444,
+          "train": 1790
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Fit (reflect edges) in",
+            "width": "1024",
+            "height": "1024"
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov11"
+        ]
+      },
+      {
+        "id": "rapport-4eukc/container-damage-2/3",
+        "name": "2026-01-13 1:03pm",
+        "created": 1768289608.71,
+        "images": 2234,
+        "splits": {
+          "valid": 444,
+          "train": 1790
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true
+        },
+        "augmentation": {},
+        "exports": []
+      },
+      {
+        "id": "rapport-4eukc/container-damage-2/2",
+        "name": "2026-01-13 10:39am",
+        "created": 1768280960.069,
+        "images": 2234,
+        "splits": {
+          "valid": 444,
+          "train": 1790
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": []
+      },
+      {
+        "id": "rapport-4eukc/container-damage-2/1",
+        "name": "2026-01-13 10:33am",
+        "created": 1768280609.407,
+        "images": 2234,
+        "splits": {
+          "valid": 444,
+          "train": 1790
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Fit (reflect edges) in",
+            "width": "1024",
+            "height": "10"
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov11"
+        ]
+      }
+    ]
+  }
+}

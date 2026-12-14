@@ -1,0 +1,109 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_latech2_damages",
+    "tipo": "roboflow",
+    "workspace": "latech2",
+    "projeto": "container-damages",
+    "versao": 2,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/latech2/container-damages",
+    "prioridade": 20
+  },
+  "api": {
+    "workspace": {
+      "name": "LATECH2",
+      "url": "latech2"
+    },
+    "project": {
+      "id": "latech2/container-damages",
+      "type": "object-detection",
+      "name": "Container Damages",
+      "created": 1729821114.154,
+      "updated": 1734323906.002,
+      "images": 513,
+      "unannotated": 0,
+      "annotation": "-Deframe-Dent-Hole-Rust-Scratch",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 387,
+        "valid": 126,
+        "test": 0
+      },
+      "colors": {
+        "Deframe": "#8622FF",
+        "Dent": "#FE0056",
+        "Hole": "#00FFCE",
+        "Rust": "#FF8000",
+        "Scratch": "#00B7EB",
+        "Scratch_negative": "#00B7EB"
+      },
+      "classes": {
+        "Deframe": 2,
+        "Hole": 40,
+        "Scratch": 622,
+        "Dent": 399,
+        "Rust": 793
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/9sVXnEITWoNsJC9JNAmV5H6r23m1/09EpIPphdwxiocbKMtp9/original.jpg",
+        "thumb": "https://source.roboflow.com/9sVXnEITWoNsJC9JNAmV5H6r23m1/09EpIPphdwxiocbKMtp9/thumb.jpg",
+        "annotation": "https://source.roboflow.com/9sVXnEITWoNsJC9JNAmV5H6r23m1/09EpIPphdwxiocbKMtp9/annotation--Deframe-Dent-Hole-Rust-Scratch.png"
+      },
+      "preprocessing": {},
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "latech2/container-damages/2",
+        "name": "2024-11-25 10:12am",
+        "created": 1732500729.318,
+        "images": 513,
+        "splits": {
+          "valid": 126,
+          "train": 387
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "yolo26",
+          "yolov11",
+          "yolov12",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "latech2/container-damages/1",
+        "name": "2024-10-25 10:03am",
+        "created": 1729850632.647,
+        "images": 1196,
+        "splits": {
+          "valid": 126,
+          "train": 1070
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "brightness": {
+            "percent": 2,
+            "brighten": true,
+            "darken": true
+          }
+        },
+        "exports": [
+          "yolov12",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

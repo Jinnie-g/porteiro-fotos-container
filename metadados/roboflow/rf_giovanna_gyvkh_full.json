@@ -1,0 +1,55 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_giovanna_gyvkh_full",
+    "tipo": "roboflow",
+    "workspace": "giovannas-workspace-gyvkh",
+    "projeto": "container-damage-detection-full-ivpen",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/giovannas-workspace-gyvkh/container-damage-detection-full-ivpen",
+    "prioridade": 30,
+    "ativo": false,
+    "pendencia": "outro workspace seu; gerar versão lá se quiser usar (é o mesmo conteúdo do gvpak full)"
+  },
+  "api": {
+    "workspace": {
+      "name": "Giovannas Workspace",
+      "url": "giovannas-workspace-gyvkh"
+    },
+    "project": {
+      "id": "giovannas-workspace-gyvkh/container-damage-detection-full-ivpen",
+      "type": "object-detection",
+      "name": "Container Damage Detection Full",
+      "created": 1688974466.653,
+      "updated": 1777320467.14,
+      "images": 743,
+      "unannotated": 0,
+      "annotation": "Container-Damage",
+      "versions": 0,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 149,
+        "test": 74,
+        "train": 520
+      },
+      "colors": {
+        "Not Damage": "#8622FF",
+        "Damage": "#C7FC00"
+      },
+      "classes": {
+        "Not Damage": 310,
+        "Damage": 466
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/qpv5NaUA5YQCy1kdbg3tSkxtw4G2/76tNPSgHIiSEv90yR5Ym/original.jpg",
+        "thumb": "https://source.roboflow.com/qpv5NaUA5YQCy1kdbg3tSkxtw4G2/76tNPSgHIiSEv90yR5Ym/thumb.jpg",
+        "annotation": "https://source.roboflow.com/qpv5NaUA5YQCy1kdbg3tSkxtw4G2/76tNPSgHIiSEv90yR5Ym/annotation-Container-Damage.png"
+      },
+      "preprocessing": {},
+      "augmentation": {}
+    },
+    "versions": []
+  }
+}

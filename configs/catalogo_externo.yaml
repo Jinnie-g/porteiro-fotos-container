@@ -1,0 +1,131 @@
+# Fontes fora do Roboflow encontradas na pesquisa de 14/12/2026 (GitHub, Kaggle,
+# Hugging Face, Zenodo, Ultralytics). Não foram baixadas: daqui não há acesso a
+# kaggle.com / huggingface.co / zenodo.org, e os repositórios do GitHub não puderam
+# ser abertos (só a busca). 'status' diz o que conferir antes de ativar em fontes.yaml.
+externos:
+  - id: kaggle_hellofan_container_damage
+    origem: Kaggle
+    autor: "冯帆 fan (hellofan)"
+    nome: Container damage detection
+    url: https://www.kaggle.com/datasets/hellofan/container-damage-detection
+    tamanho: "~687 MB (zip)"
+    classes: verificar
+    licenca: verificar
+    status: candidato forte (maior do Kaggle); conferir classes, formato e sobreposição com Roboflow
+  - id: kaggle_mehmedumer_container_damage
+    origem: Kaggle
+    autor: Muhammad Umer Khan (mehmedumer0028)
+    nome: Container Damage
+    url: https://www.kaggle.com/datasets/mehmedumer0028/container-damage
+    tamanho: "~639 MB (zip)"
+    classes: verificar
+    licenca: verificar
+    status: candidato forte; conferir se é cópia de datasets do Roboflow
+  - id: kaggle_stanleysun_container_damage
+    origem: Kaggle
+    autor: Stanley Sun (stanleysun233)
+    nome: Container Damage Detection
+    url: https://www.kaggle.com/datasets/stanleysun233/container-damage-detection
+    tamanho: "~19,6 MB (zip)"
+    classes: verificar
+    licenca: MIT
+    status: pequeno; o mesmo autor tem projeto no Roboflow (stanleysun233/container-damage-detection-d1wht, hoje indisponível)
+  - id: hf_guztavu_container_damage
+    origem: Hugging Face
+    autor: Guztavu
+    nome: Maritime Container Damage (container-damage)
+    url: https://huggingface.co/datasets/Guztavu/container-damage
+    tamanho: "449 imagens com avaria (2.895 caixas YOLO) + 791 sem avaria + 273 máscaras"
+    classes: dent, hole, rust
+    licenca: verificar (acesso condicionado - aceitar termos na página)
+    status: candidato forte; parece ser a mesma base do rf_gustavo_multiclass_seg (273 máscaras); traz 791 NEGATIVAS reais
+  - id: zenodo_seafront
+    origem: Zenodo
+    autor: SeaFront (DOI 10.5281/zenodo.10204550)
+    nome: SeaFront - Synthetic dataset for visual container inspection
+    url: https://zenodo.org/records/10204550
+    tamanho: "~10.000 treino/val + 2.480 teste (YOLOv5)"
+    classes: avarias simuladas
+    licenca: verificar
+    status: SINTÉTICO (domínio diferente de foto real) - fora do ETL por enquanto; possível uso em pré-treino
+  - id: ultralytics_damageyolo26
+    origem: Ultralytics Platform
+    autor: Paulo Ricardo
+    nome: Damageyolo26
+    url: https://platform.ultralytics.com/paulo-ricardo/datasets/damageyolo26
+    tamanho: "408 imagens, 3.416 anotações"
+    classes: dent, rust e outras
+    licenca: verificar
+    status: candidato; conferir sobreposição
+  - id: ultralytics_project_damage
+    origem: Ultralytics Platform
+    autor: Llama Lynx
+    nome: Project Damage
+    url: https://platform.ultralytics.com/llama-lynx/datasets/project-damage
+    tamanho: "~2.982 imagens, 8.435 anotações"
+    classes: rust, dent, deframe, hole
+    licenca: verificar
+    status: candidato; provável compilação de projetos do Roboflow
+  - id: gh_bugyellow_container_damage_9000
+    origem: GitHub
+    autor: BugYellow987
+    nome: container_damage_dataset_9000
+    url: https://github.com/BugYellow987/container_damage_dataset_9000
+    tamanho: "~9000 imagens (pelo nome)"
+    classes: verificar
+    licenca: verificar
+    status: candidato; conferir conteúdo do repositório
+  - id: gh_nance_mike_cumcm2026
+    origem: GitHub
+    autor: Nance-Mike
+    nome: container-damage-detection (CUMCM 2026, problema D)
+    url: https://github.com/Nance-Mike/container-damage-detection
+    tamanho: verificar
+    classes: verificar
+    licenca: verificar
+    status: dados do concurso chinês de modelagem CUMCM 2026 - conferir se as imagens estão no repositório
+  - id: gh_cxj_container_surface_defect
+    origem: GitHub
+    autor: CXJ-jzx
+    nome: Container-Surface-Defect-Detection-Based-on-Deep-Learning
+    url: https://github.com/CXJ-jzx/Container-Surface-Defect-Detection-Based-on-Deep-Learning
+    tamanho: verificar
+    classes: "3 tipos de defeito"
+    licenca: verificar
+    status: conferir se o dataset está incluído
+  - id: gh_qunmasj_container_damage47
+    origem: GitHub
+    autor: Qunmasj-Vision-Studio
+    nome: Container-Damage-Detection47
+    url: https://github.com/Qunmasj-Vision-Studio/Container-Damage-Detection47
+    tamanho: verificar
+    classes: verificar
+    licenca: verificar
+    status: "anuncia código + dataset (YOLO11-ODConv); conferir"
+  - id: gh_lonlonago_container_defects
+    origem: GitHub
+    autor: lonlonago
+    nome: "Container defect datasets (1476 img/5 classes; 9600 img/12 classes)"
+    url: https://github.com/lonlonago/Container-Surface-Defects-Detection-Dataset-VOC-YOLO-Format-with-9600-Images-in-12-Categories
+    tamanho: "1.476 e 9.600 imagens (anunciado)"
+    classes: "até 12 categorias"
+    licenca: "verificar (repositórios só com README e prévia: provavelmente venda)"
+    status: provavelmente pago; maior lista de classes encontrada - vale perguntar ao autor
+  - id: gh_scholtes_faster_rcnn
+    origem: GitHub
+    autor: Jonathan Scholtes
+    nome: Faster-R-CNN-PyTorch-Damage-Detection
+    url: https://github.com/jonathanscholtes/Faster-R-CNN-PyTorch-Damage-Detection
+    tamanho: "-"
+    classes: "-"
+    licenca: verificar
+    status: código (referência do seu Material teorico IC.md), não é dataset
+  - id: gh_duyanh_container_damaged_detection
+    origem: GitHub
+    autor: DuyAnh286
+    nome: Container-Damaged-Detection
+    url: https://github.com/DuyAnh286/Container-Damaged-Detection
+    tamanho: "-"
+    classes: "-"
+    licenca: verificar
+    status: provável autor do duy-anh-fnknz/container-damage-detection-lt (base do seu rf_giovanna_lt)

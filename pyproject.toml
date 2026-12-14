@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "porteiro"
+version = "0.1.0"
+description = "IC Fase 1: coleta, porteiro de fotos e consolidação de datasets de avarias em contêineres"
+requires-python = ">=3.10"
+
+[project.scripts]
+porteiro = "porteiro.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

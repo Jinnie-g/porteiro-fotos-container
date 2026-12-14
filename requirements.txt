@@ -1,11 +1,17 @@
+# No Colab, torch/torchvision/opencv/pandas/numpy/pillow já vêm instalados:
+# o pip só confere a versão e não baixa de novo (economiza tempo de sessão).
 torch
 torchvision
-roboflow
-imagehash
-scikit-learn
-pandas
-numpy
-pillow
-tqdm
-pyarrow
 opencv-python
+numpy
+pandas
+pillow
+pyarrow
+scikit-learn
+tqdm
+pyyaml
+imagehash
+timm
+kaggle
+openpyxl
+tabulate

@@ -1,0 +1,425 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_capstone_container",
+    "tipo": "roboflow",
+    "workspace": "capstone-6gqt9",
+    "projeto": "container-vuljn",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/capstone-6gqt9/container-vuljn",
+    "prioridade": 70,
+    "ativo": false,
+    "pendencia": "não é de avaria; útil só como negativo/domínio"
+  },
+  "api": {
+    "workspace": {
+      "name": "Capstone",
+      "url": "capstone-6gqt9"
+    },
+    "project": {
+      "id": "capstone-6gqt9/container-vuljn",
+      "type": "object-detection",
+      "name": "Container",
+      "created": 1726143961.279,
+      "updated": 1734472145.912,
+      "images": 630,
+      "unannotated": -23,
+      "annotation": "container-lorry-van",
+      "versions": 17,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 435,
+        "trainPercent": "69",
+        "valid": 125,
+        "validPercent": "20",
+        "testParsed": "67",
+        "trainParsed": "436",
+        "testPercent": "11",
+        "validParsed": "124",
+        "test": 66
+      },
+      "colors": {
+        "lorry": "#FE0056",
+        "container": "#C7FC00",
+        "van": "#8622FF"
+      },
+      "classes": {
+        "van": 168,
+        "lorry": 373,
+        "container": 1205
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/shIHQWsI4zSl9OQC0rx5obAKe6g1/EtpQFNZOUSQeOq5e6FqG/original.jpg",
+        "thumb": "https://source.roboflow.com/shIHQWsI4zSl9OQC0rx5obAKe6g1/EtpQFNZOUSQeOq5e6FqG/thumb.jpg",
+        "annotation": "https://source.roboflow.com/shIHQWsI4zSl9OQC0rx5obAKe6g1/EtpQFNZOUSQeOq5e6FqG/annotation-container-lorry-van.png"
+      },
+      "preprocessing": {},
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "cutout": {
+          "percent": 75,
+          "count": 2
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "capstone-6gqt9/container-vuljn/17",
+        "name": "2024-12-18 5:49am",
+        "created": 1734472145.913,
+        "images": 1514,
+        "splits": {
+          "valid": 126,
+          "test": 62,
+          "train": 1326
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "cutout": {
+            "percent": 75,
+            "count": 2
+          }
+        },
+        "exports": [
+          "coco",
+          "yolo26",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/16",
+        "name": "2024-12-17 12:34am",
+        "created": 1734366900.534,
+        "images": 1514,
+        "splits": {
+          "valid": 126,
+          "test": 62,
+          "train": 1326
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "cutout": {
+            "percent": 50,
+            "count": 4
+          }
+        },
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/15",
+        "name": "2024-12-17 12:27am",
+        "created": 1734366425.369,
+        "images": 1515,
+        "splits": {
+          "valid": 126,
+          "test": 63,
+          "train": 1326
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "cutout": {
+            "percent": 50,
+            "count": 4
+          }
+        },
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/14",
+        "name": "2024-12-15 11:19pm",
+        "created": 1734275983.198,
+        "images": 1515,
+        "splits": {
+          "valid": 126,
+          "test": 63,
+          "train": 1326
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "cutout": {
+            "percent": 50,
+            "count": 2
+          }
+        },
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/13",
+        "name": "2024-12-09 3:06am",
+        "created": 1733684768.407,
+        "images": 1514,
+        "splits": {
+          "valid": 126,
+          "test": 63,
+          "train": 1325
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "shear": {
+            "horizontal": 15,
+            "vertical": 15
+          }
+        },
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/12",
+        "name": "2024-12-07 11:55pm",
+        "created": 1733586909.113,
+        "images": 631,
+        "splits": {
+          "valid": 126,
+          "test": 63,
+          "train": 442
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-vuljn/12",
+          "endpoint": "https://serverless.roboflow.com/container-vuljn/12",
+          "start": 1733603742.932,
+          "end": 1733610547.005,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "97.31",
+          "recall": "94.68",
+          "precision": "97.48"
+        },
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/11",
+        "name": "2024-12-05 1:19am",
+        "created": 1733332759.141,
+        "images": 607,
+        "splits": {
+          "valid": 64,
+          "train": 543
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/10",
+        "name": "2024-12-02 12:59am",
+        "created": 1733072348.187,
+        "images": 315,
+        "splits": {
+          "valid": 35,
+          "train": 280
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "grayscale": true
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/9",
+        "name": "2024-11-14 10:49pm",
+        "created": 1731595752.062,
+        "images": 446,
+        "splits": {
+          "valid": 90,
+          "train": 356
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/8",
+        "name": "2024-11-14 10:41pm",
+        "created": 1731595305.673,
+        "images": 446,
+        "splits": {
+          "valid": 90,
+          "train": 356
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/7",
+        "name": "2024-10-07 2:37pm",
+        "created": 1728311831.295,
+        "images": 446,
+        "splits": {
+          "valid": 90,
+          "train": 356
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/6",
+        "name": "2024-10-05 4:48pm",
+        "created": 1728146939.215,
+        "images": 337,
+        "splits": {
+          "valid": 30,
+          "train": 307
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/5",
+        "name": "2024-09-26 4:04pm",
+        "created": 1727366645.698,
+        "images": 132,
+        "splits": {
+          "valid": 30,
+          "train": 102
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/4",
+        "name": "2024-09-26 1:32pm",
+        "created": 1727357539.643,
+        "images": 89,
+        "splits": {
+          "valid": 10,
+          "train": 79
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/3",
+        "name": "2024-09-19 3:23pm",
+        "created": 1726759390.878,
+        "images": 88,
+        "splits": {
+          "valid": 10,
+          "train": 78
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "coco"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/2",
+        "name": "2024-09-17 1:48pm",
+        "created": 1726580904.308,
+        "images": 88,
+        "splits": {
+          "valid": 10,
+          "train": 78
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "capstone-6gqt9/container-vuljn/1",
+        "name": "2024-09-12 3:13pm",
+        "created": 1726154015.607,
+        "images": 88,
+        "splits": {
+          "train": 88
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_fianna_container",
+    "tipo": "roboflow",
+    "workspace": "fianna-0apa5",
+    "projeto": "container-74mkx",
+    "versao": 2,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/fianna-0apa5/container-74mkx",
+    "prioridade": 50
+  },
+  "api": {
+    "workspace": {
+      "name": "Fianna",
+      "url": "fianna-0apa5"
+    },
+    "project": {
+      "id": "fianna-0apa5/container-74mkx",
+      "type": "object-detection",
+      "name": "Container",
+      "created": 1698575675.582,
+      "updated": 1699030144.1,
+      "images": 313,
+      "unannotated": 0,
+      "annotation": "detection",
+      "versions": 3,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "export": 0,
+        "valid": 66,
+        "test": 31,
+        "train": 216
+      },
+      "colors": {
+        "detection": "#C7FC00",
+        "Minor-Dent": "#8622FF",
+        "Rust": "#FE0056",
+        "Deframe": "#00FFCE",
+        "Hole": "#FF8000",
+        "Dent": "#00B7EB",
+        "d": "#FFFF00",
+        "Damage": "#FF00FF",
+        "b": "#0E7AFE"
+      },
+      "classes": {
+        "Damage": 1322
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/LIR5M8CCblYNIs0qV5m4dVYQWRq2/ZAwVcquzHmCaSJfscCX3/original.jpg",
+        "thumb": "https://source.roboflow.com/LIR5M8CCblYNIs0qV5m4dVYQWRq2/ZAwVcquzHmCaSJfscCX3/thumb.jpg",
+        "annotation": "https://source.roboflow.com/LIR5M8CCblYNIs0qV5m4dVYQWRq2/ZAwVcquzHmCaSJfscCX3/annotation-detection.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": "640",
+          "height": "640"
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "rotate": {
+          "degrees": 14
+        },
+        "saturation": {
+          "percent": 53
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "fianna-0apa5/container-74mkx/3",
+        "name": "2023-10-29 4:30pm",
+        "created": 1698593459.611,
+        "images": 661,
+        "splits": {
+          "valid": 55,
+          "test": 27,
+          "train": 579
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {
+          "saturation": {
+            "percent": 53
+          },
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 14
+          }
+        },
+        "exports": [
+          "coco",
+          "coco-mmdetection",
+          "darknet",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov9"
+        ]
+      },
+      {
+        "id": "fianna-0apa5/container-74mkx/2",
+        "name": "2023-10-29 1:59pm",
+        "created": 1698584393.238,
+        "images": 200,
+        "splits": {
+          "valid": 40,
+          "test": 20,
+          "train": 140
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "voc",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "fianna-0apa5/container-74mkx/1",
+        "name": "2023-10-29 12:59pm",
+        "created": 1698580752.289,
+        "images": 473,
+        "splits": {
+          "valid": 40,
+          "test": 20,
+          "train": 413
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 14
+          },
+          "image": {
+            "versions": 3
+          }
+        },
+        "exports": [
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

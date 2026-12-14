@@ -1,0 +1,222 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_ai_damage",
+    "tipo": "roboflow",
+    "workspace": "ai-lhbpv",
+    "projeto": "damage-2laqu",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/ai-lhbpv/damage-2laqu",
+    "prioridade": 50,
+    "ativo": false,
+    "pendencia": "fork + versão sem aug"
+  },
+  "api": {
+    "workspace": {
+      "name": "AI",
+      "url": "ai-lhbpv"
+    },
+    "project": {
+      "id": "ai-lhbpv/damage-2laqu",
+      "type": "object-detection",
+      "name": "Damage",
+      "created": 1721548031.23,
+      "updated": 1721569806.934,
+      "images": 190,
+      "unannotated": 0,
+      "annotation": "0-4JZO",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 20,
+        "test": 18,
+        "export": 0,
+        "train": 152
+      },
+      "colors": {
+        "Damage_detection - v1 2024-06-28 7:16am": "#C7FC00",
+        "Damage_detection - v1 2024-06-28 7-16am": "#8622FF"
+      },
+      "classes": {
+        "Damage_detection - v1 2024-06-28 7:16am": 248
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/ZshXvMeq97Unl8Sppsmkxpw7cBw2/2QlBxfoDv9muRSzG5Orl/original.jpg",
+        "thumb": "https://source.roboflow.com/ZshXvMeq97Unl8Sppsmkxpw7cBw2/2QlBxfoDv9muRSzG5Orl/thumb.jpg",
+        "annotation": "https://source.roboflow.com/ZshXvMeq97Unl8Sppsmkxpw7cBw2/2QlBxfoDv9muRSzG5Orl/annotation-0-4JZO.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "flip": {
+          "horizontal": true,
+          "vertical": true
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": false
+        },
+        "crop": {
+          "min": 0,
+          "percent": 20
+        },
+        "rotate": {
+          "degrees": 15
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "ai-lhbpv/damage-2laqu/2",
+        "name": "2024-07-21 1:50pm",
+        "created": 1721569806.933,
+        "images": 494,
+        "splits": {
+          "valid": 20,
+          "test": 18,
+          "train": 456
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "damage-2laqu/2",
+          "endpoint": "https://serverless.roboflow.com/damage-2laqu/2",
+          "start": 1721569877.879,
+          "end": 1721574303.419,
+          "fromScratch": false,
+          "tfjs": false,
+          "oak": false,
+          "map": "72.74",
+          "recall": "61.54",
+          "precision": "90.00"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": false
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          }
+        },
+        "exports": [
+          "voc",
+          "yolov11",
+          "yolov4pytorch",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov9"
+        ]
+      },
+      {
+        "id": "ai-lhbpv/damage-2laqu/1",
+        "name": "2024-07-21 7:50am",
+        "created": 1721548223.975,
+        "images": 494,
+        "splits": {
+          "valid": 20,
+          "test": 18,
+          "train": 456
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "damage-2laqu/1",
+          "endpoint": "https://serverless.roboflow.com/damage-2laqu/1",
+          "start": 1721548276.18,
+          "end": 1721552343.904,
+          "fromScratch": false,
+          "tfjs": false,
+          "oak": false,
+          "map": "59.89",
+          "recall": "53.85",
+          "precision": "87.50"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          }
+        },
+        "augmentation": {
+          "saturation": {
+            "percent": 25
+          },
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 15,
+            "darken": true
+          },
+          "shear": {
+            "horizontal": 10,
+            "vertical": 10
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": false
+          },
+          "noise": {
+            "percent": 0.1
+          },
+          "hue": {
+            "degrees": 15
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          }
+        },
+        "exports": [
+          "createml",
+          "voc",
+          "yolov5pytorch"
+        ]
+      }
+    ]
+  }
+}

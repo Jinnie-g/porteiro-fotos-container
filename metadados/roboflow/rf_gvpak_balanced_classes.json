@@ -1,0 +1,118 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_gvpak_balanced_classes",
+    "tipo": "roboflow",
+    "workspace": "project-gvpak",
+    "projeto": "container-damage-detection-6-balanced-classes",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/project-gvpak/container-damage-detection-6-balanced-classes",
+    "prioridade": 60,
+    "ativo": false,
+    "pendencia": "clone do konkuk; não precisa baixar"
+  },
+  "api": {
+    "workspace": {
+      "name": "Project",
+      "url": "project-gvpak"
+    },
+    "project": {
+      "id": "project-gvpak/container-damage-detection-6-balanced-classes",
+      "type": "object-detection",
+      "name": "Container Damage Detection 6 (Balanced classes)",
+      "created": 1690099533.226,
+      "updated": 1690357408.443,
+      "images": 385,
+      "unannotated": 0,
+      "annotation": "damage",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 0,
+        "test": 0,
+        "train": 385
+      },
+      "colors": {
+        "DAMAGE - DEFRAME": "#00FFCE",
+        "DAMAGE - MINOR DENT": "#8622FF",
+        "DAMAGE - RUST": "#FF8000",
+        "DAMAGE - MAJOR DENT": "#FE0056",
+        "DAMAGE - HOLE": "#C7FC00"
+      },
+      "classes": {
+        "DAMAGE - DEFRAME": 155,
+        "DAMAGE - MINOR DENT": 225,
+        "DAMAGE - RUST": 200,
+        "DAMAGE - MAJOR DENT": 138,
+        "DAMAGE - HOLE": 159
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/uR4q3bL79VefjRC1iI2P24aCKg02/acz9az2PwCeNzeunwTgm/original.jpg",
+        "thumb": "https://source.roboflow.com/uR4q3bL79VefjRC1iI2P24aCKg02/acz9az2PwCeNzeunwTgm/thumb.jpg",
+        "annotation": "https://source.roboflow.com/uR4q3bL79VefjRC1iI2P24aCKg02/acz9az2PwCeNzeunwTgm/annotation-damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        },
+        "filter-null": {
+          "percent": 100
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "project-gvpak/container-damage-detection-6-balanced-classes/1",
+        "name": "2023-07-23 4:15pm",
+        "created": 1690109150.307,
+        "images": 385,
+        "splits": {
+          "train": 385
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-detection-6-balanced-classes/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-detection-6-balanced-classes/1",
+          "start": 1690357408.331,
+          "end": 1690357408.331,
+          "fromScratch": true,
+          "tfjs": true,
+          "oak": false,
+          "map": "49.21",
+          "recall": "48.95",
+          "precision": "71.13"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "filter-null": {
+            "percent": 100
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "tensorflow",
+          "yolo26",
+          "yolokeras",
+          "yolov11",
+          "yolov5-obb",
+          "yolov5pytorch",
+          "yolov7pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

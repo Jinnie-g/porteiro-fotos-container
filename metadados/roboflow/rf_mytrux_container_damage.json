@@ -1,0 +1,223 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_mytrux_container_damage",
+    "tipo": "roboflow",
+    "workspace": "mytrux-qiv3s",
+    "projeto": "container-damage-detection-evwxq",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/mytrux-qiv3s/container-damage-detection-evwxq",
+    "prioridade": 50,
+    "ativo": false,
+    "pendencia": "fork + versão sem aug (provável subconjunto do port-of-kiel: 3266 = treino dele)"
+  },
+  "api": {
+    "workspace": {
+      "name": "Mytrux",
+      "url": "mytrux-qiv3s"
+    },
+    "project": {
+      "id": "mytrux-qiv3s/container-damage-detection-evwxq",
+      "type": "object-detection",
+      "name": "Container Damage Detection",
+      "created": 1670843441.022,
+      "updated": 1675247096.211,
+      "images": 3266,
+      "unannotated": 0,
+      "annotation": "Container-Damage",
+      "versions": 5,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 154,
+        "test": 156,
+        "export": 0,
+        "train": 2956
+      },
+      "colors": {
+        "Container-Damage": "#C7FC00"
+      },
+      "classes": {
+        "Container-Damage": 9554
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/Op6XyTm6yOTI4DzmIyE82Z59d0i1/J9kKujQ8iO31Iqi89F0S/original.jpg",
+        "thumb": "https://source.roboflow.com/Op6XyTm6yOTI4DzmIyE82Z59d0i1/J9kKujQ8iO31Iqi89F0S/thumb.jpg",
+        "annotation": "https://source.roboflow.com/Op6XyTm6yOTI4DzmIyE82Z59d0i1/J9kKujQ8iO31Iqi89F0S/annotation-Container-Damage.png"
+      },
+      "preprocessing": {
+        "resize": {
+          "width": "1000",
+          "format": "Stretch to",
+          "height": "640"
+        }
+      },
+      "augmentation": {
+        "noise": {
+          "percent": 2
+        },
+        "hue": {
+          "degrees": 30
+        },
+        "image": {
+          "versions": 2
+        },
+        "flip": {
+          "horizontal": true,
+          "vertical": false
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "mytrux-qiv3s/container-damage-detection-evwxq/5",
+        "name": "2023-02-01 3:54pm",
+        "created": 1675247096.266,
+        "images": 6222,
+        "splits": {
+          "valid": 154,
+          "test": 156,
+          "train": 5912
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "resize": {
+            "format": "Stretch to",
+            "width": "1000",
+            "height": "640"
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 2
+          },
+          "noise": {
+            "percent": 2
+          },
+          "hue": {
+            "degrees": 30
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        "exports": [
+          "clip",
+          "coco",
+          "coco-mmdetection",
+          "createml",
+          "darknet",
+          "mt-yolov6",
+          "multiclass",
+          "tensorflow",
+          "tfrecord",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov12",
+          "yolov5pytorch",
+          "yolov7pytorch",
+          "yolov8",
+          "yolov8-obb",
+          "yolov9"
+        ]
+      },
+      {
+        "id": "mytrux-qiv3s/container-damage-detection-evwxq/4",
+        "name": "2023-02-01 3:50pm",
+        "created": 1675246807.014,
+        "images": 6222,
+        "splits": {
+          "valid": 154,
+          "test": 156,
+          "train": 5912
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "resize": {
+            "format": "Stretch to",
+            "width": "1000",
+            "height": "640"
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 2
+          },
+          "noise": {
+            "percent": 2
+          },
+          "hue": {
+            "degrees": 30
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        "exports": [
+          "coco",
+          "tensorflow",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "mytrux-qiv3s/container-damage-detection-evwxq/3",
+        "name": "2023-01-09 11:15am",
+        "created": 1673243123.897,
+        "images": 6222,
+        "splits": {
+          "valid": 154,
+          "test": 156,
+          "train": 5912
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-detection-evwxq/3",
+          "endpoint": "https://serverless.roboflow.com/container-damage-detection-evwxq/3",
+          "start": 1673246852.743,
+          "end": 1673253181.474,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "11.23",
+          "recall": "18.15",
+          "precision": "24.71"
+        },
+        "preprocessing": {
+          "resize": {
+            "width": "1000",
+            "format": "Stretch to",
+            "height": "640"
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 2
+          },
+          "noise": {
+            "percent": 2
+          },
+          "hue": {
+            "degrees": 30
+          }
+        },
+        "exports": [
+          "coco",
+          "coco-mmdetection",
+          "openai",
+          "voc",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

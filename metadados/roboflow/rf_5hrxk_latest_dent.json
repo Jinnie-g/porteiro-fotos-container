@@ -1,0 +1,120 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_5hrxk_latest_dent",
+    "tipo": "roboflow",
+    "workspace": "project-5hrxk",
+    "projeto": "latest-container-dataset-with-dent",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/project-5hrxk/latest-container-dataset-with-dent",
+    "prioridade": 20
+  },
+  "api": {
+    "workspace": {
+      "name": "project",
+      "url": "project-5hrxk"
+    },
+    "project": {
+      "id": "project-5hrxk/latest-container-dataset-with-dent",
+      "type": "object-detection",
+      "name": "Latest Container Dataset with dent",
+      "created": 1721379116.292,
+      "updated": 1721810901.985,
+      "images": 5500,
+      "unannotated": 0,
+      "annotation": "hole-H3ce-Dent-Dent-v51x",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 816,
+        "test": 764,
+        "export": 0,
+        "train": 3920
+      },
+      "colors": {
+        "Hole": "#0000FF",
+        "Rust": "#FE0056",
+        "Dent": "#8622FF"
+      },
+      "classes": {
+        "Hole": 650,
+        "Rust": 4011,
+        "Dent": 3940
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/xrdRq1T9YpYGTF119ExH8YY0C2K2/0048tWcTc1BSMuIgMdir/original.jpg",
+        "thumb": "https://source.roboflow.com/xrdRq1T9YpYGTF119ExH8YY0C2K2/0048tWcTc1BSMuIgMdir/thumb.jpg",
+        "annotation": "https://source.roboflow.com/xrdRq1T9YpYGTF119ExH8YY0C2K2/0048tWcTc1BSMuIgMdir/annotation-hole-H3ce-Dent-Dent-v51x.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "project-5hrxk/latest-container-dataset-with-dent/2",
+        "name": "2024-07-22 8:34am",
+        "created": 1721637273.698,
+        "images": 4885,
+        "splits": {
+          "valid": 733,
+          "test": 732,
+          "train": 3420
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "voc",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov8-obb"
+        ]
+      },
+      {
+        "id": "project-5hrxk/latest-container-dataset-with-dent/1",
+        "name": "2024-07-22 7:58am",
+        "created": 1721635131.213,
+        "images": 4885,
+        "splits": {
+          "valid": 546,
+          "test": 791,
+          "train": 3548
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov11",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

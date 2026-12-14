@@ -1,0 +1,166 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_achmad_damage_container",
+    "tipo": "roboflow",
+    "workspace": "011-achmad-arfandi-asnawis-j2xnz",
+    "projeto": "damage-container",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/011-achmad-arfandi-asnawis-j2xnz/damage-container",
+    "prioridade": 40,
+    "ativo": false,
+    "pendencia": "fork + versão sem aug"
+  },
+  "api": {
+    "workspace": {
+      "name": "011 achmad arfandi Asnawis",
+      "url": "011-achmad-arfandi-asnawis-j2xnz"
+    },
+    "project": {
+      "id": "011-achmad-arfandi-asnawis-j2xnz/damage-container",
+      "type": "object-detection",
+      "name": "Damage Container",
+      "created": 1692579754.752,
+      "updated": 1695256428.724,
+      "images": 114,
+      "unannotated": 0,
+      "annotation": "Container",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 22,
+        "test": 12,
+        "export": 0,
+        "train": 80
+      },
+      "colors": {
+        "Container": "#C7FC00",
+        "Penyok": "#8622FF",
+        "Karat": "#FE0056",
+        "Lubang": "#00FFCE"
+      },
+      "classes": {
+        "Karat": 90,
+        "Lubang": 36,
+        "Penyok": 173
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/giZhcUT6lEh4FybS1b7oVnbKfMY2/wktcrqqqzHUiJYmjDqLR/original.jpg",
+        "thumb": "https://source.roboflow.com/giZhcUT6lEh4FybS1b7oVnbKfMY2/wktcrqqqzHUiJYmjDqLR/thumb.jpg",
+        "annotation": "https://source.roboflow.com/giZhcUT6lEh4FybS1b7oVnbKfMY2/wktcrqqqzHUiJYmjDqLR/annotation-Container.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "flip": {
+          "horizontal": true,
+          "vertical": false
+        },
+        "crop": {
+          "min": 0,
+          "percent": 20
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "011-achmad-arfandi-asnawis-j2xnz/damage-container/2",
+        "name": "2023-09-21 8:33am",
+        "created": 1695256428.766,
+        "images": 274,
+        "splits": {
+          "valid": 22,
+          "test": 12,
+          "train": 240
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          }
+        },
+        "exports": [
+          "coco",
+          "voc",
+          "yolov11",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "011-achmad-arfandi-asnawis-j2xnz/damage-container/1",
+        "name": "2023-08-21 11:14am",
+        "created": 1692587667.541,
+        "images": 181,
+        "splits": {
+          "valid": 22,
+          "test": 12,
+          "train": 147
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "damage-container/1",
+          "endpoint": "https://serverless.roboflow.com/damage-container/1",
+          "start": 1692587752.247,
+          "end": 1692588661.509,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "24.37",
+          "recall": "23.70",
+          "precision": "46.21"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        "exports": [
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

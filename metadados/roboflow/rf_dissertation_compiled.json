@@ -1,0 +1,649 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_dissertation_compiled",
+    "tipo": "roboflow",
+    "workspace": "dissertation-hgsyw",
+    "projeto": "compiled-mixed-container-damage",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/dissertation-hgsyw/compiled-mixed-container-damage",
+    "prioridade": 40,
+    "ativo": false,
+    "pendencia": "fork + versão sem aug"
+  },
+  "api": {
+    "workspace": {
+      "name": "Dissertation",
+      "url": "dissertation-hgsyw"
+    },
+    "project": {
+      "id": "dissertation-hgsyw/compiled-mixed-container-damage",
+      "type": "object-detection",
+      "name": "Compiled Mixed Container Damage",
+      "created": 1691238580.357,
+      "updated": 1692633803.046,
+      "images": 1250,
+      "unannotated": 0,
+      "annotation": "Container-Damage",
+      "versions": 11,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 240,
+        "test": 123,
+        "export": 0,
+        "train": 887
+      },
+      "colors": {
+        "DAMAGE - DEFRAME": "#00FFCE",
+        "DAMAGE - MINOR DENT": "#FE0056",
+        "DAMAGE - RUST": "#FF8000",
+        "DAMAGE - MAJOR DENT": "#8622FF",
+        "DAMAGE - HOLE": "#C7FC00",
+        "DENT": "#00B7EB",
+        "DAMAGE - DENT": "#FFFF00"
+      },
+      "classes": {
+        "DAMAGE - RUST": 537,
+        "DAMAGE - MAJOR DENT": 243,
+        "DAMAGE - MINOR DENT": 614,
+        "DAMAGE - DEFRAME": 243,
+        "DAMAGE - HOLE": 229
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/zY3lvp6tUVWJqdlsT9gDAOSIyD23/FpHj0YjsBckvDEHQr1PN/original.jpg",
+        "thumb": "https://source.roboflow.com/zY3lvp6tUVWJqdlsT9gDAOSIyD23/FpHj0YjsBckvDEHQr1PN/thumb.jpg",
+        "annotation": "https://source.roboflow.com/zY3lvp6tUVWJqdlsT9gDAOSIyD23/FpHj0YjsBckvDEHQr1PN/annotation-Container-Damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": "640",
+          "height": "640"
+        },
+        "filter-null": {
+          "percent": 100
+        },
+        "remap": {
+          "labels": {
+            "DAMAGE - DEFRAME": {
+              "override": "DAMAGE - HOLE"
+            },
+            "DAMAGE - MINOR DENT": {
+              "override": "DAMAGE - DENT"
+            },
+            "DAMAGE - MAJOR DENT": {
+              "override": "DAMAGE - DENT"
+            },
+            "DAMAGE - HOLE": {
+              "override": "DAMAGE - HOLE"
+            }
+          }
+        }
+      },
+      "augmentation": {
+        "flip": {
+          "horizontal": true,
+          "vertical": true
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": true
+        },
+        "rotate": {
+          "degrees": 20
+        },
+        "brightness": {
+          "brighten": true,
+          "percent": 25,
+          "darken": true
+        },
+        "image": {
+          "versions": 3
+        },
+        "exposure": {
+          "percent": 25
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "dissertation-hgsyw/compiled-mixed-container-damage/11",
+        "name": "2023-08-21 5:03pm",
+        "created": 1692633803.083,
+        "images": 2786,
+        "splits": {
+          "valid": 209,
+          "test": 123,
+          "train": 2454
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": "640",
+            "format": "Stretch to",
+            "height": "640"
+          },
+          "filter-null": {
+            "percent": 100
+          },
+          "remap": {
+            "labels": {
+              "DAMAGE - DEFRAME": {
+                "override": "DAMAGE - HOLE"
+              },
+              "DAMAGE - MINOR DENT": {
+                "override": "DAMAGE - DENT"
+              },
+              "DAMAGE - MAJOR DENT": {
+                "override": "DAMAGE - DENT"
+              },
+              "DAMAGE - HOLE": {
+                "override": "DAMAGE - HOLE"
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 20
+          },
+          "image": {
+            "versions": 3
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 25,
+            "darken": true
+          },
+          "exposure": {
+            "percent": 25
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": true,
+            "counter-clockwise": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": [
+          "coco",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov5-obb",
+          "yolov5pytorch",
+          "yolov7pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "dissertation-hgsyw/compiled-mixed-container-damage/9",
+        "name": "2023-08-18 1:19pm",
+        "created": 1692361193.16,
+        "images": 2439,
+        "splits": {
+          "valid": 298,
+          "test": 197,
+          "train": 1944
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "compiled-mixed-container-damage/9",
+          "endpoint": "https://serverless.roboflow.com/compiled-mixed-container-damage/9",
+          "start": 1692361335.953,
+          "end": 1692362355.126,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "70.95",
+          "recall": "77.10",
+          "precision": "70.47"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": "640",
+            "format": "Stretch to",
+            "height": "640"
+          },
+          "filter-null": {
+            "percent": 100
+          },
+          "remap": {
+            "labels": {
+              "DAMAGE - MINOR DENT": {
+                "override": "DAMAGE - DENT"
+              },
+              "DAMAGE - MAJOR DENT": {
+                "override": "DAMAGE - DENT"
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 20
+          },
+          "image": {
+            "versions": 3
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 25,
+            "darken": true
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": true,
+            "counter-clockwise": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": [
+          "coco",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov7pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "dissertation-hgsyw/compiled-mixed-container-damage/8",
+        "name": "2023-08-18 1:09pm",
+        "created": 1692360587.249,
+        "images": 1935,
+        "splits": {
+          "valid": 227,
+          "test": 124,
+          "train": 1584
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          },
+          "filter-null": {
+            "percent": 100
+          },
+          "remap": {
+            "labels": {
+              "DAMAGE - MINOR DENT": {
+                "override": "DAMAGE - DENT"
+              },
+              "DAMAGE - MAJOR DENT": {
+                "override": "DAMAGE - DENT"
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 20
+          },
+          "image": {
+            "versions": 2
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 25,
+            "darken": true
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": true,
+            "counter-clockwise": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": [
+          "yolo26",
+          "yolov11",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "dissertation-hgsyw/compiled-mixed-container-damage/7",
+        "name": "2023-08-18 1:04pm",
+        "created": 1692360272.601,
+        "images": 2727,
+        "splits": {
+          "valid": 227,
+          "test": 124,
+          "train": 2376
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": "640",
+            "format": "Stretch to",
+            "height": "640"
+          },
+          "filter-null": {
+            "percent": 100
+          },
+          "remap": {
+            "labels": {
+              "DAMAGE - MINOR DENT": {
+                "override": "DENT"
+              },
+              "DAMAGE - MAJOR DENT": {
+                "override": "DENT"
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 20
+          },
+          "image": {
+            "versions": 3
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 25,
+            "darken": true
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": []
+      },
+      {
+        "id": "dissertation-hgsyw/compiled-mixed-container-damage/5",
+        "name": "2023-08-18 12:43pm",
+        "created": 1692359023.979,
+        "images": 1999,
+        "splits": {
+          "valid": 211,
+          "test": 76,
+          "train": 1712
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": "640",
+            "format": "Stretch to",
+            "height": "640"
+          },
+          "filter-null": {
+            "percent": 100
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 2
+          },
+          "rotate": {
+            "degrees": 20
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 25,
+            "darken": true
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": true,
+            "counter-clockwise": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": []
+      },
+      {
+        "id": "dissertation-hgsyw/compiled-mixed-container-damage/4",
+        "name": "2023-08-13 1:15pm",
+        "created": 1691928924.713,
+        "images": 1999,
+        "splits": {
+          "valid": 211,
+          "test": 76,
+          "train": 1712
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": "640",
+            "format": "Stretch to",
+            "height": "640"
+          },
+          "filter-null": {
+            "percent": 100
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 2
+          },
+          "rotate": {
+            "degrees": 20
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": [
+          "yolov7pytorch"
+        ]
+      },
+      {
+        "id": "dissertation-hgsyw/compiled-mixed-container-damage/3",
+        "name": "2023-08-08 1:12pm",
+        "created": 1691496773.363,
+        "images": 2954,
+        "splits": {
+          "valid": 242,
+          "test": 145,
+          "train": 2567
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": "416",
+            "format": "Stretch to",
+            "height": "416"
+          },
+          "remap": {
+            "labels": {
+              "DAMAGE - MINOR DENT": {
+                "omit": true
+              },
+              "DAMAGE - RUST": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 20
+          },
+          "image": {
+            "versions": 3
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": [
+          "yolov7pytorch"
+        ]
+      },
+      {
+        "id": "dissertation-hgsyw/compiled-mixed-container-damage/2",
+        "name": "2023-08-08 12:54pm",
+        "created": 1691495664.607,
+        "images": 4047,
+        "splits": {
+          "valid": 250,
+          "test": 266,
+          "train": 3531
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "remap": {
+            "labels": {
+              "DAMAGE - MINOR DENT": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 15
+          },
+          "image": {
+            "versions": 3
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 25,
+            "darken": true
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": true
+          },
+          "noise": {
+            "percent": 10
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          }
+        },
+        "exports": [
+          "yolov7pytorch"
+        ]
+      },
+      {
+        "id": "dissertation-hgsyw/compiled-mixed-container-damage/1",
+        "name": "2023-08-08 12:43am",
+        "created": 1691451786.972,
+        "images": 4047,
+        "splits": {
+          "valid": 250,
+          "test": 266,
+          "train": 3531
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "compiled-mixed-container-damage/1",
+          "endpoint": "https://serverless.roboflow.com/compiled-mixed-container-damage/1",
+          "start": 1691451887.074,
+          "end": 1691457720.512,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "69.84",
+          "recall": "72.96",
+          "precision": "74.55"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 25,
+            "darken": true
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": true,
+            "counter-clockwise": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          }
+        },
+        "exports": [
+          "yolov5pytorch",
+          "yolov7pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

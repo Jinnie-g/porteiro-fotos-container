@@ -1,0 +1,166 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_thanh_yolonas",
+    "tipo": "roboflow",
+    "workspace": "thanh-fscay",
+    "projeto": "container-damage-hmvl7",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/thanh-fscay/container-damage-hmvl7",
+    "prioridade": 50,
+    "ativo": false,
+    "pendencia": "fork + versão sem aug; relabel das fissuras"
+  },
+  "api": {
+    "workspace": {
+      "name": "THANH",
+      "url": "thanh-fscay"
+    },
+    "project": {
+      "id": "thanh-fscay/container-damage-hmvl7",
+      "type": "object-detection",
+      "name": "Container damage",
+      "created": 1721806675.399,
+      "updated": 1721808249.462,
+      "images": 4587,
+      "unannotated": 0,
+      "annotation": "Damage",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 685,
+        "test": 687,
+        "export": 0,
+        "train": 3215
+      },
+      "colors": {
+        "0": "#C7FC00"
+      },
+      "classes": {
+        "0": 27807
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/I0v0Heh9sGTupswTr2m2HRuDIG42/OKwosBW2V4Cr7nsSLOKl/original.jpg",
+        "thumb": "https://source.roboflow.com/I0v0Heh9sGTupswTr2m2HRuDIG42/OKwosBW2V4Cr7nsSLOKl/thumb.jpg",
+        "annotation": "https://source.roboflow.com/I0v0Heh9sGTupswTr2m2HRuDIG42/OKwosBW2V4Cr7nsSLOKl/annotation-Damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        },
+        "static-crop": {
+          "y_min": 25,
+          "x_max": 75,
+          "y_max": 75,
+          "x_min": 25
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "flip": {
+          "horizontal": true,
+          "vertical": true
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": false
+        },
+        "crop": {
+          "min": 0,
+          "percent": 20
+        },
+        "rotate": {
+          "degrees": 15
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "thanh-fscay/container-damage-hmvl7/1",
+        "name": "2024-07-24 8:04am",
+        "created": 1721808249.462,
+        "images": 11017,
+        "splits": {
+          "valid": 685,
+          "test": 687,
+          "train": 9645
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-hmvl7/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-hmvl7/1",
+          "start": 1721809379.697,
+          "end": 1721914024.504,
+          "fromScratch": false,
+          "tfjs": false,
+          "oak": false,
+          "map": "91.19",
+          "recall": "84.10",
+          "precision": "92.37"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "static-crop": {
+            "y_min": 25,
+            "x_max": 75,
+            "y_max": 75,
+            "x_min": 25
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": false
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "crop": {
+            "min": 0,
+            "percent": 20
+          }
+        },
+        "exports": [
+          "clip",
+          "coco",
+          "coco-mmdetection",
+          "darknet",
+          "multiclass",
+          "tensorflow",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov12",
+          "yolov4scaled",
+          "yolov5pytorch",
+          "yolov7pytorch",
+          "yolov8",
+          "yolov8-obb",
+          "yolov9"
+        ]
+      }
+    ]
+  }
+}

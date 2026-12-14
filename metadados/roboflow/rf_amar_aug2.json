@@ -1,0 +1,214 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_amar_aug2",
+    "tipo": "roboflow",
+    "workspace": "amar-arxww",
+    "projeto": "container-damage-detection-aug2",
+    "versao": 3,
+    "licenca": "MIT",
+    "url_pagina": "https://universe.roboflow.com/amar-arxww/container-damage-detection-aug2",
+    "prioridade": 40
+  },
+  "api": {
+    "workspace": {
+      "name": "Amar",
+      "url": "amar-arxww"
+    },
+    "project": {
+      "id": "amar-arxww/container-damage-detection-aug2",
+      "type": "object-detection",
+      "name": "Container Damage Detection Aug2",
+      "created": 1768212232.363,
+      "updated": 1785071121.184,
+      "images": 12467,
+      "unannotated": 74484,
+      "annotation": "dent-hole-rust",
+      "versions": 3,
+      "public": true,
+      "license": "MIT",
+      "splits": {
+        "train": 8702,
+        "valid": 2502,
+        "test": 1263,
+        "export": 0
+      },
+      "colors": {
+        "0": "#C7FC00",
+        "1": "#8622FF",
+        "2": "#FE0056"
+      },
+      "classes": {
+        "0": 8929,
+        "1": 6002,
+        "2": 15159
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/jSfmoMyBL1h9Cli9hcMExOD312D2/zuO0xjx6ubK0Ou8n7BYe/original.jpg",
+        "thumb": "https://source.roboflow.com/jSfmoMyBL1h9Cli9hcMExOD312D2/zuO0xjx6ubK0Ou8n7BYe/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": "960",
+          "height": "960"
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "amar-arxww/container-damage-detection-aug2/3",
+        "name": "2026-01-12 4:53pm",
+        "created": 1768216995.104,
+        "images": 12467,
+        "splits": {
+          "valid": 2502,
+          "test": 1263,
+          "train": 8702
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-detection-aug2/3",
+          "endpoint": "https://serverless.roboflow.com/container-damage-detection-aug2/3",
+          "start": 1768217071.735,
+          "end": 1768224071.599,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "39.55",
+          "recall": "38.96",
+          "precision": "50.81"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "960",
+            "height": "960"
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "amar-arxww/container-damage-detection-aug2/2",
+        "name": "2026-01-12 4:16pm",
+        "created": 1768214802.414,
+        "images": 21169,
+        "splits": {
+          "valid": 2502,
+          "test": 1263,
+          "train": 17404
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "960",
+            "height": "960"
+          }
+        },
+        "augmentation": {
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "rotate": {
+            "degrees": 6
+          },
+          "brightness": {
+            "percent": 12,
+            "brighten": true,
+            "darken": true
+          },
+          "saturation": {
+            "percent": 11
+          },
+          "noise": {
+            "percent": 0.14
+          },
+          "image": {
+            "versions": 2
+          }
+        },
+        "exports": [
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "amar-arxww/container-damage-detection-aug2/1",
+        "name": "2026-01-12 4:04pm",
+        "created": 1768214053.987,
+        "images": 29871,
+        "splits": {
+          "valid": 2502,
+          "test": 1263,
+          "train": 26106
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-detection-aug2/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-detection-aug2/1",
+          "start": 1768214348.94,
+          "end": 1768224666.914,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "84.28",
+          "recall": "77.94",
+          "precision": "87.35"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "rotate": {
+            "degrees": 6
+          },
+          "brightness": {
+            "percent": 12,
+            "brighten": true,
+            "darken": true
+          },
+          "saturation": {
+            "percent": 11
+          },
+          "noise": {
+            "percent": 0.14
+          }
+        },
+        "exports": [
+          "coco",
+          "yolo26",
+          "yolov11",
+          "yolov5pytorch"
+        ]
+      }
+    ]
+  }
+}

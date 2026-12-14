@@ -1,0 +1,76 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_port_of_kiel",
+    "tipo": "roboflow",
+    "workspace": "port-of-kiel",
+    "projeto": "container-damage-detection-vkaoe",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/port-of-kiel/container-damage-detection-vkaoe",
+    "prioridade": 50
+  },
+  "api": {
+    "workspace": {
+      "name": "Port of Kiel",
+      "url": "port-of-kiel"
+    },
+    "project": {
+      "id": "port-of-kiel/container-damage-detection-vkaoe",
+      "type": "object-detection",
+      "name": "container damage detection",
+      "created": 1698920802.424,
+      "updated": 1698921834.823,
+      "images": 4666,
+      "unannotated": 0,
+      "annotation": "container",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 933,
+        "test": 467,
+        "train": 3266
+      },
+      "colors": {
+        "Damage": "#C7FC00"
+      },
+      "classes": {
+        "Damage": 16278
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/S9sM2ED1AzVROMS4AqtWglWceAf1/00W8KhG7v2i7gUkOBZmg/original.jpg",
+        "thumb": "https://source.roboflow.com/S9sM2ED1AzVROMS4AqtWglWceAf1/00W8KhG7v2i7gUkOBZmg/thumb.jpg",
+        "annotation": "https://source.roboflow.com/S9sM2ED1AzVROMS4AqtWglWceAf1/00W8KhG7v2i7gUkOBZmg/annotation-container.png"
+      },
+      "preprocessing": {},
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "port-of-kiel/container-damage-detection-vkaoe/1",
+        "name": "2023-11-02 11:43am",
+        "created": 1698921834.861,
+        "images": 4666,
+        "splits": {
+          "valid": 933,
+          "test": 467,
+          "train": 3266
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "multiclass",
+          "voc",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov9"
+        ]
+      }
+    ]
+  }
+}

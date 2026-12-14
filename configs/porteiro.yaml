@@ -1,0 +1,71 @@
+# Limiares do porteiro de fotos. Regra geral: o porteiro NUNCA apaga arquivos;
+# ele decide aceita / removida (duplicata) / rejeitada (inutilizável) /
+# quarentena (precisa de olho humano) e registra o motivo.
+
+etl:
+  # literais (padrão): remove SÓ imagens literalmente iguais (mesmo arquivo ou
+  #           mesmos pixels). Quase-iguais/outros ângulos ficam no manifesto
+  #           (grupo_quase_identica, grupo_vazamento) para a etapa seguinte.
+  # proximas: remove também cópias quase idênticas (cosseno DINOv2 >= cos_remover).
+  remover_duplicatas: literais
+  # true: borrada/escura/baixa resolução/fora do domínio só viram AVISO no manifesto;
+  #       a única exclusão é arquivo corrompido.
+  qualidade_so_sinaliza: true
+  # Imagens em tons de cinza (ex.: versões do Roboflow com pré-processamento
+  # 'grayscale') ficam FORA do dataset. Detecção: croma_p99 <= cinza_croma_p99_max.
+  excluir_tons_de_cinza: true
+
+classes:
+  # metadado  (padrão da Fase 1): classes de origem são só guardadas no manifesto;
+  #            nenhuma decisão depende delas.
+  # taxonomia (Fase 2): usa configs/taxonomia.yaml, descarta 'ignorar', põe classe
+  #            não mapeada em quarentena e permite exportar rótulos YOLO.
+  modo: metadado
+
+qualidade:
+  lado_min_rejeitar: 128        # px; abaixo disso não há detalhe de avaria
+  lado_min_alertar: 320         # px; YOLO treina em 640: imagens < 320 são muito ampliadas
+  proporcao_max: 4.0            # panorâmicas/recortes extremos -> aviso
+  brilho_min: 15                # média 0-255 (escala de cinza) -> quarentena
+  brilho_max: 245
+  nitidez_quarentena: 15        # variância do Laplaciano (imagem reduzida a 512 px)
+  nitidez_alertar: 60           # fissura fina some em foto borrada: aviso
+  # Tons de cinza: percentil 99 de (máx-mín dos canais RGB) por pixel. Cinza real = 0-2;
+  # no teste (14/12/2026) a foto colorida MENOS colorida deu 9. O critério antigo
+  # (média < 2) rejeitava 40 fotos coloridas de contêineres brancos: descartado.
+  cinza_croma_p99_max: 4
+  caixa_lado_min_px: 2          # caixas menores que 2 px são erro de anotação
+  caixa_frac_area_max: 0.95     # caixa ~imagem inteira = rótulo de classificação, não detecção
+
+duplicatas:
+  # Calibrado olhando as folhas review/calib_* (teste com 1845 imagens, 14/12/2026):
+  #  - pHash Hamming 2–6 junta fotos de CÂMERA FIXA com contêineres diferentes
+  #    -> pHash só AGRUPA; para REMOVER precisa da confirmação do DINOv2.
+  #  - cosseno >= 0,97: 100% eram a mesma foto (inclusive espelhada / com recorte).
+  #  - 0,93–0,95: mistura cópias aumentadas (rotação, cutout) e fotos diferentes
+  #    do mesmo pátio -> agrupa (mesmo split), não remove.
+  phash_hamming_agrupar: 6      # de 64 bits, mínimo entre as 8 transformações D4
+  phash_hamming_remover: 3      # remove só se também cos >= cos_confirmar_phash
+  cos_confirmar_phash: 0.92
+  cos_remover: 0.97             # DINOv2: acima disso é a mesma foto
+  cos_agrupar: 0.92             # acima disso fica no MESMO split (evita vazamento)
+  cos_calibracao_min: 0.85      # guarda pares a partir daqui para as folhas de calibração
+  atipicidade_k: 10             # vizinhos para o escore de "fora do domínio"
+  atipicidade_quantil: 0.005    # 0,5% mais atípicas vão para quarentena...
+  atipicidade_min: 0.35         # ...desde que o escore passe deste mínimo
+
+embeddings:
+  modelo: dinov2_vits14         # ViT-S/14 (21M parâmetros): ótimo custo/benefício numa T4
+  lado: 224
+  lote: 128
+  trabalhadores: 2              # = nº de vCPUs do Colab gratuito
+
+divisao:
+  ativar: false                 # Fase 1 só consolida; o split fica para a Fase 2. O manifesto
+                                # já traz 'grupo_vazamento' para qualquer divisão futura.
+  n_dobras: 10                  # StratifiedGroupKFold: 1 dobra teste, 1 val, 8 treino (80/10/10)
+  dobras_teste: 1
+  dobras_val: 1
+  semente: 42
+  frac_negativas_max: 0.10      # imagens de fundo (sem avaria) até ~10%
+  fontes_so_teste: []           # ex.: [fotos_proprias] para avaliação fora da distribuição

@@ -1,0 +1,176 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_leon22_damage",
+    "tipo": "roboflow",
+    "workspace": "leon22",
+    "projeto": "container-damage-7c3hh",
+    "versao": 3,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/leon22/container-damage-7c3hh",
+    "prioridade": 40,
+    "ativo": true
+  },
+  "api": {
+    "workspace": {
+      "name": "leon22",
+      "url": "leon22"
+    },
+    "project": {
+      "id": "leon22/container-damage-7c3hh",
+      "type": "instance-segmentation",
+      "name": "Container damage",
+      "created": 1750296580.854,
+      "updated": 1751002742.636,
+      "images": 255,
+      "unannotated": 0,
+      "annotation": "BT-CT-SA-OBT-OCT-OSA",
+      "versions": 3,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "validPercent": "15",
+        "trainParsed": "197",
+        "validParsed": "39",
+        "test": 19,
+        "valid": 40,
+        "testPercent": "7",
+        "trainPercent": "77",
+        "train": 196,
+        "testParsed": "19"
+      },
+      "colors": {
+        "BT": "#C7FC00",
+        "CT": "#8622FF",
+        "OBT": "#FE0056"
+      },
+      "classes": {
+        "OBT": 45,
+        "BT": 157,
+        "CT": 1428
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/vB9WEDf12sRRpH1a0IVhyaGgWw02/s4niv21aEBS189JbYaoF/original.jpg",
+        "thumb": "https://source.roboflow.com/vB9WEDf12sRRpH1a0IVhyaGgWw02/s4niv21aEBS189JbYaoF/thumb.jpg",
+        "annotation": "https://source.roboflow.com/vB9WEDf12sRRpH1a0IVhyaGgWw02/s4niv21aEBS189JbYaoF/annotation-BT-CT-SA-OBT-OCT-OSA.png"
+      },
+      "preprocessing": {},
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "leon22/container-damage-7c3hh/3",
+        "name": "2025-06-27 1:39pm",
+        "created": 1751002742.637,
+        "images": 255,
+        "splits": {
+          "valid": 40,
+          "test": 19,
+          "train": 196
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-7c3hh/3",
+          "endpoint": "https://serverless.roboflow.com/container-damage-7c3hh/3",
+          "start": 1751002760.398,
+          "end": 1751003829.788,
+          "fromScratch": false,
+          "tfjs": false,
+          "oak": false,
+          "map": "12.90"
+        },
+        "preprocessing": {},
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "coco-segmentation",
+          "yolo26",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "leon22/container-damage-7c3hh/2",
+        "name": "2025-06-27 1:20pm",
+        "created": 1751001661.564,
+        "images": 764,
+        "splits": {
+          "train": 764
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "height": 640,
+            "width": 640
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "blur": {
+            "pixels": 1.5
+          }
+        },
+        "exports": [
+          "yolov11"
+        ]
+      },
+      {
+        "id": "leon22/container-damage-7c3hh/1",
+        "name": "2025-06-23 1:51pm",
+        "created": 1750657919.545,
+        "images": 613,
+        "splits": {
+          "valid": 51,
+          "test": 25,
+          "train": 537
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "height": 640,
+            "width": 640
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "blur": {
+            "pixels": 1.5
+          }
+        },
+        "exports": [
+          "coco",
+          "voc",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_ha37k_3",
+    "tipo": "roboflow",
+    "workspace": "project-ha37k",
+    "projeto": "container-damage-detection-3",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/project-ha37k/container-damage-detection-3",
+    "prioridade": 20,
+    "ativo": false,
+    "pendencia": "fork + versão sem aug"
+  },
+  "api": {
+    "workspace": {
+      "name": "project",
+      "url": "project-ha37k"
+    },
+    "project": {
+      "id": "project-ha37k/container-damage-detection-3",
+      "type": "object-detection",
+      "name": "container damage detection 3",
+      "created": 1689064746.365,
+      "updated": 1691163521.822,
+      "images": 939,
+      "unannotated": 0,
+      "annotation": "container-damage",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 188,
+        "test": 94,
+        "train": 657
+      },
+      "colors": {
+        "Hole": "#00FFCE",
+        "Major-Dent": "#8622FF",
+        "Not Damage": "#FF8000",
+        "Rust": "#00B7EB",
+        "Dent": "#FE0056",
+        "Deframe": "#C7FC00",
+        "Minor-Dent": "#FFFF00"
+      },
+      "classes": {
+        "Hole": 98,
+        "Not Damage": 474,
+        "Rust": 631,
+        "Deframe": 37,
+        "Dent": 308,
+        "Major-Dent": 6,
+        "Minor-Dent": 266
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/mJw79DIZHrOcTadQSl4IBFLzmFg1/03SBDENxpH3mpm1uzcWB/original.jpg",
+        "thumb": "https://source.roboflow.com/mJw79DIZHrOcTadQSl4IBFLzmFg1/03SBDENxpH3mpm1uzcWB/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        },
+        "remap": {
+          "labels": {
+            "Major-Dent": {
+              "omit": true
+            }
+          }
+        },
+        "filter-null": {
+          "percent": 100
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "flip": {
+          "horizontal": false,
+          "vertical": true
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": false
+        },
+        "rotate": {
+          "degrees": 20
+        },
+        "rgrayscale": {
+          "percent": 25
+        },
+        "saturation": {
+          "percent": 39
+        },
+        "brightness": {
+          "brighten": true,
+          "percent": 51,
+          "darken": true
+        },
+        "noise": {
+          "percent": 9
+        },
+        "blur": {
+          "pixels": 1.75
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "project-ha37k/container-damage-detection-3/1",
+        "name": "2023-07-11 2:17pm",
+        "created": 1689065251.925,
+        "images": 1508,
+        "splits": {
+          "valid": 124,
+          "test": 67,
+          "train": 1317
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-detection-3/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-detection-3/1",
+          "start": 1689081770.302,
+          "end": 1689081770.302,
+          "fromScratch": true,
+          "tfjs": true,
+          "oak": false,
+          "map": "20.47",
+          "recall": "22.58",
+          "precision": "37.25"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "filter-null": {
+            "percent": 100
+          },
+          "remap": {
+            "labels": {
+              "Major-Dent": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {
+          "saturation": {
+            "percent": 39
+          },
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 20
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 51,
+            "darken": true
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": false,
+            "counter-clockwise": true
+          },
+          "noise": {
+            "percent": 9
+          },
+          "blur": {
+            "pixels": 1.75
+          },
+          "rgrayscale": {
+            "percent": 25
+          },
+          "flip": {
+            "horizontal": false,
+            "vertical": true
+          }
+        },
+        "exports": [
+          "coco",
+          "darknet",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

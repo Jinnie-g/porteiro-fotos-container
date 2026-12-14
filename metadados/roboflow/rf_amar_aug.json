@@ -1,0 +1,64 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_amar_aug",
+    "tipo": "roboflow",
+    "workspace": "amar-arxww",
+    "projeto": "container-damage-detection-aug",
+    "versao": null,
+    "licenca": "MIT",
+    "url_pagina": "https://universe.roboflow.com/amar-arxww/container-damage-detection-aug",
+    "prioridade": 60,
+    "ativo": false,
+    "pendencia": "provavelmente redundante com rf_amar_aug2 -> não usar"
+  },
+  "api": {
+    "workspace": {
+      "name": "Amar",
+      "url": "amar-arxww"
+    },
+    "project": {
+      "id": "amar-arxww/container-damage-detection-aug",
+      "type": "object-detection",
+      "name": "Container Damage Detection Aug",
+      "created": 1768211062.571,
+      "updated": 1785071121.184,
+      "images": 754,
+      "unannotated": 481,
+      "annotation": "dent-hole-rust",
+      "versions": 0,
+      "public": true,
+      "license": "MIT",
+      "splits": {
+        "train": 0,
+        "valid": 0,
+        "test": 754
+      },
+      "colors": {
+        "0": "#C7FC00",
+        "1": "#8622FF",
+        "2": "#FE0056"
+      },
+      "classes": {
+        "0": 476,
+        "1": 174,
+        "2": 1304
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/jSfmoMyBL1h9Cli9hcMExOD312D2/tUhwHFElByFifSUWPb6G/original.jpg",
+        "thumb": "https://source.roboflow.com/jSfmoMyBL1h9Cli9hcMExOD312D2/tUhwHFElByFifSUWPb6G/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 512,
+          "height": 512
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": []
+  }
+}

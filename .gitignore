@@ -20,3 +20,10 @@ outputs/
 # Configurações de IDE
 .vscode/
 .idea/
+
+# metadados de referência das fontes (versionados)
+!metadados/
+!metadados/**
+
+# Caderno de estudo (PDF e fonte) é pessoal da aluna: não vai para o Git
+docs/estudo/

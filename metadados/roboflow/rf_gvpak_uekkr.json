@@ -1,0 +1,193 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_gvpak_uekkr",
+    "tipo": "roboflow",
+    "workspace": "project-gvpak",
+    "projeto": "container-damage-detection-uekkr",
+    "versao": 2,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/project-gvpak/container-damage-detection-uekkr",
+    "prioridade": 20
+  },
+  "api": {
+    "workspace": {
+      "name": "Project",
+      "url": "project-gvpak"
+    },
+    "project": {
+      "id": "project-gvpak/container-damage-detection-uekkr",
+      "type": "object-detection",
+      "name": "Container Damage Detection",
+      "created": 1688203022.819,
+      "updated": 1720710178.361,
+      "images": 1278,
+      "unannotated": 0,
+      "annotation": "Container-Damage",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 256,
+        "test": 128,
+        "export": 0,
+        "train": 894
+      },
+      "colors": {
+        "Hole": "#FE0056",
+        "Rust": "#00FFCE",
+        "Dent": "#C7FC00",
+        "Deframe": "#8622FF",
+        "Minor-Dent": "#FF8000"
+      },
+      "classes": {
+        "Hole": 280,
+        "Rust": 1547,
+        "Dent": 893,
+        "Minor-Dent": 694,
+        "Deframe": 100
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/uR4q3bL79VefjRC1iI2P24aCKg02/CMUxDj5nAnI1wv1J6pDt/original.jpg",
+        "thumb": "https://source.roboflow.com/uR4q3bL79VefjRC1iI2P24aCKg02/CMUxDj5nAnI1wv1J6pDt/thumb.jpg",
+        "annotation": "https://source.roboflow.com/uR4q3bL79VefjRC1iI2P24aCKg02/CMUxDj5nAnI1wv1J6pDt/annotation-Container-Damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "project-gvpak/container-damage-detection-uekkr/2",
+        "name": "2023-07-07 3:00pm",
+        "created": 1688722254.513,
+        "images": 1278,
+        "splits": {
+          "valid": 256,
+          "test": 128,
+          "train": 894
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "createml",
+          "tensorflow",
+          "tfrecord",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov12",
+          "yolov4pytorch",
+          "yolov4scaled",
+          "yolov5pytorch",
+          "yolov7pytorch",
+          "yolov8",
+          "yolov8-obb",
+          "yolov9"
+        ]
+      },
+      {
+        "id": "project-gvpak/container-damage-detection-uekkr/1",
+        "name": "2023-07-01 2:54pm",
+        "created": 1688203467.023,
+        "images": 3066,
+        "splits": {
+          "valid": 256,
+          "test": 128,
+          "train": 2682
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-detection-uekkr/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-detection-uekkr/1",
+          "start": 1688206067.429,
+          "end": 1688209741.707,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "59.10",
+          "recall": "53.03",
+          "precision": "73.56"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 50,
+            "darken": true
+          },
+          "shear": {
+            "horizontal": 15,
+            "vertical": 15
+          },
+          "bbnoise": {
+            "percent": 8
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": true,
+            "counter-clockwise": true
+          },
+          "noise": {
+            "percent": 12
+          },
+          "blur": {
+            "pixels": 1.5
+          },
+          "rgrayscale": {
+            "percent": 25
+          },
+          "bbblur": {
+            "pixels": 5.25
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "bbbrightness": {
+            "brighten": true,
+            "percent": 36,
+            "darken": true
+          }
+        },
+        "exports": [
+          "coco",
+          "yolo26",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

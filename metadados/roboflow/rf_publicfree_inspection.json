@@ -1,0 +1,54 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_publicfree_inspection",
+    "tipo": "roboflow",
+    "workspace": "publicfree",
+    "projeto": "container-damage-inspection",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/publicfree/container-damage-inspection",
+    "prioridade": 60,
+    "ativo": false,
+    "pendencia": "duplicata do ly-b65yp; só atribuição"
+  },
+  "api": {
+    "workspace": {
+      "name": "PublicFree",
+      "url": "publicfree"
+    },
+    "project": {
+      "id": "publicfree/container-damage-inspection",
+      "type": "object-detection",
+      "name": "Container Damage Inspection",
+      "created": 1704469008.046,
+      "updated": 1704498864.653,
+      "images": 6391,
+      "unannotated": 0,
+      "annotation": "damages",
+      "versions": 0,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 800,
+        "test": 380,
+        "export": 0,
+        "train": 5211
+      },
+      "colors": {
+        "damage": "#C7FC00"
+      },
+      "classes": {
+        "damage": 29376
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/yk87kkAa0Ede32zZjbGjPjNT8hw2/A7r7UrMGMK0UaqWgzLAG/original.jpg",
+        "thumb": "https://source.roboflow.com/yk87kkAa0Ede32zZjbGjPjNT8hw2/A7r7UrMGMK0UaqWgzLAG/thumb.jpg",
+        "annotation": "https://source.roboflow.com/yk87kkAa0Ede32zZjbGjPjNT8hw2/A7r7UrMGMK0UaqWgzLAG/annotation-damages.png"
+      },
+      "preprocessing": {},
+      "augmentation": {}
+    },
+    "versions": []
+  }
+}

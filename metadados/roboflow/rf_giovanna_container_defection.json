@@ -1,0 +1,99 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_giovanna_container_defection",
+    "tipo": "roboflow",
+    "workspace": "giovanna-alcantara",
+    "projeto": "container_defection-cbak0",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://app.roboflow.com/giovanna-alcantara/container_defection-cbak0",
+    "prioridade": 10
+  },
+  "api": {
+    "workspace": {
+      "name": "Giovannas Workspace",
+      "url": "giovanna-alcantara",
+      "members": 1
+    },
+    "project": {
+      "id": "giovanna-alcantara/container_defection-cbak0",
+      "type": "object-detection",
+      "name": "Container_defection",
+      "created": 1699934812.369,
+      "updated": 1797245509.161,
+      "images": 435,
+      "unannotated": 0,
+      "annotation": "defection",
+      "versions": 1,
+      "public": false,
+      "multilabel": false,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 308,
+        "valid": 83,
+        "test": 44,
+        "unassigned": 0
+      },
+      "colors": {
+        "broken": "#FE0056",
+        "cut": "#00B7EB",
+        "bulged": "#FFFF00",
+        "defection": "#C7FC00",
+        "bent": "#8622FF",
+        "caved_in": "#FF00FF",
+        "missing": "#0E7AFE",
+        "dent": "#00FFCE",
+        "holed": "#FF8000",
+        "scratch": "#FFABAB",
+        "hole": "#808000",
+        "caved-in": "#0000FF",
+        "ripped": "#483d8b",
+        "cracked": "#a0522d"
+      },
+      "classes": {
+        "broken": 5,
+        "bent": 288,
+        "cracked": 10,
+        "missing": 4,
+        "caved_in": 55,
+        "bulged": 80,
+        "dent": 544,
+        "scratch": 255,
+        "cut": 243,
+        "holed": 86
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/V9nyjnU7VcXZKbYwGMpi/original.jpg",
+        "thumb": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/V9nyjnU7VcXZKbYwGMpi/thumb.jpg",
+        "annotation": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/V9nyjnU7VcXZKbYwGMpi/annotation-defection.png"
+      },
+      "preprocessing": {
+        "auto-orient": true
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "giovanna-alcantara/container_defection-cbak0/1",
+        "name": "2026-12-14 10:51am",
+        "created": 1797245509.161,
+        "images": 435,
+        "splits": {
+          "valid": 83,
+          "test": 44,
+          "train": 308
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true
+        },
+        "augmentation": {},
+        "exports": [
+          "coco"
+        ]
+      }
+    ]
+  }
+}

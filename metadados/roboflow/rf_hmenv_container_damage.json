@@ -1,0 +1,109 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_hmenv_container_damage",
+    "tipo": "roboflow",
+    "workspace": "containerdamage-hmenv",
+    "projeto": "container-damage-ithvn",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/containerdamage-hmenv/container-damage-ithvn",
+    "prioridade": 40,
+    "ativo": false,
+    "pendencia": "ativar só depois de medir sobreposição com as fontes acima"
+  },
+  "api": {
+    "workspace": {
+      "name": "Container Damage",
+      "url": "containerdamage-hmenv"
+    },
+    "project": {
+      "id": "containerdamage-hmenv/container-damage-ithvn",
+      "type": "object-detection",
+      "name": "container damage",
+      "created": 1757673804.444,
+      "updated": 1757676379.375,
+      "images": 9652,
+      "unannotated": 0,
+      "annotation": "container-",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 6740,
+        "valid": 1929,
+        "test": 983,
+        "export": 0
+      },
+      "colors": {
+        "hole": "#C7FC00",
+        "rust": "#8622FF",
+        "dent": "#FE0056"
+      },
+      "classes": {
+        "hole": 2012,
+        "rust": 14550,
+        "dent": 7570
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/bNfNUM9dmIMZiaxUsH5YHiVT2PU2/14SnGxK4V51D8HvZAPo4/original.jpg",
+        "thumb": "https://source.roboflow.com/bNfNUM9dmIMZiaxUsH5YHiVT2PU2/14SnGxK4V51D8HvZAPo4/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "height": 640,
+          "width": 640
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "containerdamage-hmenv/container-damage-ithvn/1",
+        "name": "RF-DETR",
+        "created": 1757676379.377,
+        "images": 9652,
+        "splits": {
+          "valid": 1929,
+          "test": 983,
+          "train": 6740
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-ithvn/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-ithvn/1",
+          "start": 1757806686.885,
+          "end": 1757847492.722,
+          "fromScratch": true,
+          "tfjs": true,
+          "oak": false,
+          "map": "91.87",
+          "recall": "85.00",
+          "precision": "92.13"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "height": 640,
+            "width": 640
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "darknet",
+          "yolo26",
+          "yolov11",
+          "yolov12",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

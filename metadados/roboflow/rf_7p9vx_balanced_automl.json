@@ -1,0 +1,242 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_7p9vx_balanced_automl",
+    "tipo": "roboflow",
+    "workspace": "project-7p9vx",
+    "projeto": "container-damage-detection-6-balanced-auto-ml",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/project-7p9vx/container-damage-detection-6-balanced-auto-ml",
+    "prioridade": 60,
+    "ativo": false,
+    "pendencia": "clone do konkuk; não precisa baixar"
+  },
+  "api": {
+    "workspace": {
+      "name": "Project",
+      "url": "project-7p9vx"
+    },
+    "project": {
+      "id": "project-7p9vx/container-damage-detection-6-balanced-auto-ml",
+      "type": "object-detection",
+      "name": "Container Damage Detection 6 (balanced auto ml)",
+      "created": 1690109380.893,
+      "updated": 1691163517.214,
+      "images": 385,
+      "unannotated": 0,
+      "annotation": "Container-Damage",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 77,
+        "test": 19,
+        "export": 0,
+        "train": 289
+      },
+      "colors": {
+        "DAMAGE - DEFRAME": "#8622FF",
+        "DAMAGE - MINOR DENT": "#C7FC00",
+        "DAMAGE - RUST": "#FE0056",
+        "DAMAGE - MAJOR DENT": "#00B7EB",
+        "DAMAGE - HOLE": "#00FFCE",
+        "object": "#FF8000"
+      },
+      "classes": {
+        "DAMAGE - RUST": 200,
+        "DAMAGE - MAJOR DENT": 138,
+        "DAMAGE - HOLE": 159,
+        "DAMAGE - DEFRAME": 155,
+        "DAMAGE - MINOR DENT": 225
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/v2rZF7jtwPYzoOCsyLT9IOfmeBp2/vCJME9FoVE7Nip0wqfIZ/original.jpg",
+        "thumb": "https://source.roboflow.com/v2rZF7jtwPYzoOCsyLT9IOfmeBp2/vCJME9FoVE7Nip0wqfIZ/thumb.jpg",
+        "annotation": "https://source.roboflow.com/v2rZF7jtwPYzoOCsyLT9IOfmeBp2/vCJME9FoVE7Nip0wqfIZ/annotation-Container-Damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        },
+        "filter-null": {
+          "percent": 100
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": true
+        },
+        "rotate": {
+          "degrees": 15
+        },
+        "brightness": {
+          "brighten": true,
+          "percent": 35,
+          "darken": true
+        },
+        "blur": {
+          "pixels": 0.5
+        },
+        "noise": {
+          "percent": 2
+        },
+        "exposure": {
+          "percent": 10
+        },
+        "rgrayscale": {
+          "percent": 10
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "project-7p9vx/container-damage-detection-6-balanced-auto-ml/2",
+        "name": "2023-07-23 5:26pm",
+        "created": 1690113387.664,
+        "images": 963,
+        "splits": {
+          "valid": 77,
+          "test": 19,
+          "train": 867
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          },
+          "filter-null": {
+            "percent": 100
+          }
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 15
+          },
+          "image": {
+            "versions": 3
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 35,
+            "darken": true
+          },
+          "exposure": {
+            "percent": 10
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": true
+          },
+          "noise": {
+            "percent": 2
+          },
+          "blur": {
+            "pixels": 0.5
+          },
+          "rgrayscale": {
+            "percent": 10
+          }
+        },
+        "exports": [
+          "coco",
+          "createml",
+          "multiclass",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov9"
+        ]
+      },
+      {
+        "id": "project-7p9vx/container-damage-detection-6-balanced-auto-ml/1",
+        "name": "2023-07-23 4:26pm",
+        "created": 1690109815.808,
+        "images": 960,
+        "splits": {
+          "valid": 77,
+          "test": 19,
+          "train": 864
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-detection-6-balanced-auto-ml/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-detection-6-balanced-auto-ml/1",
+          "start": 1690110543.68,
+          "end": 1690112640.779,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "47.07",
+          "recall": "47.27",
+          "precision": "62.73"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          },
+          "filter-null": {
+            "percent": 100
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 35,
+            "darken": true
+          },
+          "exposure": {
+            "percent": 10
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": true
+          },
+          "noise": {
+            "percent": 2
+          },
+          "rgrayscale": {
+            "percent": 10
+          },
+          "blur": {
+            "pixels": 0.5
+          }
+        },
+        "exports": [
+          "coco",
+          "createml",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov8-obb"
+        ]
+      }
+    ]
+  }
+}

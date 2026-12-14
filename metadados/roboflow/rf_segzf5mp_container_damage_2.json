@@ -1,0 +1,84 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_segzf5mp_container_damage_2",
+    "tipo": "roboflow",
+    "workspace": "segmentation-zf5mp",
+    "projeto": "container_damage_detection_2",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/segmentation-zf5mp/container_damage_detection_2",
+    "prioridade": 10
+  },
+  "api": {
+    "workspace": {
+      "name": "segmentation",
+      "url": "segmentation-zf5mp"
+    },
+    "project": {
+      "id": "segmentation-zf5mp/container_damage_detection_2",
+      "type": "instance-segmentation",
+      "name": "container_damage_detection_2",
+      "created": 1734956972.677,
+      "updated": 1734957047.741,
+      "images": 35,
+      "unannotated": 0,
+      "annotation": "defect",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "test": 0,
+        "valid": 3,
+        "train": 32
+      },
+      "colors": {},
+      "classes": {
+        "Upper Side Rust": 8,
+        "Front Side Rust": 4,
+        "Rust": 10,
+        "Small Dent": 67,
+        "Push Out": 3,
+        "Slightly Rust": 8,
+        "Dent & Rust": 6,
+        "Push In": 6,
+        "Small Rust": 9,
+        "Back door side rust": 10,
+        "Dent": 5,
+        "Crack": 5
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/l4qzw81tSedKV5hjZRbDd6QqFvt2/8ajNkardntW39IT2LkZm/original.jpg",
+        "thumb": "https://source.roboflow.com/l4qzw81tSedKV5hjZRbDd6QqFvt2/8ajNkardntW39IT2LkZm/thumb.jpg",
+        "annotation": "https://source.roboflow.com/l4qzw81tSedKV5hjZRbDd6QqFvt2/8ajNkardntW39IT2LkZm/annotation-defect.png"
+      },
+      "preprocessing": {
+        "auto-orient": true
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "segmentation-zf5mp/container_damage_detection_2/1",
+        "name": "2024-12-23 6:00pm",
+        "created": 1734957047.74,
+        "images": 35,
+        "splits": {
+          "valid": 3,
+          "train": 32
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "coco-segmentation",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

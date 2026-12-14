@@ -1,0 +1,324 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_gvpak_full",
+    "tipo": "roboflow",
+    "workspace": "project-gvpak",
+    "projeto": "container-damage-detection-full",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/project-gvpak/container-damage-detection-full",
+    "prioridade": 50,
+    "ativo": false,
+    "pendencia": "fork + versão sem aug"
+  },
+  "api": {
+    "workspace": {
+      "name": "Project",
+      "url": "project-gvpak"
+    },
+    "project": {
+      "id": "project-gvpak/container-damage-detection-full",
+      "type": "object-detection",
+      "name": "Container Damage Detection Full",
+      "created": 1688974466.653,
+      "updated": 1720793225.809,
+      "images": 743,
+      "unannotated": 0,
+      "annotation": "Container-Damage",
+      "versions": 3,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 149,
+        "test": 74,
+        "train": 520
+      },
+      "colors": {
+        "Not Damage": "#8622FF",
+        "Damage": "#C7FC00"
+      },
+      "classes": {
+        "Damage": 466,
+        "Not Damage": 310
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/uR4q3bL79VefjRC1iI2P24aCKg02/0285X4wtDAqXmMTMY3Ge/original.jpg",
+        "thumb": "https://source.roboflow.com/uR4q3bL79VefjRC1iI2P24aCKg02/0285X4wtDAqXmMTMY3Ge/thumb.jpg",
+        "annotation": "https://source.roboflow.com/uR4q3bL79VefjRC1iI2P24aCKg02/0285X4wtDAqXmMTMY3Ge/annotation-Container-Damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        },
+        "filter-null": {
+          "percent": 100
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "flip": {
+          "horizontal": true,
+          "vertical": true
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": true
+        },
+        "rotate": {
+          "degrees": 15
+        },
+        "shear": {
+          "horizontal": 15,
+          "vertical": 15
+        },
+        "rgrayscale": {
+          "percent": 25
+        },
+        "blur": {
+          "pixels": 2.5
+        },
+        "noise": {
+          "percent": 5
+        },
+        "brightness": {
+          "brighten": true,
+          "percent": 25,
+          "darken": true
+        },
+        "exposure": {
+          "percent": 25
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "project-gvpak/container-damage-detection-full/3",
+        "name": "2023-07-18 1:40pm",
+        "created": 1689667809.661,
+        "images": 1725,
+        "splits": {
+          "valid": 141,
+          "test": 72,
+          "train": 1512
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-detection-full/3",
+          "endpoint": "https://serverless.roboflow.com/container-damage-detection-full/3",
+          "start": 1689667978.754,
+          "end": 1689667978.754,
+          "fromScratch": true,
+          "tfjs": true,
+          "oak": false,
+          "map": "97.61",
+          "recall": "94.33",
+          "precision": "91.35"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "filter-null": {
+            "percent": 100
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 25,
+            "darken": true
+          },
+          "shear": {
+            "horizontal": 15,
+            "vertical": 15
+          },
+          "exposure": {
+            "percent": 25
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": true
+          },
+          "noise": {
+            "percent": 5
+          },
+          "blur": {
+            "pixels": 2.5
+          },
+          "rgrayscale": {
+            "percent": 25
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": [
+          "coco",
+          "darknet",
+          "multiclass",
+          "tensorflow",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov12",
+          "yolov4pytorch",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov8-obb"
+        ]
+      },
+      {
+        "id": "project-gvpak/container-damage-detection-full/2",
+        "name": "2023-07-14 2:33pm",
+        "created": 1689325409.102,
+        "images": 1725,
+        "splits": {
+          "valid": 141,
+          "test": 72,
+          "train": 1512
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-detection-full/2",
+          "endpoint": "https://serverless.roboflow.com/container-damage-detection-full/2",
+          "start": 1689666774.902,
+          "end": 1689666774.902,
+          "fromScratch": true,
+          "tfjs": true,
+          "oak": false,
+          "map": "98.64",
+          "recall": "93.60",
+          "precision": "95.51"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          },
+          "filter-null": {
+            "percent": 100
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "brightness": {
+            "brighten": true,
+            "percent": 25,
+            "darken": true
+          },
+          "shear": {
+            "horizontal": 15,
+            "vertical": 15
+          },
+          "exposure": {
+            "percent": 25
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": true
+          },
+          "noise": {
+            "percent": 5
+          },
+          "rgrayscale": {
+            "percent": 25
+          },
+          "blur": {
+            "pixels": 2.5
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": [
+          "coco",
+          "yolov7pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "project-gvpak/container-damage-detection-full/1",
+        "name": "2023-07-10 3:15pm",
+        "created": 1688982317.192,
+        "images": 1725,
+        "splits": {
+          "valid": 141,
+          "test": 72,
+          "train": 1512
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          },
+          "filter-null": {
+            "percent": 100
+          },
+          "grayscale": true
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "shear": {
+            "horizontal": 15,
+            "vertical": 15
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": true,
+            "counter-clockwise": true
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          }
+        },
+        "exports": [
+          "coco",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

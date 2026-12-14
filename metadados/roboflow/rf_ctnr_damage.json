@@ -1,0 +1,218 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_ctnr_damage",
+    "tipo": "roboflow",
+    "workspace": "ctnr",
+    "projeto": "damage-yx0ch",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/ctnr/damage-yx0ch",
+    "prioridade": 50,
+    "ativo": false,
+    "pendencia": "fork + versão sem tile e sem aug"
+  },
+  "api": {
+    "workspace": {
+      "name": "CTNR",
+      "url": "ctnr"
+    },
+    "project": {
+      "id": "ctnr/damage-yx0ch",
+      "type": "object-detection",
+      "name": "DAMAGE",
+      "created": 1721465784.855,
+      "updated": 1721466529.583,
+      "images": 1071,
+      "unannotated": 0,
+      "annotation": "Damage-j9vE",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 100,
+        "test": 100,
+        "train": 871
+      },
+      "colors": {
+        "damage": "#C7FC00"
+      },
+      "classes": {
+        "damage": 805
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/XaAFihbEG5P0D2TvMDszr1NRYeq2/lqpPg7xJjLO4hEBBvQvf/original.jpg",
+        "thumb": "https://source.roboflow.com/XaAFihbEG5P0D2TvMDszr1NRYeq2/lqpPg7xJjLO4hEBBvQvf/thumb.jpg",
+        "annotation": "https://source.roboflow.com/XaAFihbEG5P0D2TvMDszr1NRYeq2/lqpPg7xJjLO4hEBBvQvf/annotation-Damage-j9vE.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        },
+        "static-crop": {
+          "y_min": 25,
+          "x_max": 75,
+          "y_max": 75,
+          "x_min": 25
+        },
+        "tile": {
+          "columns": "2",
+          "rows": "2"
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "flip": {
+          "horizontal": true,
+          "vertical": false
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": false
+        },
+        "rotate": {
+          "degrees": 15
+        },
+        "shear": {
+          "horizontal": 10,
+          "vertical": 10
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "ctnr/damage-yx0ch/2",
+        "name": "2024-07-20 9:08am",
+        "created": 1721466529.583,
+        "images": 11252,
+        "splits": {
+          "test": 400,
+          "valid": 400,
+          "train": 10452
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "damage-yx0ch/2",
+          "endpoint": "https://serverless.roboflow.com/damage-yx0ch/2",
+          "start": 1721466579.061,
+          "end": 1721477644.426,
+          "fromScratch": false,
+          "tfjs": false,
+          "oak": false,
+          "map": "8.59",
+          "recall": "0.00",
+          "precision": "75.00"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "tile": {
+            "columns": "2",
+            "rows": "2"
+          },
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "static-crop": {
+            "y_min": 25,
+            "x_max": 75,
+            "y_max": 75,
+            "x_min": 25
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "shear": {
+            "horizontal": 10,
+            "vertical": 10
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": false
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        "exports": [
+          "coco",
+          "darknet",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov9"
+        ]
+      },
+      {
+        "id": "ctnr/damage-yx0ch/1",
+        "name": "2024-07-20 9:04am",
+        "created": 1721466258.593,
+        "images": 11140,
+        "splits": {
+          "test": 856,
+          "train": 10284
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "tile": {
+            "columns": "2",
+            "rows": "2"
+          },
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "static-crop": {
+            "y_min": 25,
+            "x_max": 75,
+            "y_max": 75,
+            "x_min": 25
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "shear": {
+            "horizontal": 10,
+            "vertical": 10
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": false
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": false
+          }
+        },
+        "exports": [
+          "coco",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

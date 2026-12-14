@@ -1,0 +1,464 @@
+# Fontes da Fase 1. Uma entrada por dataset. Campos:
+#   id          nome curto e único (vira pasta raw/<id>)
+#   tipo        roboflow | kaggle | github | url | local
+#   versao      (roboflow) SEMPRE uma versão SEM augmentation, SEM remap e SEM tile;
+#               ver docs/inventario_roboflow.md
+#   prioridade  menor = preferida quando a mesma foto aparece em várias fontes
+#               (10 fissura/fonte rara, 20 original multiclasse, 30 forks seus,
+#                40 compilações/merges, 50 classe única "Damage")
+#   ativo       false = fica documentado mas não é baixado
+#   pendencia   o que falta fazer antes de ativar
+# Conferido via API do Roboflow em 14/12/2026.
+
+fontes:
+  # ------------------------------------------------------------ FISSURA (prioridade)
+  - id: rf_lta_container_damage
+    tipo: roboflow
+    workspace: lta-hutke
+    projeto: container-damage-aeiq9
+    versao: 1                     # 955 img, sem aug; crack 132, broken 543, hole 237
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/lta-hutke/container-damage-aeiq9
+    prioridade: 10
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (955 img)
+
+  - id: rf_nothing_container_damage
+    tipo: roboflow
+    workspace: nothing-yzatr
+    projeto: container-damage-kczfp
+    versao: null                  # 57 img (crack 311 caixas); TODAS as versões têm aug + grayscale
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/nothing-yzatr/container-damage-kczfp
+    prioridade: 10
+    ativo: false
+    pendencia: fork para o seu workspace + Generate version sem aug e sem grayscale
+
+  - id: rf_giovanna_container_defection
+    tipo: roboflow
+    workspace: giovanna-alcantara
+    projeto: container_defection-cbak0
+    versao: 1                     # v1 gerada via API em 14/12/2026: só auto-orient, sem aug; 435 img, 10 classes (cracked 10, broken 5, cut 243, holed 86...)
+    licenca: CC BY 4.0
+    url_pagina: https://app.roboflow.com/giovanna-alcantara/container_defection-cbak0
+    prioridade: 10
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (435 img)
+
+  - id: rf_segzf5mp_container_damage_2
+    tipo: roboflow
+    workspace: segmentation-zf5mp
+    projeto: container_damage_detection_2
+    versao: 1                     # 35 img, segmentação, Crack 5 + dent/rust por face
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/segmentation-zf5mp/container_damage_detection_2
+    prioridade: 10
+
+  # ------------------------------------------------ multiclasse (dent/hole/rust/...)
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (35 img)
+
+  - id: rf_konkuk_container
+    tipo: roboflow
+    workspace: konkuk-unv
+    projeto: container-exygr
+    versao: 1
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/konkuk-unv/container-exygr
+    prioridade: 20
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (385 img)
+
+  - id: rf_hi_container_damage_v2
+    tipo: roboflow
+    workspace: hi-vtisn
+    projeto: container-damage-v2-flw1z
+    versao: 5                    # 2139 img sem aug. REMAP apaga caixas de Minor-Dent no export:
+                                  # as imagens servem; anotações de origem ficam incompletas
+                                  # (contagem original de classes salva em _origem.json)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/hi-vtisn/container-damage-v2-flw1z
+    prioridade: 20
+    # ETL: v5 = primeira versão sem augmentation/cinza/tile (1507 img)
+
+  - id: rf_gvpak_uekkr
+    tipo: roboflow
+    workspace: project-gvpak
+    projeto: container-damage-detection-uekkr
+    versao: 2
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/project-gvpak/container-damage-detection-uekkr
+    prioridade: 20
+    # ETL: v2 = primeira versão sem augmentation/cinza/tile (1278 img)
+
+  - id: rf_ha37k_new
+    tipo: roboflow
+    workspace: project-ha37k
+    projeto: new-container-damage-detection
+    versao: 1                     # sem aug. REMAP funde Hole/Rust/Dent em 'Damage' no export:
+                                  # não afeta a consolidação; as classes originais do projeto
+                                  # ficam salvas em _origem.json (projeto_roboflow.classes)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/project-ha37k/new-container-damage-detection
+    prioridade: 20
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (470 img)
+
+  - id: rf_ha37k_3
+    tipo: roboflow
+    workspace: project-ha37k
+    projeto: container-damage-detection-3
+    versao: null                  # 939 img; única versão tem aug; contém 'Not Damage' (negativos)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/project-ha37k/container-damage-detection-3
+    prioridade: 20
+    ativo: false
+    pendencia: fork + versão sem aug
+
+  - id: rf_5hrxk_latest_dent
+    tipo: roboflow
+    workspace: project-5hrxk
+    projeto: latest-container-dataset-with-dent
+    versao: 1                     # 4885 de 5500 img; sem aug
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/project-5hrxk/latest-container-dataset-with-dent
+    prioridade: 20
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (4885 img)
+
+  - id: rf_containerdetect
+    tipo: roboflow
+    workspace: containerdetect-jq144
+    projeto: container-damage-xvxov
+    versao: null                  # 100 img, Dent/Scratch/Rusty (+1 'Cat' -> ignorar)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/containerdetect-jq144/container-damage-xvxov
+    prioridade: 20
+    ativo: false
+    pendencia: projeto sem versão -> fork + versão sem aug
+
+  - id: rf_dissertation_compiled
+    tipo: roboflow
+    workspace: dissertation-hgsyw
+    projeto: compiled-mixed-container-damage
+    versao: null                  # 1250 img; todas as 9 versões têm aug; é compilação (muita sobreposição)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/dissertation-hgsyw/compiled-mixed-container-damage
+    prioridade: 40
+    ativo: false
+    pendencia: fork + versão sem aug
+
+  - id: rf_amar_aug2
+    tipo: roboflow
+    workspace: amar-arxww
+    projeto: container-damage-detection-aug2
+    versao: 3                     # 12467 img sem aug na versão, MAS o projeto já foi montado com
+                                  # imagens aumentadas; classes '0','1','2' sem nome
+    licenca: MIT
+    url_pagina: https://universe.roboflow.com/amar-arxww/container-damage-detection-aug2
+    prioridade: 40
+    # ETL: v3 = primeira versão sem augmentation/cinza/tile (12467 img)
+
+  - id: rf_gustavo_multiclass_seg
+    tipo: roboflow
+    workspace: gustavo-ljpis
+    projeto: container-damage-multiclass-segmentation
+    versao: null                  # 273 img com máscara; classes 0/1/2 (= dent/hole/rust do HF Guztavu/container-damage?)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/gustavo-ljpis/container-damage-multiclass-segmentation
+    prioridade: 20
+    ativo: false
+    pendencia: fork + versão; confirmar nomes das classes 0/1/2
+
+  # ------------------------------------------------ seus projetos (forks/compilações)
+  - id: rf_giovanna_my_dataset
+    tipo: roboflow
+    workspace: giovanna-alcantara
+    projeto: my-dataset-jmujn-zizgr
+    versao: 1                     # v1 gerada via API em 14/12/2026: só auto-orient, sem aug; 5041 img Hole/Rust/Dent
+    licenca: CC BY 4.0
+    url_pagina: https://app.roboflow.com/giovanna-alcantara/my-dataset-jmujn-zizgr
+    prioridade: 30
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (5041 img)
+
+  - id: rf_giovanna_final_container
+    tipo: roboflow
+    workspace: giovanna-alcantara
+    projeto: final-container-dataset-prasz
+    versao: 1                     # v1 gerada via API em 14/12/2026: só auto-orient, sem aug; 2739 img, só Rust
+    licenca: CC BY 4.0
+    url_pagina: https://app.roboflow.com/giovanna-alcantara/final-container-dataset-prasz
+    prioridade: 30
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (2739 img)
+
+  - id: rf_giovanna_lt
+    tipo: roboflow
+    workspace: giovanna-alcantara
+    projeto: container-damage-detection-lt-6ylwp
+    versao: 1                     # v1 gerada via API em 14/12/2026: só auto-orient, sem aug; 5761 img rust/dent/hole (mesmo tamanho de duy-anh-fnknz/...-lt)
+    licenca: CC BY 4.0
+    url_pagina: https://app.roboflow.com/giovanna-alcantara/container-damage-detection-lt-6ylwp
+    prioridade: 30
+
+  # ------------------------------------------------ classe única "Damage" (binário)
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (5761 img)
+
+  - id: rf_port_of_kiel
+    tipo: roboflow
+    workspace: port-of-kiel
+    projeto: container-damage-detection-vkaoe
+    versao: 1
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/port-of-kiel/container-damage-detection-vkaoe
+    prioridade: 50
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (4666 img)
+
+  - id: rf_rapport_damage_2
+    tipo: roboflow
+    workspace: rapport-4eukc
+    projeto: container-damage-2
+    versao: 1                     # 3842 img, sem aug, sem pré-processamento
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/rapport-4eukc/container-damage-2
+    prioridade: 50
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (2234 img)
+
+  - id: rf_ly_damage_seg
+    tipo: roboflow
+    workspace: ly-b65yp
+    projeto: container-damage-detection-f4wcq
+    versao: null                  # 6391 img segmentação 'Damage'; única versão tem aug
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/ly-b65yp/container-damage-detection-f4wcq
+    prioridade: 50
+    ativo: false
+    pendencia: fork + versão sem aug
+
+  - id: rf_fianna_container
+    tipo: roboflow
+    workspace: fianna-0apa5
+    projeto: container-74mkx
+    versao: 2                     # 200 de 313 img (v2 é a única sem aug)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/fianna-0apa5/container-74mkx
+    prioridade: 50
+    # ETL: v2 = primeira versão sem augmentation/cinza/tile (200 img)
+
+  - id: rf_ctnr_damage
+    tipo: roboflow
+    workspace: ctnr
+    projeto: damage-yx0ch
+    versao: null                  # 1071 img; versões são TILES aumentados (11k)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/ctnr/damage-yx0ch
+    prioridade: 50
+    ativo: false
+    pendencia: fork + versão sem tile e sem aug
+
+  - id: rf_ai_damage
+    tipo: roboflow
+    workspace: ai-lhbpv
+    projeto: damage-2laqu
+    versao: null                  # 190 img; classe com nome de versão; só versões com aug
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/ai-lhbpv/damage-2laqu
+    prioridade: 50
+    ativo: false
+    pendencia: fork + versão sem aug
+
+  - id: rf_gvpak_full
+    tipo: roboflow
+    workspace: project-gvpak
+    projeto: container-damage-detection-full
+    versao: null                  # 743 img Damage / Not Damage; só versões com aug
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/project-gvpak/container-damage-detection-full
+    prioridade: 50
+    ativo: false
+    pendencia: fork + versão sem aug
+
+  - id: rf_amar_aug
+    tipo: roboflow
+    workspace: amar-arxww
+    projeto: container-damage-detection-aug
+    versao: null                  # 754 img, 481 sem anotação; subconjunto do aug2
+    licenca: MIT
+    url_pagina: https://universe.roboflow.com/amar-arxww/container-damage-detection-aug
+    prioridade: 60
+    ativo: false
+    pendencia: provavelmente redundante com rf_amar_aug2 -> não usar
+
+  # ------------------------------------------------ candidatos encontrados na busca
+  - id: rf_thanh_yolonas
+    tipo: roboflow
+    workspace: thanh-fscay
+    projeto: container-damage-hmvl7
+    versao: null                  # 4587 img / 27807 caixas classe única; artigo YOLO-NAS (2025):
+                                  # ~10% das caixas são fissuras -> candidato a RE-ROTULAR
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/thanh-fscay/container-damage-hmvl7
+    prioridade: 50
+    ativo: false
+    pendencia: fork + versão sem aug; relabel das fissuras
+
+  - id: rf_latech2_damages
+    tipo: roboflow
+    workspace: latech2
+    projeto: container-damages
+    versao: 2                     # 513 img sem aug; Scratch 622, Rust 793, Dent 399
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/latech2/container-damages
+    prioridade: 20
+    # ETL: v2 = primeira versão sem augmentation/cinza/tile (513 img)
+
+  - id: rf_hmenv_container_damage
+    tipo: roboflow
+    workspace: containerdamage-hmenv
+    projeto: container-damage-ithvn
+    versao: 1                     # 9652 img dent/hole/rust sem aug (provável união de outros)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/containerdamage-hmenv/container-damage-ithvn
+    prioridade: 40
+    ativo: false
+    pendencia: ativar só depois de medir sobreposição com as fontes acima
+
+  # ------------------------------------------------ exemplos de outros tipos
+  - id: kaggle_exemplo
+    tipo: kaggle
+    slug: dono/nome-do-dataset
+    licenca: verificar
+    prioridade: 40
+    ativo: false
+
+  - id: github_exemplo
+    tipo: github
+    url: https://github.com/dono/repositorio.git
+    subpasta: dataset
+    licenca: verificar
+    prioridade: 40
+    ativo: false
+
+  - id: fotos_proprias
+    tipo: local
+    caminho: /content/drive/MyDrive/IC_porteiro/fotos_proprias
+    formato: auto
+    licenca: própria
+    prioridade: 5
+    ativo: false
+
+  # ------------------------------------------------ do seu "Material teorico IC.md" (Drive)
+  #  e da busca de 14/12/2026. Catalogados (metadados salvos); ativar conforme decisão.
+  - id: rf_mytrux_container_damage
+    tipo: roboflow
+    workspace: mytrux-qiv3s
+    projeto: container-damage-detection-evwxq
+    versao: null                  # 3266 img, classe única Container-Damage; só versões com aug
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/mytrux-qiv3s/container-damage-detection-evwxq
+    prioridade: 50
+    ativo: false
+    pendencia: "fork + versão sem aug (provável subconjunto do port-of-kiel: 3266 = treino dele)"
+
+  - id: rf_7p9vx_balanced_automl
+    tipo: roboflow
+    workspace: project-7p9vx
+    projeto: container-damage-detection-6-balanced-auto-ml
+    versao: null                  # 385 img, MESMAS contagens do rf_konkuk_container (clone)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/project-7p9vx/container-damage-detection-6-balanced-auto-ml
+    prioridade: 60
+    ativo: false
+    pendencia: clone do konkuk; não precisa baixar
+
+  - id: rf_gvpak_balanced_classes
+    tipo: roboflow
+    workspace: project-gvpak
+    projeto: container-damage-detection-6-balanced-classes
+    versao: 1                     # 385 img sem aug; MESMAS contagens do konkuk (clone)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/project-gvpak/container-damage-detection-6-balanced-classes
+    prioridade: 60
+    ativo: false
+    pendencia: clone do konkuk; não precisa baixar
+
+  - id: rf_vmu_damege_cont1
+    tipo: roboflow
+    workspace: vietnam-meritime-university
+    projeto: damege-cont_1
+    versao: 1                     # 737 img segmentação, sem aug; classes xxx/dame/good/fix (sem descrição)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/vietnam-meritime-university/damege-cont_1
+    prioridade: 40
+    ativo: true
+    # ETL: v1 = primeira versão sem augmentation/cinza/tile (291 img)
+
+  - id: rf_giovanna_gyvkh_full
+    tipo: roboflow
+    workspace: giovannas-workspace-gyvkh
+    projeto: container-damage-detection-full-ivpen
+    versao: null                  # 743 img Damage/Not Damage (fork do project-gvpak/...-full); sem versão
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/giovannas-workspace-gyvkh/container-damage-detection-full-ivpen
+    prioridade: 30
+    ativo: false
+    pendencia: outro workspace seu; gerar versão lá se quiser usar (é o mesmo conteúdo do gvpak full)
+
+  - id: rf_serein12_damage
+    tipo: roboflow
+    workspace: serein12
+    projeto: container-damage-3idpd
+    versao: null                  # 4251 img, classes 0/1/2; única versão tem aug
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/serein12/container-damage-3idpd
+    prioridade: 40
+    ativo: false
+    pendencia: fork + versão sem aug
+
+  - id: rf_achmad_damage_container
+    tipo: roboflow
+    workspace: 011-achmad-arfandi-asnawis-j2xnz
+    projeto: damage-container
+    versao: null                  # 114 img Penyok(amassado)/Karat(ferrugem)/Lubang(furo); versões com aug
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/011-achmad-arfandi-asnawis-j2xnz/damage-container
+    prioridade: 40
+    ativo: false
+    pendencia: fork + versão sem aug
+
+  - id: rf_capstone_container
+    tipo: roboflow
+    workspace: capstone-6gqt9
+    projeto: container-vuljn
+    versao: null                  # 630 img: container/lorry/van (detecção de contêiner, NÃO avaria)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/capstone-6gqt9/container-vuljn
+    prioridade: 70
+    ativo: false
+    pendencia: não é de avaria; útil só como negativo/domínio
+
+  - id: rf_leon22_damage
+    tipo: roboflow
+    workspace: leon22
+    projeto: container-damage-7c3hh
+    versao: 3                     # 255 img segmentação sem aug; classes BT/CT/OBT (siglas sem descrição)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/leon22/container-damage-7c3hh
+    prioridade: 40
+    ativo: true
+    # ETL: v3 = primeira versão sem augmentation/cinza/tile (255 img)
+
+  - id: rf_duyanh_lt
+    tipo: roboflow
+    workspace: duy-anh-fnknz
+    projeto: container-damage-detection-lt
+    versao: null                  # 5761 img: ORIGINAL do seu rf_giovanna_lt (fork)
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/duy-anh-fnknz/container-damage-detection-lt
+    prioridade: 20
+    ativo: false
+    pendencia: usar o seu fork (rf_giovanna_lt); este fica só para atribuição
+
+  - id: rf_publicfree_inspection
+    tipo: roboflow
+    workspace: publicfree
+    projeto: container-damage-inspection
+    versao: null                  # 6391 img 'damage' = mesmo conteúdo do rf_ly_damage_seg; sem versão
+    licenca: CC BY 4.0
+    url_pagina: https://universe.roboflow.com/publicfree/container-damage-inspection
+    prioridade: 60
+    ativo: false
+    pendencia: duplicata do ly-b65yp; só atribuição

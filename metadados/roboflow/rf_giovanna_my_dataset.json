@@ -1,0 +1,79 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_giovanna_my_dataset",
+    "tipo": "roboflow",
+    "workspace": "giovanna-alcantara",
+    "projeto": "my-dataset-jmujn-zizgr",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://app.roboflow.com/giovanna-alcantara/my-dataset-jmujn-zizgr",
+    "prioridade": 30
+  },
+  "api": {
+    "workspace": {
+      "name": "Giovannas Workspace",
+      "url": "giovanna-alcantara",
+      "members": 1
+    },
+    "project": {
+      "id": "giovanna-alcantara/my-dataset-jmujn-zizgr",
+      "type": "object-detection",
+      "name": "My Dataset",
+      "created": 1721379116.292,
+      "updated": 1797245515.341,
+      "images": 5041,
+      "unannotated": 0,
+      "annotation": "hole-H3ce-Dent-Dent-v51x-0dqH",
+      "versions": 1,
+      "public": false,
+      "multilabel": false,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 3650,
+        "valid": 706,
+        "test": 685,
+        "unassigned": 0
+      },
+      "colors": {
+        "Hole": "#FFABAB",
+        "Rust": "#FE0056",
+        "Dent": "#8622FF"
+      },
+      "classes": {
+        "Hole": 3008,
+        "Rust": 3428,
+        "Dent": 3539
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/5eROV15SOhD0BqDNC7LT/original.jpg",
+        "thumb": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/5eROV15SOhD0BqDNC7LT/thumb.jpg",
+        "annotation": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/5eROV15SOhD0BqDNC7LT/annotation-hole-H3ce-Dent-Dent-v51x-0dqH.png"
+      },
+      "preprocessing": {
+        "auto-orient": true
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "giovanna-alcantara/my-dataset-jmujn-zizgr/1",
+        "name": "2026-12-14 10:51am",
+        "created": 1797245515.341,
+        "images": 5041,
+        "splits": {
+          "valid": 706,
+          "test": 685,
+          "train": 3650
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true
+        },
+        "augmentation": {},
+        "exports": []
+      }
+    ]
+  }
+}

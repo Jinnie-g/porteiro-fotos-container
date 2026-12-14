@@ -1,0 +1,94 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_konkuk_container",
+    "tipo": "roboflow",
+    "workspace": "konkuk-unv",
+    "projeto": "container-exygr",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/konkuk-unv/container-exygr",
+    "prioridade": 20
+  },
+  "api": {
+    "workspace": {
+      "name": "konkuk unv",
+      "url": "konkuk-unv"
+    },
+    "project": {
+      "id": "konkuk-unv/container-exygr",
+      "type": "object-detection",
+      "name": "container",
+      "created": 1694848959.211,
+      "updated": 1694849046.182,
+      "images": 385,
+      "unannotated": 0,
+      "annotation": "container",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 0,
+        "test": 0,
+        "train": 385
+      },
+      "colors": {},
+      "classes": {
+        "DAMAGE - DEFRAME": 155,
+        "DAMAGE - MINOR DENT": 225,
+        "DAMAGE - RUST": 200,
+        "DAMAGE - MAJOR DENT": 138,
+        "DAMAGE - HOLE": 159
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/M6hp8RdDdFh7TzmSx6BR6buIlAu1/08LGZLwxg0B1eIySHRy0/original.jpg",
+        "thumb": "https://source.roboflow.com/M6hp8RdDdFh7TzmSx6BR6buIlAu1/08LGZLwxg0B1eIySHRy0/thumb.jpg",
+        "annotation": "https://source.roboflow.com/M6hp8RdDdFh7TzmSx6BR6buIlAu1/08LGZLwxg0B1eIySHRy0/annotation-container.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "konkuk-unv/container-exygr/1",
+        "name": "2023-09-16 4:24pm",
+        "created": 1694849046.353,
+        "images": 385,
+        "splits": {
+          "train": 385
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "darknet",
+          "voc",
+          "yolo26",
+          "yolokeras",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov7pytorch",
+          "yolov8",
+          "yolov8-obb",
+          "yolov9"
+        ]
+      }
+    ]
+  }
+}

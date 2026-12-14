@@ -1,0 +1,412 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_hi_container_damage_v2",
+    "tipo": "roboflow",
+    "workspace": "hi-vtisn",
+    "projeto": "container-damage-v2-flw1z",
+    "versao": 5,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/hi-vtisn/container-damage-v2-flw1z",
+    "prioridade": 20
+  },
+  "api": {
+    "workspace": {
+      "name": "hi",
+      "url": "hi-vtisn"
+    },
+    "project": {
+      "id": "hi-vtisn/container-damage-v2-flw1z",
+      "type": "object-detection",
+      "name": "Container Damage v2",
+      "created": 1692767746.791,
+      "updated": 1716458568.559,
+      "images": 2139,
+      "unannotated": -420,
+      "annotation": "container-damage",
+      "versions": 13,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 421,
+        "test": 212,
+        "train": 1506
+      },
+      "colors": {
+        "0": "#00B7EB",
+        "44": "#0E7AFE",
+        "Container-Damage": "#C7FC00",
+        "Rusty": "#8622FF",
+        "Scratch": "#FE0056",
+        "Dent": "#00FFCE",
+        "er": "#FF8000",
+        "s": "#00B7EB",
+        "dc": "#FFFF00",
+        "\\": "#FF00FF",
+        "'": "#FFABAB",
+        "Hole": "#a0522d",
+        "Bent": "#0000FF",
+        "DAMAGE - DEFRAME": "#808000",
+        "DAMAGE - MINOR DENT": "#ff4500",
+        "DAMAGE - RUST": "#dc143c",
+        "DAMAGE - MAJOR DENT": "#8b008b",
+        "No-Action": "#d8bfd8",
+        "DAMAGE - HOLE": "#483d8b",
+        "Undefined-Dent": "#ff1493",
+        "Minor-Dent": "#00ffff",
+        "op": "#ffe4b5",
+        "Open": "#db7093",
+        "de'": "#deb887",
+        "hoe": "#6495ed",
+        "sac": "#C7FC00",
+        "t": "#8622FF",
+        "Deframe": "#FE0056",
+        "D": "#00FFCE",
+        "E": "#FF8000",
+        "hole": "#0E7AFE",
+        "rust": "#FFABAB",
+        "dent": "#FF00FF",
+        "containerAccident": "#FFFF00",
+        "Karat": "#0000FF",
+        "Penyok": "#808000",
+        "Lubang": "#a0522d",
+        "ri": "#483d8b",
+        "df": "#8b008b"
+      },
+      "classes": {
+        "Hole": 184,
+        "Deframe": 186,
+        "Dent": 1029,
+        "Rusty": 2933,
+        "Scratch": 1657
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/9qHRc3TQaqfFrhojSFwmpUX1DH73/00pjK9arAOqZsiJk8MMV/original.jpg",
+        "thumb": "https://source.roboflow.com/9qHRc3TQaqfFrhojSFwmpUX1DH73/00pjK9arAOqZsiJk8MMV/thumb.jpg",
+        "annotation": "https://source.roboflow.com/9qHRc3TQaqfFrhojSFwmpUX1DH73/00pjK9arAOqZsiJk8MMV/annotation-container-damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "remap": {
+          "labels": {
+            "Container-Damage": {
+              "omit": true
+            },
+            "No-Action": {
+              "omit": true
+            },
+            "Minor-Dent": {
+              "omit": true
+            }
+          }
+        },
+        "resize": {
+          "format": "Stretch to",
+          "width": "1000",
+          "height": "640"
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "hi-vtisn/container-damage-v2-flw1z/13",
+        "name": "2024-05-23 6:03pm",
+        "created": 1716458568.513,
+        "images": 2139,
+        "splits": {
+          "valid": 185,
+          "test": 135,
+          "train": 881
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "1000",
+            "height": "640"
+          },
+          "remap": {
+            "labels": {
+              "Container-Damage": {
+                "omit": true
+              },
+              "No-Action": {
+                "omit": true
+              },
+              "Minor-Dent": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "darknet",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov8",
+          "yolov8-obb"
+        ]
+      },
+      {
+        "id": "hi-vtisn/container-damage-v2-flw1z/11",
+        "name": "2023-09-26 12:04pm",
+        "created": 1695701103.02,
+        "images": 2003,
+        "splits": {
+          "valid": 201,
+          "test": 302,
+          "train": 1500
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-v2-flw1z/11",
+          "endpoint": "https://serverless.roboflow.com/container-damage-v2-flw1z/11",
+          "start": 1695711907.132,
+          "end": 1695711907.132,
+          "fromScratch": true,
+          "tfjs": true,
+          "oak": false,
+          "map": "35.35",
+          "recall": "36.06",
+          "precision": "43.94"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "remap": {
+            "labels": {
+              "Container-Damage": {
+                "omit": true
+              },
+              "No-Action": {
+                "omit": true
+              },
+              "Minor-Dent": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "yolov11",
+          "yolov4scaled",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "hi-vtisn/container-damage-v2-flw1z/10",
+        "name": "2023-09-07 2:17pm",
+        "created": 1694067463.488,
+        "images": 1548,
+        "splits": {
+          "valid": 154,
+          "test": 240,
+          "train": 1154
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-v2-flw1z/10",
+          "endpoint": "https://serverless.roboflow.com/container-damage-v2-flw1z/10",
+          "start": 1695365831.55,
+          "end": 1695365831.55,
+          "fromScratch": true,
+          "tfjs": true,
+          "oak": false,
+          "map": "36.59",
+          "recall": "37.55",
+          "precision": "47.56"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          },
+          "remap": {
+            "labels": {
+              "Container-Damage": {
+                "omit": true
+              },
+              "No-Action": {
+                "omit": true
+              },
+              "Minor-Dent": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "yolov11",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "hi-vtisn/container-damage-v2-flw1z/9",
+        "name": "2023-09-06 3:03pm",
+        "created": 1693983841.768,
+        "images": 1548,
+        "splits": {
+          "valid": 154,
+          "test": 240,
+          "train": 1154
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          },
+          "remap": {
+            "labels": {
+              "Container-Damage": {
+                "omit": true
+              },
+              "No-Action": {
+                "omit": true
+              },
+              "Minor-Dent": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "hi-vtisn/container-damage-v2-flw1z/7",
+        "name": "2023-09-05 1:18pm",
+        "created": 1693891126.265,
+        "images": 1560,
+        "splits": {
+          "valid": 142,
+          "test": 194,
+          "train": 1224
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          },
+          "remap": {
+            "labels": {
+              "Container-Damage": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "hi-vtisn/container-damage-v2-flw1z/6",
+        "name": "2023-09-04 1:38pm",
+        "created": 1693805897.901,
+        "images": 1572,
+        "splits": {
+          "valid": 148,
+          "test": 191,
+          "train": 1233
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-v2-flw1z/6",
+          "endpoint": "https://serverless.roboflow.com/container-damage-v2-flw1z/6",
+          "start": 1693816408.717,
+          "end": 1693816408.717,
+          "fromScratch": true,
+          "tfjs": true,
+          "oak": false,
+          "map": "43.06",
+          "recall": "46.14",
+          "precision": "54.90"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          },
+          "remap": {
+            "labels": {
+              "Container-Damage": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov8"
+        ]
+      },
+      {
+        "id": "hi-vtisn/container-damage-v2-flw1z/5",
+        "name": "2023-08-29 1:38pm",
+        "created": 1693287548.927,
+        "images": 1507,
+        "splits": {
+          "valid": 133,
+          "test": 185,
+          "train": 1189
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "width": 640,
+            "format": "Stretch to",
+            "height": 640
+          },
+          "remap": {
+            "labels": {
+              "Container-Damage": {
+                "omit": true
+              }
+            }
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "yolov11",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

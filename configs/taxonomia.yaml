@@ -1,0 +1,44 @@
+# Classes canônicas da IC. A ordem define o índice YOLO (0, 1, 2, ...).
+# Inspirada nos tipos de avaria do CEDEX (ISO 9897) / IICL, mas no nível de
+# detalhe que os datasets públicos permitem. Decisões marcadas com (DECIDIR)
+# devem ser validadas com o orientador e registradas no caderno de IC.
+classes:
+  dent: "amassado (inclui minor/major dent, pushed in/out, caved in, bulged)"
+  hole: "furo / perfuração (inclui holed, puncture, pin hole)"
+  rust: "ferrugem / corrosão"
+  crack: "fissura / trinca (crack, cracked)"
+  break: "ruptura / rasgo / quebra (broken, torn, cut)  (DECIDIR: fundir em crack ou hole?)"
+  deformation: "deformação estrutural (deframe, bent, bowed, distorted, deformation)"
+  scratch: "arranhão / risco superficial"
+  damage: "avaria genérica (fontes de classe única); útil p/ detecção binária ou pseudo-rótulo"
+
+# Sinônimos globais (comparados após normalizar: minúsculas, sem 'DAMAGE - ',
+# '_' e '-' viram espaço). Use "ignorar" para descartar a caixa.
+sinonimos:
+  dent: [dent, dents, minor dent, major dent, small dent, undefined dent, pushed in,
+         pushed out, push in, push out, caved in, bulged, bruised, penyok]
+  hole: [hole, holes, holed, puncture, pin hole, lubang]
+  rust: [rust, rusty, corrosion, corroded, slightly rust, small rust, upper side rust,
+         front side rust, back door side rust, karat]
+  crack: [crack, cracks, cracked, fissure]
+  break: [broken, torn, cut]
+  deformation: [deframe, bent, bend, bowed, distorted, deformation, sprung]
+  scratch: [scratch, scratched, scratches]
+  damage: [damage, damaged, defect, defected]
+  ignorar: [not damage, no action, cat, container dedect, weld damage, decolorization]
+
+# Mapeamentos específicos por fonte (têm prioridade sobre os sinônimos).
+# Classes numéricas ('0','1','2') precisam ser descobertas olhando as imagens.
+por_fonte:
+  rf_segzf5mp_container_damage_2:
+    "Dent - Rust": dent           # (DECIDIR) caixa única com duas avarias ("Dent & Rust")
+  rf_ai_damage:
+    "Damage_detection - v1 2024-06-28 7:16am": damage
+  # rf_amar_aug2:
+  #   "0": ?
+  #   "1": ?
+  #   "2": ?
+  # rf_gustavo_multiclass_seg:
+  #   "0": dent
+  #   "1": hole
+  #   "2": rust

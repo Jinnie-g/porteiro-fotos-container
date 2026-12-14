@@ -1,0 +1,69 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_gustavo_multiclass_seg",
+    "tipo": "roboflow",
+    "workspace": "gustavo-ljpis",
+    "projeto": "container-damage-multiclass-segmentation",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/gustavo-ljpis/container-damage-multiclass-segmentation",
+    "prioridade": 20,
+    "ativo": false,
+    "pendencia": "fork + versão; confirmar nomes das classes 0/1/2"
+  },
+  "api": {
+    "workspace": {
+      "name": "Gustavo",
+      "url": "gustavo-ljpis"
+    },
+    "project": {
+      "id": "gustavo-ljpis/container-damage-multiclass-segmentation",
+      "type": "instance-segmentation",
+      "name": "Container Damage - Multiclass Segmentation",
+      "created": 1785337320.263,
+      "updated": 1790335416.432,
+      "images": 273,
+      "unannotated": 0,
+      "annotation": "dmg-rever-vMqS-f6rN",
+      "versions": 0,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 273,
+        "valid": 0,
+        "test": 0
+      },
+      "colors": {
+        "0": "#C7FC00",
+        "1": "#FE0056",
+        "2": "#8622FF",
+        "rust": "#00FFCE"
+      },
+      "classes": {
+        "0": 1411,
+        "1": 401,
+        "2": 994
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/paAtmnuzGbOCOi8iXArukAbhrFr1/DUzaJoCmWmBS72QWzZDn/original.jpg",
+        "thumb": "https://source.roboflow.com/paAtmnuzGbOCOi8iXArukAbhrFr1/DUzaJoCmWmBS72QWzZDn/thumb.jpg",
+        "annotation": "https://source.roboflow.com/paAtmnuzGbOCOi8iXArukAbhrFr1/DUzaJoCmWmBS72QWzZDn/annotation-dmg-rever-vMqS-f6rN.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": "640",
+          "height": "640"
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        }
+      }
+    },
+    "versions": []
+  }
+}

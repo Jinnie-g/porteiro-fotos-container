@@ -1,0 +1,232 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_duyanh_lt",
+    "tipo": "roboflow",
+    "workspace": "duy-anh-fnknz",
+    "projeto": "container-damage-detection-lt",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/duy-anh-fnknz/container-damage-detection-lt",
+    "prioridade": 20,
+    "ativo": false,
+    "pendencia": "usar o seu fork (rf_giovanna_lt); este fica só para atribuição"
+  },
+  "api": {
+    "workspace": {
+      "name": "Duy anh",
+      "url": "duy-anh-fnknz"
+    },
+    "project": {
+      "id": "duy-anh-fnknz/container-damage-detection-lt",
+      "type": "object-detection",
+      "name": "Container damage detection lt",
+      "created": 1749186631.228,
+      "updated": 1749207016.447,
+      "images": 5761,
+      "unannotated": 0,
+      "annotation": "dent-hole-rust",
+      "versions": 2,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 1151,
+        "test": 577,
+        "train": 4033
+      },
+      "colors": {
+        "rust": "#FE0056",
+        "dent": "#C7FC00",
+        "hole": "#8622FF"
+      },
+      "classes": {
+        "hole": 2863,
+        "rust": 8331,
+        "dent": 4805
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/gmwQA9yH0YWtTbAg123u2wf3CSw2/IQ0ZEW6IpVGCDIjpQDq6/original.jpg",
+        "thumb": "https://source.roboflow.com/gmwQA9yH0YWtTbAg123u2wf3CSw2/IQ0ZEW6IpVGCDIjpQDq6/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Fit (black edges) in",
+          "width": "1024",
+          "height": "1024"
+        }
+      },
+      "augmentation": {
+        "flip": {
+          "horizontal": true,
+          "vertical": true
+        },
+        "rotate": {
+          "degrees": 15
+        },
+        "shear": {
+          "horizontal": 10,
+          "vertical": 10
+        },
+        "bbflip": {
+          "horizontal": true,
+          "vertical": true
+        },
+        "bbrotate": {
+          "degrees": 15
+        },
+        "bbshear": {
+          "horizontal": 10,
+          "vertical": 10
+        },
+        "image": {
+          "versions": 2
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "duy-anh-fnknz/container-damage-detection-lt/2",
+        "name": "2025-06-06 5:50pm",
+        "created": 1749207016.448,
+        "images": 9794,
+        "splits": {
+          "valid": 1151,
+          "test": 577,
+          "train": 8066
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Fit (black edges) in",
+            "width": "1024",
+            "height": "1024"
+          }
+        },
+        "augmentation": {
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "shear": {
+            "horizontal": 10,
+            "vertical": 10
+          },
+          "bbflip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "bbrotate": {
+            "degrees": 15
+          },
+          "bbshear": {
+            "horizontal": 10,
+            "vertical": 10
+          },
+          "image": {
+            "versions": 2
+          }
+        },
+        "exports": [
+          "coco",
+          "yolo26",
+          "yolov11",
+          "yolov12",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      },
+      {
+        "id": "duy-anh-fnknz/container-damage-detection-lt/1",
+        "name": "2025-06-06 1:38pm",
+        "created": 1749191917.885,
+        "images": 13827,
+        "splits": {
+          "valid": 1151,
+          "test": 577,
+          "train": 12099
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Fit (black edges) in",
+            "width": "1024",
+            "height": "1024"
+          },
+          "contrast": {
+            "type": "Adaptive Equalization"
+          }
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "flip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "shear": {
+            "horizontal": 10,
+            "vertical": 10
+          },
+          "hue": {
+            "degrees": 15
+          },
+          "saturation": {
+            "percent": 20
+          },
+          "brightness": {
+            "percent": 25,
+            "brighten": true,
+            "darken": true
+          },
+          "blur": {
+            "pixels": 5
+          },
+          "noise": {
+            "percent": 0.5
+          },
+          "bbflip": {
+            "horizontal": true,
+            "vertical": true
+          },
+          "bbrotate": {
+            "degrees": 15
+          },
+          "bbshear": {
+            "horizontal": 10,
+            "vertical": 10
+          },
+          "bbbrightness": {
+            "percent": 25,
+            "brighten": true,
+            "darken": true
+          },
+          "bbblur": {
+            "pixels": 5
+          },
+          "bbnoise": {
+            "percent": 0.5
+          }
+        },
+        "exports": [
+          "yolo26",
+          "yolov11",
+          "yolov12",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

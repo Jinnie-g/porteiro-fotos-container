@@ -1,0 +1,164 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_ha37k_new",
+    "tipo": "roboflow",
+    "workspace": "project-ha37k",
+    "projeto": "new-container-damage-detection",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/project-ha37k/new-container-damage-detection",
+    "prioridade": 20
+  },
+  "api": {
+    "workspace": {
+      "name": "project",
+      "url": "project-ha37k"
+    },
+    "project": {
+      "id": "project-ha37k/new-container-damage-detection",
+      "type": "object-detection",
+      "name": "New container damage detection",
+      "created": 1686392857.968,
+      "updated": 1688872385.758,
+      "images": 470,
+      "unannotated": 0,
+      "annotation": "container-damage",
+      "versions": 1,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "export": 0,
+        "valid": 94,
+        "test": 47,
+        "train": 329
+      },
+      "colors": {
+        "container-damage": "#C7FC00",
+        "Minor-Dent": "#8622FF",
+        "Rust": "#FE0056",
+        "Major-Dent": "#00FFCE",
+        "minor dent": "#FF8000",
+        "Hole": "#FF00FF",
+        "Dent": "#FFFF00",
+        "dent": "#0E7AFE",
+        "Deframe": "#00B7EB",
+        "DAMAGE - RUST": "#0000FF",
+        "Damage": "#FFABAB"
+      },
+      "classes": {
+        "Hole": 98,
+        "Rust": 631,
+        "Major-Dent": 13,
+        "minor dent": 2,
+        "Dent": 307,
+        "Deframe": 37,
+        "Minor-Dent": 277
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/mJw79DIZHrOcTadQSl4IBFLzmFg1/oQz17C7EJAi7I0qUoz4c/original.jpg",
+        "thumb": "https://source.roboflow.com/mJw79DIZHrOcTadQSl4IBFLzmFg1/oQz17C7EJAi7I0qUoz4c/thumb.jpg",
+        "annotation": "https://source.roboflow.com/mJw79DIZHrOcTadQSl4IBFLzmFg1/oQz17C7EJAi7I0qUoz4c/annotation-container-damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": 640,
+          "height": 640
+        },
+        "remap": {
+          "labels": {
+            "Hole": {
+              "override": "Damage"
+            },
+            "Major-Dent": {
+              "override": "Damage"
+            },
+            "Rust": {
+              "override": "Damage"
+            },
+            "minor dent": {
+              "omit": true
+            },
+            "Dent": {
+              "override": "Damage"
+            },
+            "dent": {
+              "omit": true
+            },
+            "Deframe": {
+              "override": "Damage"
+            },
+            "Minor-Dent": {
+              "override": "Damage"
+            }
+          }
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "project-ha37k/new-container-damage-detection/1",
+        "name": "2023-07-09 8:43am",
+        "created": 1688872386.097,
+        "images": 470,
+        "splits": {
+          "valid": 94,
+          "test": 47,
+          "train": 329
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": 640,
+            "height": 640
+          },
+          "remap": {
+            "labels": {
+              "Hole": {
+                "override": "Damage"
+              },
+              "Rust": {
+                "override": "Damage"
+              },
+              "Major-Dent": {
+                "override": "Damage"
+              },
+              "minor dent": {
+                "omit": true
+              },
+              "Dent": {
+                "override": "Damage"
+              },
+              "dent": {
+                "omit": true
+              },
+              "Deframe": {
+                "override": "Damage"
+              },
+              "Minor-Dent": {
+                "override": "Damage"
+              }
+            }
+          }
+        },
+        "augmentation": {},
+        "exports": [
+          "coco",
+          "darknet",
+          "voc",
+          "yolo26",
+          "yolov11",
+          "yolov5pytorch",
+          "yolov8",
+          "yolov9"
+        ]
+      }
+    ]
+  }
+}

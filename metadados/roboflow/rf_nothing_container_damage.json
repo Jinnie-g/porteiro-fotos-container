@@ -1,0 +1,224 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_nothing_container_damage",
+    "tipo": "roboflow",
+    "workspace": "nothing-yzatr",
+    "projeto": "container-damage-kczfp",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/nothing-yzatr/container-damage-kczfp",
+    "prioridade": 10,
+    "ativo": false,
+    "pendencia": "fork para o seu workspace + Generate version sem aug e sem grayscale"
+  },
+  "api": {
+    "workspace": {
+      "name": "Nothing",
+      "url": "nothing-yzatr"
+    },
+    "project": {
+      "id": "nothing-yzatr/container-damage-kczfp",
+      "type": "object-detection",
+      "name": "Container-Damage",
+      "created": 1713183693.504,
+      "updated": 1713338425.74,
+      "images": 57,
+      "unannotated": 0,
+      "annotation": "container-damage-type",
+      "versions": 3,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "valid": 20,
+        "test": 10,
+        "train": 27
+      },
+      "colors": {
+        "container-damage-type": "#C7FC00",
+        "wan": "#8622FF"
+      },
+      "classes": {
+        "crack": 311,
+        "Scratch": 4,
+        "Rust": 27,
+        "Bend": 78
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/Yw85DcCqQ3UF5zHz486ApilXO4B3/oh98sfPtteHldC7Rc42H/original.jpg",
+        "thumb": "https://source.roboflow.com/Yw85DcCqQ3UF5zHz486ApilXO4B3/oh98sfPtteHldC7Rc42H/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "grayscale": true,
+        "resize": {
+          "format": "Stretch to",
+          "width": "640",
+          "height": "640"
+        }
+      },
+      "augmentation": {
+        "image": {
+          "versions": 3
+        },
+        "ninety": {
+          "clockwise": true,
+          "counter-clockwise": true,
+          "upside-down": false
+        },
+        "rgrayscale": {
+          "percent": 15
+        },
+        "rotate": {
+          "degrees": 15
+        }
+      }
+    },
+    "versions": [
+      {
+        "id": "nothing-yzatr/container-damage-kczfp/3",
+        "name": "2024-04-17 2:20pm",
+        "created": 1713338425.778,
+        "images": 110,
+        "splits": {
+          "valid": 20,
+          "test": 10,
+          "train": 80
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          },
+          "grayscale": true
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 15
+          },
+          "image": {
+            "versions": 3
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": false
+          },
+          "rgrayscale": {
+            "percent": 15
+          }
+        },
+        "exports": [
+          "coco",
+          "voc",
+          "yolo26",
+          "yolov7pytorch",
+          "yolov8",
+          "yolov8-obb"
+        ]
+      },
+      {
+        "id": "nothing-yzatr/container-damage-kczfp/2",
+        "name": "2024-04-17 2:20pm",
+        "created": 1713338425.689,
+        "images": 111,
+        "splits": {
+          "valid": 20,
+          "test": 10,
+          "train": 81
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          },
+          "grayscale": true
+        },
+        "augmentation": {
+          "rotate": {
+            "degrees": 15
+          },
+          "image": {
+            "versions": 3
+          },
+          "ninety": {
+            "clockwise": true,
+            "counter-clockwise": true,
+            "upside-down": false
+          },
+          "rgrayscale": {
+            "percent": 15
+          }
+        },
+        "exports": [
+          "coco"
+        ]
+      },
+      {
+        "id": "nothing-yzatr/container-damage-kczfp/1",
+        "name": "2024-04-15 10:08pm",
+        "created": 1713193684.287,
+        "images": 137,
+        "splits": {
+          "valid": 12,
+          "test": 5,
+          "train": 120
+        },
+        "generating": false,
+        "progress": 1,
+        "model": {
+          "id": "container-damage-kczfp/1",
+          "endpoint": "https://serverless.roboflow.com/container-damage-kczfp/1",
+          "start": 1713279073.069,
+          "end": 1713280206.11,
+          "fromScratch": false,
+          "tfjs": true,
+          "oak": true,
+          "map": "54.44",
+          "recall": "52.51",
+          "precision": "96.91"
+        },
+        "preprocessing": {
+          "auto-orient": true,
+          "resize": {
+            "format": "Stretch to",
+            "width": "640",
+            "height": "640"
+          },
+          "grayscale": true
+        },
+        "augmentation": {
+          "image": {
+            "versions": 3
+          },
+          "rotate": {
+            "degrees": 15
+          },
+          "ninety": {
+            "clockwise": true,
+            "upside-down": false,
+            "counter-clockwise": true
+          },
+          "rgrayscale": {
+            "percent": 15
+          }
+        },
+        "exports": [
+          "coco",
+          "tfrecord",
+          "yolov5pytorch",
+          "yolov8"
+        ]
+      }
+    ]
+  }
+}

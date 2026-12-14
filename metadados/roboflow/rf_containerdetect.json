@@ -1,0 +1,66 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_containerdetect",
+    "tipo": "roboflow",
+    "workspace": "containerdetect-jq144",
+    "projeto": "container-damage-xvxov",
+    "versao": null,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://universe.roboflow.com/containerdetect-jq144/container-damage-xvxov",
+    "prioridade": 20,
+    "ativo": false,
+    "pendencia": "projeto sem versão -> fork + versão sem aug"
+  },
+  "api": {
+    "workspace": {
+      "name": "containerdetect",
+      "url": "containerdetect-jq144"
+    },
+    "project": {
+      "id": "containerdetect-jq144/container-damage-xvxov",
+      "type": "object-detection",
+      "name": "Container Damage",
+      "created": 1756338667.439,
+      "updated": 1758275907.596,
+      "images": 100,
+      "unannotated": 0,
+      "annotation": "Damage",
+      "versions": 0,
+      "public": true,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 73,
+        "valid": 11,
+        "test": 16
+      },
+      "colors": {
+        "Scratch": "#8622FF",
+        "Dent": "#FE0056",
+        "Rusty": "#C7FC00",
+        "Cat": "#00FFCE"
+      },
+      "classes": {
+        "Dent": 87,
+        "Scratch": 75,
+        "Cat": 1,
+        "Rusty": 90
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/Cfr2KiptIy99hn3AtIBw/2oB1JCwyarTTcy0Ou9QK/original.jpg",
+        "thumb": "https://source.roboflow.com/Cfr2KiptIy99hn3AtIBw/2oB1JCwyarTTcy0Ou9QK/thumb.jpg",
+        "annotation": "https://source.roboflow.com/Cfr2KiptIy99hn3AtIBw/2oB1JCwyarTTcy0Ou9QK/annotation-Damage.png"
+      },
+      "preprocessing": {
+        "auto-orient": true,
+        "resize": {
+          "format": "Stretch to",
+          "height": 640,
+          "width": 640
+        }
+      },
+      "augmentation": {}
+    },
+    "versions": []
+  }
+}

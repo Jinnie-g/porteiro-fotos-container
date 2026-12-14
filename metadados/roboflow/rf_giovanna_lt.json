@@ -1,0 +1,79 @@
+{
+  "consultado_em": "2026-12-14",
+  "fonte_config": {
+    "id": "rf_giovanna_lt",
+    "tipo": "roboflow",
+    "workspace": "giovanna-alcantara",
+    "projeto": "container-damage-detection-lt-6ylwp",
+    "versao": 1,
+    "licenca": "CC BY 4.0",
+    "url_pagina": "https://app.roboflow.com/giovanna-alcantara/container-damage-detection-lt-6ylwp",
+    "prioridade": 30
+  },
+  "api": {
+    "workspace": {
+      "name": "Giovannas Workspace",
+      "url": "giovanna-alcantara",
+      "members": 1
+    },
+    "project": {
+      "id": "giovanna-alcantara/container-damage-detection-lt-6ylwp",
+      "type": "object-detection",
+      "name": "Container damage detection lt",
+      "created": 1749186631.228,
+      "updated": 1797245516.17,
+      "images": 5761,
+      "unannotated": 0,
+      "annotation": "dent-hole-rust",
+      "versions": 1,
+      "public": false,
+      "multilabel": false,
+      "license": "CC BY 4.0",
+      "splits": {
+        "train": 4033,
+        "valid": 1151,
+        "test": 577,
+        "unassigned": 0
+      },
+      "colors": {
+        "rust": "#FE0056",
+        "dent": "#C7FC00",
+        "hole": "#8622FF"
+      },
+      "classes": {
+        "rust": 8053,
+        "dent": 4728,
+        "hole": 1190
+      },
+      "icon": {
+        "original": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/lL0EVQoOJNpBX3qor78B/original.jpg",
+        "thumb": "https://source.roboflow.com/MoP2Zk0Gr9ZHtm6vgqbR5CRKz9g2/lL0EVQoOJNpBX3qor78B/thumb.jpg",
+        "annotation": null
+      },
+      "preprocessing": {
+        "auto-orient": true
+      },
+      "augmentation": {}
+    },
+    "versions": [
+      {
+        "id": "giovanna-alcantara/container-damage-detection-lt-6ylwp/1",
+        "name": "2026-12-14 10:51am",
+        "created": 1797245516.17,
+        "images": 5761,
+        "splits": {
+          "valid": 1151,
+          "test": 577,
+          "train": 4033
+        },
+        "generating": false,
+        "progress": 1,
+        "preprocessing": {
+          "auto-orient": true
+        },
+        "augmentation": {},
+        "exports": []
+      }
+    ]
+  }
+}
